@@ -6,60 +6,118 @@
 <meta name="description" content="Yoga Raum Stille – Musterprojekt. Kleine Gruppen, ruhige Kurse, Probestunde. / Sample project for a yoga studio website.">
 <title>Yoga Raum Stille · Musterprojekt</title>
 <link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://nikacrafter.github.io/examples/yoga/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#466352">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Yoga Raum Stille · Musterprojekt">
+<meta property="og:url" content="https://nikacrafter.github.io/examples/yoga/">
+<meta property="og:image" content="https://nikacrafter.github.io/examples/yoga/photos/studio-1600.webp">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="preload" as="image" href="photos/studio-1600.webp" type="image/webp" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Yoga Raum Stille (Musterprojekt)","description":"Yoga in kleinen Gruppen in München: Hatha, Vinyasa und Yin. Probestunde 15 Euro.","telephone":"+49 89 000000","email":"hallo@beispiel.de","address":{"@type":"PostalAddress","streetAddress":"Musterstraße 7","postalCode":"80331","addressLocality":"München","addressCountry":"DE"},"openingHours":["Mo-Sa 08:00-20:00"],"priceRange":"€"}</script>
 </head>
 <body>
 <a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
 
-<header class="site-head">
+<header class="site-head" id="top">
   <div class="wrap">
-    <a class="brand" href="#top" id="top">YOGA RAUM STILLE</a>
+    <a class="brand" href="#top">YOGA RAUM STILLE</a>
     <nav class="nav" aria-label="Hauptnavigation">
       <a href="#kurse"><span lang="de">Kurse</span><span lang="en">Classes</span></a>
-      <a href="#lehrende"><span lang="de">Lehrende</span><span lang="en">Teachers</span></a>
       <a href="#preise"><span lang="de">Preise</span><span lang="en">Pricing</span></a>
+      <a href="#lehrende"><span lang="de">Lehrende</span><span lang="en">Teachers</span></a>
       <a href="#ueber"><span lang="de">Über uns</span><span lang="en">About</span></a>
-      <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+      <a href="#fragen"><span lang="de">Fragen</span><span lang="en">FAQ</span></a>
     </nav>
     <div class="head-actions">
       <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü / Menu">☰</button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span lang="de">Menü</span><span lang="en">Menu</span>
+      </button>
     </div>
   </div>
-  <div class="mobile-nav wrap" id="mobile-nav" data-mobile-nav>
-    <a href="#kurse"><span lang="de">Kurse</span><span lang="en">Classes</span></a>
-    <a href="#lehrende"><span lang="de">Lehrende</span><span lang="en">Teachers</span></a>
-    <a href="#preise"><span lang="de">Preise</span><span lang="en">Pricing</span></a>
-    <a href="#ueber"><span lang="de">Über uns</span><span lang="en">About</span></a>
-    <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+  <div class="mobile-nav" id="mobile-nav" data-mobile-nav>
+    <div class="wrap">
+      <a href="#kurse"><span lang="de">Kurse &amp; Wochenplan</span><span lang="en">Classes &amp; schedule</span></a>
+      <a href="#preise"><span lang="de">Preise</span><span lang="en">Pricing</span></a>
+      <a href="#lehrende"><span lang="de">Lehrende</span><span lang="en">Teachers</span></a>
+      <a href="#ueber"><span lang="de">Über uns</span><span lang="en">About us</span></a>
+      <a href="#fragen"><span lang="de">Fragen &amp; Antworten</span><span lang="en">Questions &amp; answers</span></a>
+      <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+      <a class="nav-cta" href="#kontakt"><span lang="de">Probestunde buchen</span><span lang="en">Book a trial class</span></a>
+    </div>
   </div>
 </header>
 
 <main id="inhalt">
 
 <!-- Hero -->
-<section class="hero" aria-labelledby="hero-title" style="padding-top:var(--space-6)">
-  <div class="wrap stack">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
     <div>
       <p class="eyebrow"><span lang="de">Ankommen · Atmen · Bewegen</span><span lang="en">Arrive · Breathe · Move</span></p>
       <h1 id="hero-title"><span lang="de">Ein Raum zum Durchatmen.</span><span lang="en">A room to breathe.</span></h1>
       <p class="lead"><span lang="de">Kleine Gruppen, ruhige Stunden und Lehrende, die Sie wirklich sehen. Für Anfängerinnen, Anfänger und Fortgeschrittene.</span><span lang="en">Small groups, calm sessions and teachers who really see you. For beginners and experienced practitioners alike.</span></p>
       <div class="btn-row">
-        <a class="btn" href="#preise"><span lang="de">Probestunde buchen</span><span lang="en">Book a trial class</span></a>
+        <a class="btn" href="#kontakt"><span lang="de">Probestunde buchen</span><span lang="en">Book a trial class</span></a>
         <a class="btn-ghost" href="#kurse"><span lang="de">Wochenplan ansehen</span><span lang="en">View weekly schedule</span></a>
       </div>
       <div class="facts">
         <div><strong>8</strong><span><span lang="de">Plätze pro Kurs</span><span lang="en">Spots per class</span></span></div>
         <div><strong>15 €</strong><span><span lang="de">Probestunde</span><span lang="en">Trial class</span></span></div>
+        <div><strong>3</strong><span><span lang="de">Lehrende im Team</span><span lang="en">Teachers on the team</span></span></div>
       </div>
     </div>
-    <figure class="arch" style="margin:0">
-      <img src="photos/studio.jpg" alt="Zwei Frauen üben Yoga auf Matten in einem hellen Raum" width="2400" height="1600">
+    <figure class="arch">
+      <img src="photos/studio-1600.webp" srcset="photos/studio-800.webp 800w, photos/studio-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Zwei Frauen üben Yoga auf Matten in einem hellen Raum" width="2400" height="1600">
     </figure>
   </div>
 </section>
 
+<!-- Zitat -->
+<div class="quote band-forest" aria-label="Zitat">
+  <div class="wrap">
+    <blockquote>
+      <span lang="de">„Die Matte ist der Ort, an dem Sie nichts leisten müssen.“</span>
+      <span lang="en">“The mat is the place where you do not have to achieve anything.”</span>
+    </blockquote>
+    <footer><span lang="de">Aus unserem Unterricht, sinngemäß</span><span lang="en">From our teaching, paraphrased</span></footer>
+  </div>
+</div>
+
+<!-- Warum wir -->
+<section aria-labelledby="warum-title">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow"><span lang="de">Warum wir</span><span lang="en">Why us</span></p>
+      <h2 id="warum-title"><span lang="de">Yoga, das in Ihren Alltag passt</span><span lang="en">Yoga that fits into your everyday life</span></h2>
+      <p><span lang="de">Drei Dinge, die uns wichtig sind, bevor Sie die erste Matte ausrollen.</span><span lang="en">Three things we care about before you roll out your first mat.</span></p>
+    </div>
+    <div class="why">
+      <article class="why-card">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="24" cy="16" r="7"/><path d="M10 40c2-8 8-12 14-12s12 4 14 12"/></svg>
+        <h3><span lang="de">Kleine Gruppen</span><span lang="en">Small groups</span></h3>
+        <p><span lang="de">Höchstens acht Personen pro Kurs. Jede Haltung wird angesehen und angepasst.</span><span lang="en">No more than eight people per class. Every posture is seen and adjusted.</span></p>
+      </article>
+      <article class="why-card">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="24" cy="24" r="14"/><path d="M24 14v10l7 4"/></svg>
+        <h3><span lang="de">Ruhige Stunden</span><span lang="en">Calm sessions</span></h3>
+        <p><span lang="de">Kurse beginnen pünktlich und enden mit Stille. Handys bleiben im Schrank.</span><span lang="en">Classes start on time and end in silence. Phones stay in the locker.</span></p>
+      </article>
+      <article class="why-card">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M24 42V22"/><path d="M24 22c-8 0-12-6-12-12 8 0 12 4 12 12zM24 22c8 0 12-6 12-12-8 0-12 4-12 12z"/></svg>
+        <h3><span lang="de">Für jeden Körper</span><span lang="en">For every body</span></h3>
+        <p><span lang="de">Alternativen für Knie, Rücken und Schwangerschaft. Sprechen Sie uns vorher an.</span><span lang="en">Alternatives for knees, backs and pregnancy. Talk to us before your first class.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- Kurse -->
-<section id="kurse" class="tint" aria-labelledby="kurse-title">
+<section id="kurse" class="band" aria-labelledby="kurse-title">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow"><span lang="de">Wochenplan</span><span lang="en">Weekly schedule</span></p>
@@ -70,23 +128,50 @@
       <article class="slot">
         <p class="when"><span lang="de">Montag · 18:30</span><span lang="en">Monday · 6:30 p.m.</span></p>
         <h3><span lang="de">Hatha für Einsteiger</span><span lang="en">Hatha for beginners</span></h3>
-        <small><span lang="de">60 Minuten</span><span lang="en">60 minutes</span></small>
+        <small><span lang="de">60 Minuten · Lena Weber</span><span lang="en">60 minutes · Lena Weber</span></small>
         <span class="level"><span lang="de">Für Anfänger</span><span lang="en">For beginners</span></span>
         <p><span lang="de">Grundhaltungen, Atem und sanfte Dehnung. Ideal zum Einstieg.</span><span lang="en">Basic postures, breath and gentle stretching. Ideal to start.</span></p>
+        <a class="btn-ghost" href="#kontakt"><span lang="de">Platz sichern</span><span lang="en">Reserve a spot</span></a>
       </article>
       <article class="slot">
         <p class="when"><span lang="de">Mittwoch · 07:30</span><span lang="en">Wednesday · 7:30 a.m.</span></p>
         <h3><span lang="de">Vinyasa Flow</span><span lang="en">Vinyasa flow</span></h3>
-        <small><span lang="de">75 Minuten</span><span lang="en">75 minutes</span></small>
+        <small><span lang="de">75 Minuten · Jonas Hartmann</span><span lang="en">75 minutes · Jonas Hartmann</span></small>
         <span class="level"><span lang="de">Mittel</span><span lang="en">Intermediate</span></span>
         <p><span lang="de">Fließende Bewegungen, die mit dem Atem verbunden sind. Perfekt für den Start in den Tag.</span><span lang="en">Flowing movements linked to the breath. A perfect start to the day.</span></p>
+        <a class="btn-ghost" href="#kontakt"><span lang="de">Platz sichern</span><span lang="en">Reserve a spot</span></a>
       </article>
       <article class="slot">
         <p class="when"><span lang="de">Freitag · 19:00</span><span lang="en">Friday · 7:00 p.m.</span></p>
         <h3><span lang="de">Yin &amp; Stille</span><span lang="en">Yin &amp; stillness</span></h3>
-        <small><span lang="de">90 Minuten</span><span lang="en">90 minutes</span></small>
+        <small><span lang="de">90 Minuten · Sofia Brandt</span><span lang="en">90 minutes · Sofia Brandt</span></small>
         <span class="level"><span lang="de">Ruhig</span><span lang="en">Calm</span></span>
         <p><span lang="de">Lange Haltungen mit Stille am Ende. Gut nach einer arbeitsreichen Woche.</span><span lang="en">Long held postures with silence at the end. Good after a busy week.</span></p>
+        <a class="btn-ghost" href="#kontakt"><span lang="de">Platz sichern</span><span lang="en">Reserve a spot</span></a>
+      </article>
+      <article class="slot">
+        <p class="when"><span lang="de">Samstag · 09:30</span><span lang="en">Saturday · 9:30 a.m.</span></p>
+        <h3><span lang="de">Atem &amp; Meditation</span><span lang="en">Breath &amp; meditation</span></h3>
+        <small><span lang="de">45 Minuten · Sofia Brandt</span><span lang="en">45 minutes · Sofia Brandt</span></small>
+        <span class="level"><span lang="de">Alle Stufen</span><span lang="en">All levels</span></span>
+        <p><span lang="de">Atemübungen im Sitzen und eine kurze Meditation. Ohne Vorkenntnisse.</span><span lang="en">Breathing exercises seated and a short meditation. No experience needed.</span></p>
+        <a class="btn-ghost" href="#kontakt"><span lang="de">Platz sichern</span><span lang="en">Reserve a spot</span></a>
+      </article>
+      <article class="slot">
+        <p class="when"><span lang="de">Dienstag · 12:15</span><span lang="en">Tuesday · 12:15 p.m.</span></p>
+        <h3><span lang="de">Mittagspause Flow</span><span lang="en">Lunch break flow</span></h3>
+        <small><span lang="de">30 Minuten · Jonas Hartmann</span><span lang="en">30 minutes · Jonas Hartmann</span></small>
+        <span class="level"><span lang="de">Kurz</span><span lang="en">Short</span></span>
+        <p><span lang="de">Eine halbe Stunde, die sich wie ein kleiner Urlaub anfühlt.</span><span lang="en">Half an hour that feels like a small holiday.</span></p>
+        <a class="btn-ghost" href="#kontakt"><span lang="de">Platz sichern</span><span lang="en">Reserve a spot</span></a>
+      </article>
+      <article class="slot">
+        <p class="when"><span lang="de">Donnerstag · 18:30</span><span lang="en">Thursday · 6:30 p.m.</span></p>
+        <h3><span lang="de">Kraft &amp; Balance</span><span lang="en">Strength &amp; balance</span></h3>
+        <small><span lang="de">60 Minuten · Lena Weber</span><span lang="en">60 minutes · Lena Weber</span></small>
+        <span class="level"><span lang="de">Mittel</span><span lang="en">Intermediate</span></span>
+        <p><span lang="de">Stehende Haltungen für Stabilität, Kraft und Gleichgewicht.</span><span lang="en">Standing postures for stability, strength and balance.</span></p>
+        <a class="btn-ghost" href="#kontakt"><span lang="de">Platz sichern</span><span lang="en">Reserve a spot</span></a>
       </article>
     </div>
   </div>
@@ -104,21 +189,28 @@
       <article class="plan">
         <h3><span lang="de">Probestunde</span><span lang="en">Trial class</span></h3>
         <p class="amount">15 €</p>
-        <p><span lang="de">Einmal ausprobieren, ohne Verpflichtung.</span><span lang="en">Try it once, with no obligation.</span></p>
+        <p><span lang="de">Einmal ausprobieren, ohne Verpflichtung. Matte und Decken sind inklusive.</span><span lang="en">Try it once, with no obligation. Mat and blankets are included.</span></p>
+        <ul>
+          <li><span lang="de">Eine Stunde nach Wahl</span><span lang="en">One class of your choice</span></li>
+          <li><span lang="de">Kostenlose Einführung</span><span lang="en">Free introduction</span></li>
+        </ul>
         <a class="btn-ghost" href="#kontakt"><span lang="de">Probestunde buchen</span><span lang="en">Book a trial</span></a>
       </article>
       <article class="plan featured">
         <h3><span lang="de">Monatskarte</span><span lang="en">Monthly pass</span></h3>
-        <p class="amount">89 €</p>
+        <p class="amount">89 € <small><span lang="de">/ Monat</span><span lang="en">/ month</span></small></p>
+        <p><span lang="de">Für alle, die regelmäßig kommen möchten.</span><span lang="en">For anyone who wants to come regularly.</span></p>
         <ul>
           <li><span lang="de">Unbegrenzt in allen Kursen</span><span lang="en">Unlimited access to all classes</span></li>
           <li><span lang="de">Monatlich kündbar</span><span lang="en">Cancel monthly</span></li>
+          <li><span lang="de">Eine Gästestunde pro Monat</span><span lang="en">One guest class per month</span></li>
         </ul>
-        <a class="btn" href="#kontakt"><span lang="de">Monatskarte wählen</span><span lang="en">Choose monthly pass</span></a>
+        <a class="btn btn-light" href="#kontakt"><span lang="de">Monatskarte wählen</span><span lang="en">Choose monthly pass</span></a>
       </article>
       <article class="plan">
         <h3><span lang="de">Zehnerkarte</span><span lang="en">10-class card</span></h3>
         <p class="amount">110 €</p>
+        <p><span lang="de">Flexibel, für Ihren eigenen Rhythmus.</span><span lang="en">Flexible, for your own rhythm.</span></p>
         <ul>
           <li><span lang="de">Zehn Kurse nach Wahl</span><span lang="en">Ten classes of your choice</span></li>
           <li><span lang="de">Gültig drei Monate</span><span lang="en">Valid for three months</span></li>
@@ -126,32 +218,44 @@
         <a class="btn-ghost" href="#kontakt"><span lang="de">Zehnerkarte kaufen</span><span lang="en">Buy 10-class card</span></a>
       </article>
     </div>
+
+    <div class="addons">
+      <div><span><span lang="de">Privatstunde (60 Minuten)</span><span lang="en">Private session (60 minutes)</span></span><b>65 €</b></div>
+      <div><span><span lang="de">Workshop am Wochenende</span><span lang="en">Weekend workshop</span></span><b>49 €</b></div>
+      <div><span><span lang="de">Firmenangebot für Teams</span><span lang="en">Company offer for teams</span></span><b><span lang="de">auf Anfrage</span><span lang="en">on request</span></b></div>
+    </div>
   </div>
 </section>
 
 <!-- Lehrende -->
-<section id="lehrende" class="tint" aria-labelledby="lehrende-title">
+<section id="lehrende" class="band" aria-labelledby="lehrende-title">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow"><span lang="de">Lehrende</span><span lang="en">Teachers</span></p>
       <h2 id="lehrende-title"><span lang="de">Menschen, die Sie begleiten</span><span lang="en">The people who guide you</span></h2>
       <p><span lang="de">Fiktive Lehrende für dieses Musterprojekt.</span><span lang="en">Fictional teachers for this sample project.</span></p>
     </div>
-    <div class="teachers">
+    <div class="teachers carousel">
       <article class="teacher">
-        <div class="photo"><img src="photos/teacher.jpg" alt="Lehrerin sitzt ruhig in Meditation" loading="lazy" width="2400" height="1714"></div>
-        <h3>Lena Weber</h3>
-        <p><span lang="de">Hatha · 12 Jahre Praxis</span><span lang="en">Hatha · 12 years of practice</span></p>
+        <div class="photo"><img src="photos/teacher-1600.webp" srcset="photos/teacher-800.webp 800w, photos/teacher-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Lehrerin sitzt ruhig in Meditation" loading="lazy" width="2400" height="1714"></div>
+        <div class="body">
+          <h3>Lena Weber</h3>
+          <p><span lang="de">Hatha · 12 Jahre Praxis</span><span lang="en">Hatha · 12 years of practice</span></p>
+        </div>
       </article>
       <article class="teacher">
-        <div class="photo" role="img" aria-label="Foto folgt / Photo to come" style="display:flex;align-items:center;justify-content:center;color:var(--muted);font-family:var(--sans);font-size:.9rem"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
-        <h3>Jonas Hartmann</h3>
-        <p><span lang="de">Vinyasa · Atemarbeit</span><span lang="en">Vinyasa · breathwork</span></p>
+        <div class="photo" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+        <div class="body">
+          <h3>Jonas Hartmann</h3>
+          <p><span lang="de">Vinyasa · Atemarbeit</span><span lang="en">Vinyasa · breathwork</span></p>
+        </div>
       </article>
       <article class="teacher">
-        <div class="photo" role="img" aria-label="Foto folgt / Photo to come" style="display:flex;align-items:center;justify-content:center;color:var(--muted);font-family:var(--sans);font-size:.9rem"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
-        <h3>Sofia Brandt</h3>
-        <p><span lang="de">Yin · Meditation</span><span lang="en">Yin · meditation</span></p>
+        <div class="photo" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+        <div class="body">
+          <h3>Sofia Brandt</h3>
+          <p><span lang="de">Yin · Meditation</span><span lang="en">Yin · meditation</span></p>
+        </div>
       </article>
     </div>
   </div>
@@ -160,23 +264,74 @@
 <!-- Über uns -->
 <section id="ueber" aria-labelledby="ueber-title">
   <div class="wrap story">
-    <figure class="photo" style="margin:0;border-radius:var(--radius-m);overflow:hidden;aspect-ratio:4/3"><img src="photos/studio.jpg" alt="Hellerer Yogaraum mit Matten" loading="lazy" width="2400" height="1600" style="width:100%;height:100%;object-fit:cover"></figure>
+    <figure class="story-media">
+      <img src="photos/studio-1600.webp" srcset="photos/studio-800.webp 800w, photos/studio-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Hellerer Yogaraum mit Matten" loading="lazy" width="2400" height="1600">
+    </figure>
     <div>
       <p class="eyebrow"><span lang="de">Über uns</span><span lang="en">About us</span></p>
       <h2 id="ueber-title"><span lang="de">Langsam ankommen</span><span lang="en">Arrive slowly</span></h2>
-      <p><span lang="de">Wir glauben, dass Yoga Platz für jeden Körper hat. Jede Stunde beginnt mit Ankommen und endet mit Ruhe. Wir arbeiten mit kleinen Gruppen, damit jede Person Zeit bekommt.</span><span lang="en">We believe yoga has room for every body. Each class starts with arriving and ends in stillness. We work in small groups so everyone gets time.</span></p>
-      <p><span lang="de">Der Raum ist bewusst ruhig gehalten: Holz, Licht, Pflanzen und wenig Ablenkung.</span><span lang="en">The room is kept deliberately calm: wood, light, plants and few distractions.</span></p>
+      <p><span lang="de">Wir glauben, dass Yoga Platz für jeden Körper hat. Jede Stunde beginnt mit Ankommen und endet mit Ruhe.</span><span lang="en">We believe yoga has room for every body. Each class starts with arriving and ends in stillness.</span></p>
+      <div class="values">
+        <div><i>1</i><div><b><span lang="de">Holz, Licht, Pflanzen</span><span lang="en">Wood, light, plants</span></b><span><span lang="de">Der Raum ist bewusst ruhig gehalten, mit wenig Ablenkung.</span><span lang="en">The room is kept deliberately calm, with few distractions.</span></span></div></div>
+        <div><i>2</i><div><b><span lang="de">Ausbildung nach Standard</span><span lang="en">Certified training</span></b><span><span lang="de">Alle Lehrenden haben eine anerkannte Yoga-Ausbildung.</span><span lang="en">All teachers hold a recognised yoga teacher training.</span></span></div></div>
+        <div><i>3</i><div><b><span lang="de">Gemeinschaft</span><span lang="en">Community</span></b><span><span lang="de">Wir laden zu Tee nach den Stunden ein, wenn Sie möchten.</span><span lang="en">We invite you to tea after class, if you like.</span></span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Stimmen -->
+<section aria-labelledby="stimmen-title">
+  <div class="wrap">
+    <div class="section-head center">
+      <p class="eyebrow"><span lang="de">Stimmen</span><span lang="en">Voices</span></p>
+      <h2 id="stimmen-title"><span lang="de">Was Teilnehmende sagen</span><span lang="en">What participants say</span></h2>
+      <p><span lang="de">Beispielstimmen für dieses Musterprojekt.</span><span lang="en">Example voices for this sample project.</span></p>
+    </div>
+    <div class="voices carousel">
+      <figure class="voice"><p><span lang="de">„Nach der ersten Stunde habe ich zum ersten Mal seit Monaten richtig geschlafen.“</span><span lang="en">“After the first class I slept properly for the first time in months.”</span></p><footer><b>Miriam T.</b> · <span lang="de">Hatha-Kurs</span><span lang="en">Hatha class</span></footer></figure>
+      <figure class="voice"><p><span lang="de">„Die Gruppen sind klein, man wird wirklich gesehen. Das merkt man sofort.“</span><span lang="en">“The groups are small and you really get seen. You notice it straight away.”</span></p><footer><b>Stefan B.</b> · <span lang="de">Vinyasa-Kurs</span><span lang="en">Vinyasa class</span></footer></figure>
+      <figure class="voice"><p><span lang="de">„Die Yin-Stunde am Freitag ist mein fester Termin nach der Arbeit.“</span><span lang="en">“The Friday Yin class is my fixed slot after work.”</span></p><footer><b>Clara M.</b> · <span lang="de">Monatskarte</span><span lang="en">Monthly pass</span></footer></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="fragen" class="band" aria-labelledby="fragen-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span lang="de">Fragen</span><span lang="en">Questions</span></p>
+      <h2 id="fragen-title"><span lang="de">Häufige Fragen</span><span lang="en">Frequently asked questions</span></h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary><span lang="de">Brauche ich Vorkenntnisse?</span><span lang="en">Do I need any experience?</span></summary>
+        <p><span lang="de">Nein. Hatha für Einsteiger ist für Menschen gedacht, die noch nie Yoga gemacht haben.</span><span lang="en">No. Hatha for beginners is designed for people who have never practised yoga.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Was muss ich mitbringen?</span><span lang="en">What do I need to bring?</span></summary>
+        <p><span lang="de">Bequeme Kleidung und eine Wasserflasche. Matten und Decken stellen wir.</span><span lang="en">Comfortable clothes and a water bottle. We provide mats and blankets.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Kann ich eine Stunde absagen?</span><span lang="en">Can I cancel a class?</span></summary>
+        <p><span lang="de">Bitte bis sechs Stunden vorher. Danach wird die Stunde von Ihrer Karte abgezogen.</span><span lang="en">Please cancel at least six hours before. After that the class is deducted from your card.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Gibt es Yoga während der Schwangerschaft?</span><span lang="en">Is there yoga during pregnancy?</span></summary>
+        <p><span lang="de">Ja, es gibt angepasste Stunden. Bitte sprechen Sie vorher mit Ihrer Ärztin oder Ihrem Arzt.</span><span lang="en">Yes, there are adapted classes. Please check with your doctor first.</span></p>
+      </details>
     </div>
   </div>
 </section>
 
 <!-- Kontakt -->
-<section id="kontakt" class="tint" aria-labelledby="kontakt-title">
+<section id="kontakt" aria-labelledby="kontakt-title">
   <div class="wrap info">
     <div>
       <p class="eyebrow"><span lang="de">Probestunde</span><span lang="en">Trial class</span></p>
       <h2 id="kontakt-title"><span lang="de">Kommen Sie vorbei</span><span lang="en">Come by</span></h2>
-      <div class="card" style="margin-bottom:var(--space-4)">
+      <p class="lead"><span lang="de">Schreiben Sie uns, welcher Kurs passt. Wir melden uns innerhalb eines Werktags.</span><span lang="en">Tell us which class suits you. We will reply within one working day.</span></p>
+      <div class="card" style="margin-top:var(--s5)">
         <dl>
           <dt><span lang="de">Adresse</span><span lang="en">Address</span></dt><dd>Musterstraße 7, 80331 München</dd>
           <dt><span lang="de">Telefon</span><span lang="en">Phone</span></dt><dd><a href="tel:+498900000">+49 89 000000</a></dd>
@@ -184,17 +339,18 @@
           <dt><span lang="de">Empfang</span><span lang="en">Front desk</span></dt><dd><span lang="de">Mo–Sa 08:00–20:00</span><span lang="en">Mon–Sat 8:00–20:00</span></dd>
         </dl>
       </div>
-      <p class="form-note"><span lang="de">Fiktive Adresse und Kontaktdaten für ein Musterprojekt.</span><span lang="en">Fictional address and contact details for a sample project.</span></p>
+      <p class="form-note" style="margin-top:var(--s4)"><span lang="de">Fiktive Adresse und Kontaktdaten für ein Musterprojekt.</span><span lang="en">Fictional address and contact details for a sample project.</span></p>
     </div>
-    <div>
+    <div class="form-card">
       <form data-order-form aria-describedby="trial-note">
         <label><span lang="de">Name</span><span lang="en">Name</span><input type="text" name="name" required autocomplete="name"></label>
         <label><span lang="de">E-Mail</span><span lang="en">Email</span><input type="email" name="email" required autocomplete="email"></label>
         <label><span lang="de">Kurs</span><span lang="en">Class</span>
           <select name="course">
-            <option value="hatha">Hatha</option>
+            <option value="hatha">Hatha für Einsteiger</option>
             <option value="vinyasa">Vinyasa Flow</option>
-            <option value="yin">Yin</option>
+            <option value="yin">Yin &amp; Stille</option>
+            <option value="atem">Atem &amp; Meditation</option>
           </select>
         </label>
         <label><span lang="de">Wunschtermin (optional)</span><span lang="en">Preferred date (optional)</span><input type="date" name="date"></label>
@@ -212,13 +368,14 @@
   <div class="wrap foot">
     <div>
       <h3>Yoga Raum Stille</h3>
-      <p><span lang="de">Ruhe, Atem, Bewegung.</span><span lang="en">Calm, breath, movement.</span></p>
+      <p><span lang="de">Ruhe, Atem, Bewegung. Seit dem Umzug in die Musterstraße im Jahr 2016.</span><span lang="en">Calm, breath, movement. In the Musterstraße studio since 2016.</span></p>
     </div>
     <div>
       <h3><span lang="de">Navigation</span><span lang="en">Navigation</span></h3>
       <ul>
         <li><a href="#kurse"><span lang="de">Kurse</span><span lang="en">Classes</span></a></li>
         <li><a href="#preise"><span lang="de">Preise</span><span lang="en">Pricing</span></a></li>
+        <li><a href="#fragen"><span lang="de">Fragen</span><span lang="en">FAQ</span></a></li>
         <li><a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a></li>
       </ul>
     </div>

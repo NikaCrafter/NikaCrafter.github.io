@@ -23,6 +23,12 @@
       var open = mobileNav.classList.toggle('open');
       menu.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
+    mobileNav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        mobileNav.classList.remove('open');
+        menu.setAttribute('aria-expanded', 'false');
+      });
+    });
   }
 
   var form = document.querySelector('[data-order-form]');

@@ -3,43 +3,60 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Bäckerei Morgenbrot – Musterprojekt. Sauerteigbrot, Croissants und Kuchen aus der eigenen Backstube. / Sample project for a bakery website.">
+<meta name="description" content="Bäckerei Morgenbrot – Musterprojekt. Sauerteigbrot, Croissants, Frühstücksboxen und Catering aus der eigenen Backstube. / Sample project for a bakery website.">
 <title>Bäckerei Morgenbrot · Musterprojekt</title>
 <link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://nikacrafter.github.io/examples/bakery/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#B5562C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Bäckerei Morgenbrot · Musterprojekt">
+<meta property="og:url" content="https://nikacrafter.github.io/examples/bakery/">
+<meta property="og:image" content="https://nikacrafter.github.io/examples/bakery/photos/team-1600.webp">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="preload" as="image" href="photos/team-1600.webp" type="image/webp" fetchpriority="high">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Bakery","name":"Bäckerei Morgenbrot (Musterprojekt)","description":"Sauerteigbrot, Croissants und Frühstücksboxen aus der eigenen Backstube in München.","telephone":"+49 89 000000","email":"info@beispiel.de","address":{"@type":"PostalAddress","streetAddress":"Musterstraße 12","postalCode":"80331","addressLocality":"München","addressCountry":"DE"},"openingHours":["Mo-Fr 06:30-18:00","Sa 06:30-13:00"],"priceRange":"€"}</script>
 </head>
 <body>
 <a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
 
-<header class="site-head">
+<header class="site-head" id="top">
   <div class="wrap">
-    <a class="brand" href="#top" id="top">Bäckerei Morgenbrot</a>
+    <a class="brand" href="#top">Bäckerei Morgenbrot</a>
     <nav class="nav" aria-label="Hauptnavigation">
       <a href="#sortiment"><span lang="de">Sortiment</span><span lang="en">Products</span></a>
+      <a href="#fruehstueck"><span lang="de">Frühstück</span><span lang="en">Breakfast</span></a>
       <a href="#prozess"><span lang="de">Backprozess</span><span lang="en">Process</span></a>
       <a href="#galerie"><span lang="de">Galerie</span><span lang="en">Gallery</span></a>
-      <a href="#ueber"><span lang="de">Über uns</span><span lang="en">About</span></a>
-      <a href="#vorbestellen"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></a>
+      <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
     </nav>
     <div class="head-actions">
       <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
-      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Menü / Menu">☰</button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span lang="de">Menü</span><span lang="en">Menu</span>
+      </button>
     </div>
   </div>
-  <div class="mobile-nav wrap" id="mobile-nav" data-mobile-nav>
-    <a href="#sortiment"><span lang="de">Sortiment</span><span lang="en">Products</span></a>
-    <a href="#prozess"><span lang="de">Backprozess</span><span lang="en">Process</span></a>
-    <a href="#galerie"><span lang="de">Galerie</span><span lang="en">Gallery</span></a>
-    <a href="#ueber"><span lang="de">Über uns</span><span lang="en">About</span></a>
-    <a href="#vorbestellen"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></a>
-    <a href="#kontakt"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></a>
+  <div class="mobile-nav" id="mobile-nav" data-mobile-nav>
+    <div class="wrap">
+      <a href="#sortiment"><span lang="de">Sortiment</span><span lang="en">Products</span></a>
+      <a href="#fruehstueck"><span lang="de">Frühstück &amp; Feiern</span><span lang="en">Breakfast &amp; events</span></a>
+      <a href="#prozess"><span lang="de">Backprozess</span><span lang="en">Our process</span></a>
+      <a href="#galerie"><span lang="de">Galerie</span><span lang="en">Gallery</span></a>
+      <a href="#faq"><span lang="de">Fragen &amp; Antworten</span><span lang="en">Questions &amp; answers</span></a>
+      <a href="#vorbestellen"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></a>
+      <a class="nav-cta" href="#vorbestellen"><span lang="de">Jetzt vorbestellen</span><span lang="en">Pre-order now</span></a>
+    </div>
   </div>
 </header>
 
 <main id="inhalt">
 
 <!-- Hero -->
-<section class="hero" aria-labelledby="hero-title" style="border-top:0">
-  <div class="wrap stack">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
     <div>
       <p class="eyebrow"><span lang="de">Seit 1987 in Ihrem Viertel</span><span lang="en">Baking in your neighborhood since 1987</span></p>
       <h1 id="hero-title"><span lang="de">Frisch gebacken, jeden Morgen.</span><span lang="en">Freshly baked, every morning.</span></h1>
@@ -48,22 +65,51 @@
         <a class="btn" href="#vorbestellen"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></a>
         <a class="btn-ghost" href="#sortiment"><span lang="de">Sortiment ansehen</span><span lang="en">View products</span></a>
       </div>
+      <div class="hero-tags">
+        <span><span lang="de">Regionales Getreide</span><span lang="en">Regional grain</span></span>
+        <span><span lang="de">Ohne Backmischung</span><span lang="en">No baking mixes</span></span>
+        <span><span lang="de">Glutenfreies Angebot auf Anfrage</span><span lang="en">Gluten-free on request</span></span>
+      </div>
     </div>
-    <figure class="hero-photo" style="margin:0">
-      <img src="photos/team.jpg" alt="Bäcker holt frisch gebackenes Brot aus dem Ofen" width="1600" height="1067">
+    <figure class="hero-media" style="margin:0">
+      <img src="photos/team-1600.webp" srcset="photos/team-800.webp 800w, photos/team-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Bäcker holt frisch gebackenes Brot aus dem Ofen" width="2400" height="1600">
+      <figcaption class="hero-badge">
+        <strong><span lang="de">Heute frisch: Sauerteigbrot</span><span lang="en">Today fresh: sourdough loaf</span></strong>
+        <span><span lang="de">Ab 06:30 Uhr in der Filiale</span><span lang="en">From 6:30 a.m. at the shop</span></span>
+      </figcaption>
     </figure>
   </div>
+</section>
+
+<!-- Stats -->
+<div class="stats" aria-label="Kennzahlen">
+  <div class="wrap stats-grid">
+    <div><strong>1987</strong><span><span lang="de">Gegründet</span><span lang="en">Founded</span></span></div>
+    <div><strong>04:30</strong><span><span lang="de">Erster Ofen</span><span lang="en">First oven</span></span></div>
+    <div><strong>12</strong><span><span lang="de">Sorten täglich</span><span lang="en">Varieties daily</span></span></div>
+    <div><strong>48 h</strong><span><span lang="de">Teigführung Sauerteig</span><span lang="en">Sourdough dough time</span></span></div>
+  </div>
+</div>
+
+<!-- Tagesangebot -->
+<section aria-labelledby="angebot-title">
   <div class="wrap">
-    <div class="trust">
-      <div><strong>1987</strong><span><span lang="de">Gegründet</span><span lang="en">Founded</span></span></div>
-      <div><strong>04:30</strong><span><span lang="de">Erster Ofen</span><span lang="en">First oven</span></span></div>
-      <div><strong>12</strong><span><span lang="de">Sorten täglich</span><span lang="en">Varieties daily</span></span></div>
+    <div class="offer">
+      <div>
+        <p class="eyebrow"><span lang="de">Tagesangebot</span><span lang="en">Daily offer</span></p>
+        <h2 id="angebot-title"><span lang="de">Zwei Croissants und ein Kaffee</span><span lang="en">Two croissants and a coffee</span></h2>
+        <p><span lang="de">Jeden Vormittag bis 10 Uhr, solange der Vorrat reicht. Ideal für den Weg zur Arbeit.</span><span lang="en">Every morning until 10 a.m., while stock lasts. Perfect for the commute.</span></p>
+      </div>
+      <div>
+        <p class="price-big" style="margin-bottom:var(--s4)">5,90 €</p>
+        <a class="btn btn-light" href="#vorbestellen"><span lang="de">Angebot vormerken</span><span lang="en">Reserve the offer</span></a>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- Sortiment -->
-<section id="sortiment" aria-labelledby="sortiment-title">
+<section id="sortiment" class="band" aria-labelledby="sortiment-title">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow"><span lang="de">Sortiment</span><span lang="en">Products</span></p>
@@ -72,16 +118,16 @@
     </div>
     <div class="grid">
       <article class="card">
-        <img src="photos/bread.jpg" alt="Brotlaibe und Brötchen in einem Korb" width="2400" height="2289" loading="lazy">
+        <img src="photos/bread-1600.webp" srcset="photos/bread-800.webp 800w, photos/bread-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Brotlaibe und Brötchen in einem Korb" width="2400" height="2289" loading="lazy">
         <div class="body">
           <span class="tag"><span lang="de">Sauerteig</span><span lang="en">Sourdough</span></span>
           <h3><span lang="de">Sauerteigbrot</span><span lang="en">Sourdough loaf</span></h3>
-          <p><span lang="de">48 Stunden Teigführung, knuspriger Boden, saftige Krume.</span><span lang="en">48 hours of dough fermentation, crisp crust, moist crumb.</span></p>
-          <div class="row"><span class="price">4,80 €</span><a class="btn-ghost" href="#vorbestellen"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></a></div>
+          <p><span lang="de">48 Stunden Teigführung, knuspriger Boden, saftige Krume. Hält sich drei Tage.</span><span lang="en">48 hours of dough fermentation, crisp crust, moist crumb. Stays fresh for three days.</span></p>
+          <div class="row"><span class="price">4,80 € <small>/ 750 g</small></span><a class="btn-ghost" href="#vorbestellen"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></a></div>
         </div>
       </article>
       <article class="card">
-        <img src="photos/pastry.jpg" alt="Buttercroissants auf einem hellen Teller" width="1600" height="2400" loading="lazy">
+        <img src="photos/pastry-1600.webp" srcset="photos/pastry-800.webp 800w, photos/pastry-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Buttercroissants auf einem hellen Teller" width="1600" height="2400" loading="lazy">
         <div class="body">
           <span class="tag"><span lang="de">Gebäck</span><span lang="en">Pastry</span></span>
           <h3><span lang="de">Butter-Croissant</span><span lang="en">Butter croissant</span></h3>
@@ -90,7 +136,7 @@
         </div>
       </article>
       <article class="card">
-        <div class="placeholder" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+        <div class="ph" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
         <div class="body">
           <span class="tag"><span lang="de">Kuchen</span><span lang="en">Cake</span></span>
           <h3><span lang="de">Apfelkuchen</span><span lang="en">Apple cake</span></h3>
@@ -99,11 +145,70 @@
         </div>
       </article>
     </div>
+
+    <div style="margin-top:var(--s8)">
+      <h3 style="margin-bottom:var(--s5)"><span lang="de">Weitere Brote und Gebäck</span><span lang="en">More breads and pastries</span></h3>
+      <div class="grid" style="gap:var(--s5)">
+        <div class="list">
+          <div><strong><span lang="de">Roggenbrot</span><span lang="en">Rye bread</span></strong><b>4,20 €</b></div>
+          <div><strong><span lang="de">Laugenbrezel</span><span lang="en">Lye pretzel</span></strong><b>1,80 €</b></div>
+          <div><strong><span lang="de">Bienenstich</span><span lang="en">Bee sting cake</span></strong><b>2,90 €</b></div>
+        </div>
+        <div class="list">
+          <div><strong><span lang="de">Dinkelbrötchen</span><span lang="en">Spelt rolls</span></strong><b>0,85 €</b></div>
+          <div><strong><span lang="de">Mandelhörnchen</span><span lang="en">Almond horn</span></strong><b>1,95 €</b></div>
+          <div><strong><span lang="de">Käsestange</span><span lang="en">Cheese stick</span></strong><b>1,60 €</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Frühstück & Feiern -->
+<section id="fruehstueck" aria-labelledby="fruehstueck-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span lang="de">Frühstück &amp; Feiern</span><span lang="en">Breakfast &amp; events</span></p>
+      <h2 id="fruehstueck-title"><span lang="de">Frühstück für Zuhause, Büro und Feiern</span><span lang="en">Breakfast at home, at the office and for events</span></h2>
+      <p><span lang="de">Bestellen Sie bis 18 Uhr am Vortag. Wir liefern im Umkreis von 5 km oder Sie holen ab.</span><span lang="en">Order by 6 p.m. the day before. We deliver within 5 km or you can pick up.</span></p>
+    </div>
+    <div class="bundles">
+      <article class="bundle">
+        <h3><span lang="de">Frühstück für zwei</span><span lang="en">Breakfast for two</span></h3>
+        <p class="amount">14,90 €</p>
+        <ul>
+          <li><span lang="de">2 Brötchen, 1 Croissant</span><span lang="en">2 rolls, 1 croissant</span></li>
+          <li><span lang="de">Butter, Marmelade, Honig</span><span lang="en">Butter, jam, honey</span></li>
+          <li><span lang="de">Ein Stück Kuchen</span><span lang="en">One slice of cake</span></li>
+        </ul>
+        <a class="btn-ghost" href="#vorbestellen"><span lang="de">Bundle vorbestellen</span><span lang="en">Pre-order bundle</span></a>
+      </article>
+      <article class="bundle featured">
+        <h3><span lang="de">Familienfrühstück</span><span lang="en">Family breakfast</span></h3>
+        <p class="amount">29,90 €</p>
+        <ul>
+          <li><span lang="de">Für vier Personen</span><span lang="en">For four people</span></li>
+          <li><span lang="de">Brot, Brötchen, Croissants</span><span lang="en">Bread, rolls, croissants</span></li>
+          <li><span lang="de">Aufschnitt und Eier auf Wunsch</span><span lang="en">Cold cuts and eggs on request</span></li>
+        </ul>
+        <a class="btn" href="#vorbestellen"><span lang="de">Familienbox wählen</span><span lang="en">Choose family box</span></a>
+      </article>
+      <article class="bundle">
+        <h3><span lang="de">Buffet für Feiern</span><span lang="en">Buffet for events</span></h3>
+        <p class="amount">ab 6,50 €</p>
+        <ul>
+          <li><span lang="de">Pro Person, ab 10 Gästen</span><span lang="en">Per person, from 10 guests</span></li>
+          <li><span lang="de">Brote, Gebäck, Kuchen</span><span lang="en">Breads, pastries, cakes</span></li>
+          <li><span lang="de">Lieferung und Aufbau inklusive</span><span lang="en">Delivery and setup included</span></li>
+        </ul>
+        <a class="btn-ghost" href="#vorbestellen"><span lang="de">Angebot anfragen</span><span lang="en">Request a quote</span></a>
+      </article>
+    </div>
   </div>
 </section>
 
 <!-- Backprozess -->
-<section id="prozess" class="tint" aria-labelledby="prozess-title">
+<section id="prozess" class="band-butter" aria-labelledby="prozess-title">
   <div class="wrap">
     <div class="section-head">
       <p class="eyebrow"><span lang="de">Backprozess</span><span lang="en">Process</span></p>
@@ -126,24 +231,28 @@
       <p class="eyebrow"><span lang="de">Galerie</span><span lang="en">Gallery</span></p>
       <h2 id="galerie-title"><span lang="de">Ein Blick in die Backstube</span><span lang="en">A look inside the bakery</span></h2>
     </div>
-    <div class="gallery">
-      <figure><img src="photos/hero.jpg" alt="Bäcker sitzt in der Backstube neben Brot" loading="lazy" width="1600" height="2400"><figcaption><span lang="de">Pause zwischen zwei Schichten</span><span lang="en">A break between two shifts</span></figcaption></figure>
-      <figure><img src="photos/bread.jpg" alt="Frisches Brot in einem Korb" loading="lazy" width="2400" height="2289"><figcaption><span lang="de">Brötchen aus dem Ofen</span><span lang="en">Rolls straight from the oven</span></figcaption></figure>
-      <figure><img src="photos/pastry.jpg" alt="Croissants auf einem Teller" loading="lazy" width="1600" height="2400"><figcaption><span lang="de">Butter-Croissants</span><span lang="en">Butter croissants</span></figcaption></figure>
-      <figure><img src="photos/team.jpg" alt="Bäcker am Ofen" loading="lazy" width="2400" height="1600"><figcaption><span lang="de">Team am Ofen</span><span lang="en">Team at the oven</span></figcaption></figure>
+    <div class="gallery carousel">
+      <figure class="wide"><img src="photos/team-1600.webp" srcset="photos/team-800.webp 800w, photos/team-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Bäcker am Ofen in der Backstube" loading="lazy" width="2400" height="1600"><figcaption><span lang="de">Team am Ofen</span><span lang="en">Team at the oven</span></figcaption></figure>
+      <figure><img src="photos/hero-1600.webp" srcset="photos/hero-800.webp 800w, photos/hero-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Bäcker sitzt in der Backstube neben Brot" loading="lazy" width="1600" height="2400"><figcaption><span lang="de">Pause zwischen zwei Schichten</span><span lang="en">A break between two shifts</span></figcaption></figure>
+      <figure><img src="photos/bread-1600.webp" srcset="photos/bread-800.webp 800w, photos/bread-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Frisches Brot in einem Korb" loading="lazy" width="2400" height="2289"><figcaption><span lang="de">Brötchen aus dem Ofen</span><span lang="en">Rolls straight from the oven</span></figcaption></figure>
+      <figure><img src="photos/pastry-1600.webp" srcset="photos/pastry-800.webp 800w, photos/pastry-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Croissants auf einem Teller" loading="lazy" width="1600" height="2400"><figcaption><span lang="de">Butter-Croissants</span><span lang="en">Butter croissants</span></figcaption></figure>
     </div>
   </div>
 </section>
 
 <!-- Über uns -->
-<section id="ueber" class="tint" aria-labelledby="ueber-title">
+<section id="ueber" class="band" aria-labelledby="ueber-title">
   <div class="wrap story">
-    <img src="photos/hero.jpg" alt="Bäcker in der Backstube" loading="lazy" width="1600" height="2400">
+    <figure class="story-media" style="margin:0"><img src="photos/hero-1600.webp" srcset="photos/hero-800.webp 800w, photos/hero-1600.webp 1600w" sizes="(min-width:900px) 45vw, 92vw" decoding="async" alt="Bäcker in der Backstube" loading="lazy" width="1600" height="2400"></figure>
     <div>
       <p class="eyebrow"><span lang="de">Über uns</span><span lang="en">About us</span></p>
       <h2 id="ueber-title"><span lang="de">Drei Generationen, ein Rezept</span><span lang="en">Three generations, one recipe</span></h2>
-      <p><span lang="de">Die Familie führt die Bäckerei seit 1987. Unsere Bäcker arbeiten nachts, damit Sie morgens frisches Brot bekommen. Wir verwenden regionale Zutaten, kurze Lieferwege und keine Backmischungen.</span><span lang="en">The family has run the bakery since 1987. Our bakers work through the night so you get fresh bread in the morning. We use regional ingredients, short supply routes and no baking mixes.</span></p>
-      <p><span lang="de">Auf Wunsch backen wir auch für Feiern, Firmenfeste und Frühstücksbuffets.</span><span lang="en">On request we also bake for celebrations, company events and breakfast buffets.</span></p>
+      <p><span lang="de">Die Familie führt die Bäckerei seit 1987. Unsere Bäcker arbeiten nachts, damit Sie morgens frisches Brot bekommen.</span><span lang="en">The family has run the bakery since 1987. Our bakers work through the night so you get fresh bread in the morning.</span></p>
+      <ul class="checks">
+        <li><div><b><span lang="de">Regionale Zutaten</span><span lang="en">Regional ingredients</span></b><span><span lang="de">Mehl von Mühlen aus dem Umland, kurze Lieferwege.</span><span lang="en">Flour from mills in the surrounding region, short supply routes.</span></span></div></li>
+        <li><div><b><span lang="de">Keine Backmischungen</span><span lang="en">No baking mixes</span></b><span><span lang="de">Jedes Rezept wird in der Backstube von Hand angesetzt.</span><span lang="en">Every recipe is mixed by hand in the bakery.</span></span></div></li>
+        <li><div><b><span lang="de">Feiern und Firmenevents</span><span lang="en">Celebrations and company events</span></b><span><span lang="de">Wir backen für Geburtstage, Firmenfeste und Frühstücksbuffets.</span><span lang="en">We bake for birthdays, company parties and breakfast buffets.</span></span></div></li>
+      </ul>
     </div>
   </div>
 </section>
@@ -154,24 +263,57 @@
     <div class="section-head">
       <p class="eyebrow"><span lang="de">Stimmen</span><span lang="en">Reviews</span></p>
       <h2 id="bewertungen-title"><span lang="de">Was Kundinnen und Kunden sagen</span><span lang="en">What our customers say</span></h2>
-      <p><span lang="de">Beispielbewertungen für dieses Musterprojekt.</span><span lang="en">Example reviews for this sample project.</span></p>
+      <div class="rating" aria-label="Beispielbewertung 4,9 von 5"><span class="stars" aria-hidden="true">★★★★★</span><span>4,9 / 5</span><span style="font-weight:400;color:var(--muted)"><span lang="de">Beispielwert</span><span lang="en">sample value</span></span></div>
     </div>
-    <div class="reviews">
-      <figure class="review" style="margin:0"><p><span lang="de">„Das Sauerteigbrot ist das beste in der Gegend. Ich hole es jeden Morgen.“</span><span lang="en">“The sourdough is the best around. I pick it up every morning.”</span></p><small>Anna K. · <span lang="de">Stammkundin</span><span lang="en">Regular customer</span></small></figure>
-      <figure class="review" style="margin:0"><p><span lang="de">„Vorbestellung hat perfekt geklappt, das Buffet war ein Hit.“</span><span lang="en">“The pre-order was perfect and the buffet was a hit.”</span></p><small>Markus R. · <span lang="de">Firmenfeier</span><span lang="en">Company event</span></small></figure>
+    <div class="reviews carousel">
+      <figure class="review"><p><span lang="de">„Das Sauerteigbrot ist das beste in der Gegend. Ich hole es jeden Morgen.“</span><span lang="en">“The sourdough is the best around. I pick it up every morning.”</span></p><footer><b>Anna K.</b> · <span lang="de">Stammkundin</span><span lang="en">Regular customer</span></footer></figure>
+      <figure class="review"><p><span lang="de">„Die Vorbestellung hat perfekt geklappt, das Buffet war ein Hit bei unserer Firmenfeier.“</span><span lang="en">“The pre-order worked perfectly and the buffet was a hit at our company party.”</span></p><footer><b>Markus R.</b> · <span lang="de">Firmenfeier</span><span lang="en">Company event</span></footer></figure>
+      <figure class="review"><p><span lang="de">„Die Croissants sind am Morgen einfach unschlagbar, mit echter Butter und perfekt blättrig.“</span><span lang="en">“The croissants are unbeatable in the morning, with real butter and perfect layers.”</span></p><footer><b>Lea S.</b> · <span lang="de">Frühaufsteherin</span><span lang="en">Early bird</span></footer></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="band" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow"><span lang="de">Fragen</span><span lang="en">Questions</span></p>
+      <h2 id="faq-title"><span lang="de">Häufige Fragen</span><span lang="en">Frequently asked questions</span></h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary><span lang="de">Wie weit im Voraus kann ich vorbestellen?</span><span lang="en">How far ahead can I pre-order?</span></summary>
+        <p><span lang="de">Bis zu sieben Tage. Für Feiern bitten wir um zwei Tage Vorlauf, bei Buffets um fünf.</span><span lang="en">Up to seven days. For events we ask for two days' notice, for buffets five.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Gibt es glutenfreie Produkte?</span><span lang="en">Do you have gluten-free products?</span></summary>
+        <p><span lang="de">Wir bieten auf Anfrage glutenfreies Brot an. Bitte melden Sie sich vorher, damit wir planen können.</span><span lang="en">We offer gluten-free bread on request. Please let us know in advance so we can plan.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Kann ich Brot einfrieren?</span><span lang="en">Can I freeze bread?</span></summary>
+        <p><span lang="de">Ja. Brot lässt sich in Scheiben portioniert einfrieren und bei Bedarf im Toaster aufbacken.</span><span lang="en">Yes. Freeze bread in portioned slices and toast them when needed.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Wie erreiche ich Sie am Sonntag?</span><span lang="en">How do I reach you on Sunday?</span></summary>
+        <p><span lang="de">Sonntags bleibt die Filiale geschlossen. Bestellungen für Montag nehmen wir per E-Mail entgegen.</span><span lang="en">The shop is closed on Sundays. We take orders for Monday by email.</span></p>
+      </details>
     </div>
   </div>
 </section>
 
 <!-- Vorbestellen -->
-<section id="vorbestellen" class="tint" aria-labelledby="vorbestellen-title">
+<section id="vorbestellen" aria-labelledby="vorbestellen-title">
   <div class="wrap info">
     <div>
       <p class="eyebrow"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></p>
       <h2 id="vorbestellen-title"><span lang="de">Ihre Lieblingsstücke reservieren</span><span lang="en">Reserve your favorites</span></h2>
-      <p><span lang="de">Wir bestätigen Ihre Bestellung in der Regel am selben Tag. Abholung in der Filiale.</span><span lang="en">We usually confirm your order the same day. Pickup at the shop.</span></p>
+      <p><span lang="de">Wir bestätigen Ihre Bestellung in der Regel am selben Tag. Abholung in der Filiale oder Lieferung im Umkreis von 5 km.</span><span lang="en">We usually confirm your order the same day. Pick up at the shop or delivery within 5 km.</span></p>
+      <ul class="checks" style="margin-top:var(--s5)">
+        <li><div><b><span lang="de">Bestätigung am selben Tag</span><span lang="en">Confirmed the same day</span></b></div></li>
+        <li><div><b><span lang="de">Kostenlos stornieren bis 18 Uhr</span><span lang="en">Free cancellation until 6 p.m.</span></b></div></li>
+      </ul>
     </div>
-    <div>
+    <div class="form-card">
       <form data-order-form aria-describedby="order-note">
         <label><span lang="de">Name</span><span lang="en">Name</span><input type="text" name="name" required autocomplete="name"></label>
         <label><span lang="de">E-Mail oder Telefon</span><span lang="en">Email or phone</span><input type="text" name="contact" required autocomplete="email"></label>
@@ -180,6 +322,7 @@
             <option value="brot">Sauerteigbrot</option>
             <option value="croissant">Butter-Croissant</option>
             <option value="kuchen">Apfelkuchen</option>
+            <option value="fruehstueck">Frühstücksbox</option>
           </select>
         </label>
         <label><span lang="de">Abholtag</span><span lang="en">Pickup day</span><input type="date" name="date" required></label>
@@ -193,7 +336,7 @@
 </section>
 
 <!-- Kontakt -->
-<section id="kontakt" aria-labelledby="kontakt-title">
+<section id="kontakt" class="band" aria-labelledby="kontakt-title">
   <div class="wrap info">
     <div>
       <p class="eyebrow"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></p>
@@ -208,7 +351,7 @@
       <h3><span lang="de">Kontakt</span><span lang="en">Contact</span></h3>
       <p>Musterstraße 12<br>80331 München</p>
       <p><a href="tel:+498900000">+49 89 000000</a><br><a href="mailto:info@beispiel.de">info@beispiel.de</a></p>
-      <p class="form-note"><span lang="de">Fiktive Adresse und Kontaktdaten für ein Musterprojekt.</span><span lang="en">Fictional address and contact details for a sample project.</span></p>
+      <p class="form-note" style="color:var(--cocoa-muted)"><span lang="de">Fiktive Adresse und Kontaktdaten für ein Musterprojekt.</span><span lang="en">Fictional address and contact details for a sample project.</span></p>
     </div>
   </div>
 </section>
@@ -219,12 +362,13 @@
   <div class="wrap foot">
     <div>
       <h3>Bäckerei Morgenbrot</h3>
-      <p><span lang="de">Handwerk seit 1987.</span><span lang="en">Craft since 1987.</span></p>
+      <p><span lang="de">Handwerk seit 1987. Brot, Gebäck und Feiern aus der eigenen Backstube.</span><span lang="en">Craft since 1987. Bread, pastries and events from our own bakery.</span></p>
     </div>
     <div>
       <h3><span lang="de">Navigation</span><span lang="en">Navigation</span></h3>
       <ul>
         <li><a href="#sortiment"><span lang="de">Sortiment</span><span lang="en">Products</span></a></li>
+        <li><a href="#fruehstueck"><span lang="de">Frühstück &amp; Feiern</span><span lang="en">Breakfast &amp; events</span></a></li>
         <li><a href="#vorbestellen"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></a></li>
         <li><a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a></li>
       </ul>
