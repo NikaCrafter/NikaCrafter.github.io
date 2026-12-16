@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Zahnarztpraxis Sonnenlicht – Musterprojekt. Allgemeine und ästhetische Zahnheilkunde, Kinderzahnheilkunde und Akuttermine am selben Tag. / Sample project for a dental practice website.">
+<title>Zahnarztpraxis Sonnenlicht · Musterprojekt</title>
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://nikacrafter.github.io/examples/dentist/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1C7C7D">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zahnarztpraxis Sonnenlicht · Musterprojekt">
+<meta property="og:url" content="https://nikacrafter.github.io/examples/dentist/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dentist","name":"Zahnarztpraxis Sonnenlicht (Musterprojekt)","description":"Allgemeine und ästhetische Zahnheilkunde, Kinderzahnheilkunde und Akuttermine am selben Tag in München. Fiktive Beispieldaten.","telephone":"+49 89 000000","email":"praxis@beispiel.de","address":{"@type":"PostalAddress","streetAddress":"Musterstraße 3","postalCode":"80331","addressLocality":"München","addressCountry":"DE"},"openingHours":["Mo-Fr 08:00-18:00","Sa 09:00-12:00"],"priceRange":"€€"}</script>
+</head>
+<body>
+<a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+<header class="site-head" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Zahnarztpraxis Sonnenlicht</a>
+    <nav class="nav" aria-label="Hauptnavigation / Main navigation">
+      <a href="#leistungen"><span lang="de">Leistungen</span><span lang="en">Services</span></a>
+      <a href="#team"><span lang="de">Team</span><span lang="en">Team</span></a>
+      <a href="#ablauf"><span lang="de">Ablauf</span><span lang="en">Process</span></a>
+      <a href="#preise"><span lang="de">Preise</span><span lang="en">Prices</span></a>
+      <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="head-actions">
+      <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span lang="de">Menü</span><span lang="en">Menu</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobile-nav" data-mobile-nav>
+    <div class="wrap">
+      <a href="#leistungen"><span lang="de">Leistungen</span><span lang="en">Services</span></a>
+      <a href="#team"><span lang="de">Team</span><span lang="en">Team</span></a>
+      <a href="#ablauf"><span lang="de">Ablauf</span><span lang="en">Process</span></a>
+      <a href="#preise"><span lang="de">Preise</span><span lang="en">Prices</span></a>
+      <a href="#bewertungen"><span lang="de">Stimmen</span><span lang="en">Reviews</span></a>
+      <a href="#faq"><span lang="de">Fragen</span><span lang="en">Questions</span></a>
+      <a href="leistungen/implants.html"><span lang="de">Implantate</span><span lang="en">Implants</span></a>
+      <a href="leistungen/cleaning.html"><span lang="de">Zahnreinigung</span><span lang="en">Cleaning</span></a>
+      <a class="nav-cta" href="#termin"><span lang="de">Termin buchen</span><span lang="en">Book appointment</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+
+<!-- Hero: split layout with booking panel -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-split">
+    <div>
+      <span class="kicker"><span lang="de">Zahnarztpraxis in München-Altstadt · Musterprojekt</span><span lang="en">Dental practice in Munich · sample project</span></span>
+      <h1 id="hero-title"><span lang="de">Gesunde Zähne, ohne Angst im Behandlungsstuhl.</span><span lang="en">Healthy teeth, without fear in the chair.</span></h1>
+      <p class="lead"><span lang="de">Allgemeine und ästhetische Zahnheilkunde, Kinderzahnheilkunde und Akuttermine am selben Tag. Ein Team aus drei Zahnärztinnen und Zahnärzten, das Ihnen Schritt für Schritt erklärt, was passiert.</span><span lang="en">General and cosmetic dentistry, children's dentistry and same-day emergency slots. A team of three dentists who explain each step before it happens.</span></p>
+      <div class="btn-row">
+        <a class="btn" href="#termin"><span lang="de">Termin buchen</span><span lang="en">Book appointment</span></a>
+        <a class="btn-line" href="tel:+4989000000"><span lang="de">Notfall anrufen</span><span lang="en">Call for emergencies</span></a>
+      </div>
+      <ul class="hero-chips">
+        <li><span lang="de">Kassen- und Privatpatienten</span><span lang="en">Statutory and private patients</span></li>
+        <li><span lang="de">Barrierefreier Zugang</span><span lang="en">Step-free access</span></li>
+        <li><span lang="de">Englisch sprechend</span><span lang="en">English spoken</span></li>
+      </ul>
+    </div>
+    <aside class="panel" aria-labelledby="slot-title">
+      <h2 id="slot-title"><span lang="de">Freie Termine heute</span><span lang="en">Open slots today</span></h2>
+      <p><span lang="de">Beispielanzeige. Tagesaktuelle Zeiten bietet die Praxis am Telefon an.</span><span lang="en">Sample display. The practice offers live times by phone.</span></p>
+      <ul class="slot-list">
+        <li><b><span lang="de">Akuttermin</span><span lang="en">Emergency slot</span></b><span class="free"><span lang="de">ab 14:30</span><span lang="en">from 2:30 p.m.</span></span></li>
+        <li><b><span lang="de">Prophylaxe</span><span lang="en">Cleaning</span></b><span class="free"><span lang="de">morgen 09:00</span><span lang="en">tomorrow 9:00 a.m.</span></span></li>
+        <li><b><span lang="de">Kinderuntersuchung</span><span lang="en">Children's check-up</span></b><span class="free"><span lang="de">Do 15:15</span><span lang="en">Thu 3:15 p.m.</span></span></li>
+      </ul>
+      <a class="btn btn-white" href="#termin"><span lang="de">Zur Terminanfrage</span><span lang="en">To the booking request</span></a>
+      <p class="sub"><span lang="de">Notfall? <a href="tel:+4989000000">+49 89 000000</a></span><span lang="en">Emergency? <a href="tel:+4989000000">+49 89 000000</a></span></p>
+    </aside>
+  </div>
+</section>
+
+<!-- Fact strip -->
+<div class="facts" aria-label="Kennzahlen / Key figures">
+  <div class="wrap facts-grid">
+    <div><strong>2011</strong><span><span lang="de">Gegründet (Beispiel)</span><span lang="en">Founded (sample)</span></span></div>
+    <div><strong>3</strong><span><span lang="de">Zahnärzteteam</span><span lang="en">Dentists on the team</span></span></div>
+    <div><strong>4</strong><span><span lang="de">Behandlungszimmer</span><span lang="en">Treatment rooms</span></span></div>
+    <div><strong>24/7</strong><span><span lang="de">Notfall-Hinweise online</span><span lang="en">Emergency guidance online</span></span></div>
+  </div>
+</div>
+
+<!-- Leistungen: accordion list -->
+<section id="leistungen" aria-labelledby="leistungen-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span lang="de">Leistungen</span><span lang="en">Services</span></span>
+      <h2 id="leistungen-title"><span lang="de">Was wir für Sie tun</span><span lang="en">What we do for you</span></h2>
+      <p><span lang="de">Öffnen Sie einen Punkt für Details. Alle Angaben sind Beispieltexte.</span><span lang="en">Open an item for details. All text is sample content.</span></p>
+    </div>
+    <div class="acc">
+      <details open>
+        <summary><span class="no">01</span><span><span lang="de">Prophylaxe und Zahnreinigung</span><span lang="en">Prevention and cleaning</span></span></summary>
+        <div class="inner">
+          <p><span lang="de">Professionelle Reinigung, Fluoridierung und Beratung zur Mundhygiene, alle sechs Monate empfohlen.</span><span lang="en">Professional cleaning, fluoride treatment and hygiene advice, recommended every six months.</span></p>
+          <a href="leistungen/cleaning.html"><span lang="de">Mehr zur Zahnreinigung</span><span lang="en">More about cleaning</span></a>
+        </div>
+      </details>
+      <details>
+        <summary><span class="no">02</span><span><span lang="de">Implantate</span><span lang="en">Implants</span></span></summary>
+        <div class="inner">
+          <p><span lang="de">Festsitzender Zahnersatz mit Titanimplantat, geplant mit digitaler Bildgebung.</span><span lang="en">Fixed tooth replacement with a titanium implant, planned with digital imaging.</span></p>
+          <a href="leistungen/implants.html"><span lang="de">Mehr zu Implantaten</span><span lang="en">More about implants</span></a>
+        </div>
+      </details>
+      <details>
+        <summary><span class="no">03</span><span><span lang="de">Ästhetische Zahnheilkunde</span><span lang="en">Cosmetic dentistry</span></span></summary>
+        <div class="inner"><p><span lang="de">Zahnaufhellung, Veneers und Kompositfüllungen in der Zahnfarbe.</span><span lang="en">Whitening, veneers and composite fillings in tooth colour.</span></p></div>
+      </details>
+      <details>
+        <summary><span class="no">04</span><span><span lang="de">Kinderzahnheilkunde</span><span lang="en">Children's dentistry</span></span></summary>
+        <div class="inner"><p><span lang="de">Ruhige Termine für Kinder, Fissurenversiegelung und spielerische Erklärungen.</span><span lang="en">Calm appointments for children, fissure sealing and playful explanations.</span></p></div>
+      </details>
+      <details>
+        <summary><span class="no">05</span><span><span lang="de">Füllungen und Zahnersatz</span><span lang="en">Fillings and restorations</span></span></summary>
+        <div class="inner"><p><span lang="de">Kronen, Brücken, Prothesen und Füllungen, die Sie gut kauen lassen.</span><span lang="en">Crowns, bridges, dentures and fillings that let you chew comfortably.</span></p></div>
+      </details>
+      <details>
+        <summary><span class="no">06</span><span><span lang="de">Notfall am selben Tag</span><span lang="en">Same-day emergency</span></span></summary>
+        <div class="inner"><p><span lang="de">Akute Schmerzen, Zahnbruch oder Abszess: Wir reservieren täglich freie Plätze für Akutfälle.</span><span lang="en">Acute pain, a broken tooth or an abscess: we keep daily slots free for urgent cases.</span></p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Team: profile tiles, carousel on phones -->
+<section id="team" aria-labelledby="team-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span lang="de">Team</span><span lang="en">Team</span></span>
+      <h2 id="team-title"><span lang="de">Drei Zahnärztinnen und Zahnärzte</span><span lang="en">Three dentists</span></h2>
+      <p><span lang="de">Fiktive Personen für ein Musterprojekt. Fotos folgen.</span><span lang="en">Fictional people for a sample project. Photos to come.</span></p>
+    </div>
+    <div class="team carousel">
+      <article class="tile">
+        <div class="ph" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+        <div class="tile-body">
+          <span><span lang="de">Praxisleitung</span><span lang="en">Practice lead</span></span>
+          <h3>Dr. Mara Beispiel</h3>
+          <p><span lang="de">Allgemeine und ästhetische Zahnheilkunde, Zahnersatz.</span><span lang="en">General and cosmetic dentistry, restorations.</span></p>
+        </div>
+      </article>
+      <article class="tile">
+        <div class="ph" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+        <div class="tile-body">
+          <span><span lang="de">Oralchirurgie</span><span lang="en">Oral surgery</span></span>
+          <h3>Dr. Jonas Probe</h3>
+          <p><span lang="de">Implantologie und Zahnextraktionen.</span><span lang="en">Implantology and tooth extractions.</span></p>
+        </div>
+      </article>
+      <article class="tile">
+        <div class="ph" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+        <div class="tile-body">
+          <span><span lang="de">Kinderzahnheilkunde</span><span lang="en">Children's dentistry</span></span>
+          <h3>Dr. Nina Muster</h3>
+          <p><span lang="de">Prophylaxe und Behandlung für Kinder und Jugendliche.</span><span lang="en">Prevention and treatment for children and teenagers.</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Patient process: horizontal route -->
+<section id="ablauf" aria-labelledby="ablauf-title" style="background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span lang="de">Ablauf für Patientinnen und Patienten</span><span lang="en">The patient journey</span></span>
+      <h2 id="ablauf-title"><span lang="de">Ihr Weg durch die Praxis</span><span lang="en">Your route through the practice</span></h2>
+      <p><span lang="de">Fünf Stationen, jede mit klarer Erklärung. Beispielablauf.</span><span lang="en">Four stations, each with a clear explanation. Sample flow.</span></p>
+    </div>
+    <ol class="route">
+      <li><span class="n">1</span><h3><span lang="de">Anmeldung</span><span lang="en">Check-in</span></h3><p><span lang="de">Online oder telefonisch, mit Versichertenkarte und Anamnesebogen.</span><span lang="en">Online or by phone, with insurance card and medical history form.</span></p></li>
+      <li><span class="n">2</span><h3><span lang="de">Befund</span><span lang="en">Examination</span></h3><p><span lang="de">Untersuchung und Röntgenbild, erklärt am Bildschirm.</span><span lang="en">Examination and X-ray, explained on screen.</span></p></li>
+      <li><span class="n">3</span><h3><span lang="de">Plan</span><span lang="en">Treatment plan</span></h3><p><span lang="de">Kostenvoranschlag schriftlich, vor jeder größeren Maßnahme.</span><span lang="en">A written estimate before any larger treatment.</span></p></li>
+      <li><span class="n">4</span><h3><span lang="de">Behandlung</span><span lang="en">Treatment</span></h3><p><span lang="de">Betäubung und Pausen nach Wunsch, mit Stoppsignal.</span><span lang="en">Anaesthetic and breaks on request, with a stop signal.</span></p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Preise -->
+<section id="preise" aria-labelledby="preise-title">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span lang="de">Preise</span><span lang="en">Prices</span></span>
+      <h2 id="preise-title"><span lang="de">Preisübersicht</span><span lang="en">Price overview</span></h2>
+      <p><span lang="de">Beispielpreise zur Orientierung, keine echten Tarife.</span><span lang="en">Sample prices for orientation only, not real tariffs.</span></p>
+    </div>
+    <div class="table-wrap">
+      <table class="prices">
+        <thead><tr><th scope="col"><span lang="de">Leistung</span><span lang="en">Service</span></th><th scope="col"><span lang="de">Preis</span><span lang="en">Price</span></th></tr></thead>
+        <tbody>
+          <tr><td><span lang="de">Erstuntersuchung mit Befund</span><span lang="en">First examination with findings</span></td><td>45,00 €</td></tr>
+          <tr><td><span lang="de">Professionelle Zahnreinigung</span><span lang="en">Professional tooth cleaning</span></td><td><span lang="de">ab 89,00 €</span><span lang="en">from €89.00</span></td></tr>
+          <tr><td><span lang="de">Kunststofffüllung</span><span lang="en">Composite filling</span></td><td><span lang="de">ab 120,00 €</span><span lang="en">from €120.00</span></td></tr>
+          <tr><td><span lang="de">Zahnaufhellung</span><span lang="en">Teeth whitening</span></td><td><span lang="de">ab 290,00 €</span><span lang="en">from €290.00</span></td></tr>
+          <tr><td><span lang="de">Implantat inkl. Krone (Richtwert)</span><span lang="en">Implant incl. crown (guide value)</span></td><td><span lang="de">ab 2.400,00 €</span><span lang="en">from €2,400.00</span></td></tr>
+          <tr><td><span lang="de">Kinderuntersuchung</span><span lang="en">Children's check-up</span></td><td><span lang="de">Kassenleistung</span><span lang="en">Statutory benefit</span></td></tr>
+          <tr><td><span lang="de">Akutbehandlung</span><span lang="en">Emergency treatment</span></td><td><span lang="de">ab 75,00 €</span><span lang="en">from €75.00</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><span lang="de">Musterpreise. Verbindlich ist der individuelle Kostenvoranschlag.</span><span lang="en">Sample prices. The individual written estimate is binding.</span></p>
+  </div>
+</section>
+
+<!-- Stimmen -->
+<section id="bewertungen" aria-labelledby="bewertungen-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span lang="de">Stimmen</span><span lang="en">Reviews</span></span>
+      <h2 id="bewertungen-title"><span lang="de">Was Patientinnen und Patienten sagen</span><span lang="en">What patients say</span></h2>
+      <p class="score"><span class="stars" aria-hidden="true">★★★★★</span><span aria-label="Beispielbewertung 4,9 von 5 / Sample rating 4.9 out of 5">4,9 / 5</span><span class="muted" style="font-weight:400"><span lang="de">Beispielwert</span><span lang="en">sample value</span></span></p>
+    </div>
+    <div class="carousel">
+      <figure class="quote">
+        <p><span lang="de">„Ich hatte vorher große Angst. Das Team hat jeden Schritt erklärt, und ich saß entspannt im Stuhl.“</span><span lang="en">“I used to be really scared. The team explained every step and I sat relaxed in the chair.”</span></p>
+        <footer><b>Anna K.</b> · <span lang="de">Patientin</span><span lang="en">Patient</span></footer>
+      </figure>
+      <figure class="quote">
+        <p><span lang="de">„Am Samstagmorgen hatte ich einen Zahnbruch. Ich bekam noch am selben Tag einen Akuttermin.“</span><span lang="en">“I broke a tooth on Saturday morning and got an emergency slot the same day.”</span></p>
+        <footer><b>Markus R.</b> · <span lang="de">Notfall</span><span lang="en">Emergency</span></footer>
+      </figure>
+      <figure class="quote">
+        <p><span lang="de">„Unsere Tochter geht gern zur Kontrolle. Die Praxis nimmt sich wirklich Zeit.“</span><span lang="en">“Our daughter likes going to her check-ups. The practice really takes its time.”</span></p>
+        <footer><b>Lea S.</b> · <span lang="de">Elternteil</span><span lang="en">Parent</span></footer>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker"><span lang="de">Fragen</span><span lang="en">Questions</span></span>
+      <h2 id="faq-title"><span lang="de">Häufige Fragen</span><span lang="en">Frequently asked questions</span></h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary><span lang="de">Wie schnell bekomme ich einen Akuttermin?</span><span lang="en">How quickly can I get an emergency slot?</span></summary>
+        <p><span lang="de">Akutfälle werden am selben Tag eingeplant, sofern es die Zeit erlaubt. Rufen Sie am besten früh am Morgen an.</span><span lang="en">Urgent cases are booked the same day where time allows. Calling early in the morning helps.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Behandeln Sie auch Kinder?</span><span lang="en">Do you treat children?</span></summary>
+        <p><span lang="de">Ja, Dr. Nina Muster behandelt Kinder und Jugendliche. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span><span lang="en">Yes, Dr. Nina Muster treats children and teenagers. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Welche Kosten übernimmt die Kasse?</span><span lang="en">What do statutory insurers cover?</span></summary>
+        <p><span lang="de">Vorsorge und medizinisch notwendige Behandlungen nach Kassenregel. Ästhetische Leistungen zahlen Sie selbst.</span><span lang="en">Preventive care and medically necessary treatment under statutory rules. Cosmetic work is paid privately.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Kann ich einen Termin online absagen?</span><span lang="en">Can I cancel an appointment online?</span></summary>
+        <p><span lang="de">Bitte sagen Sie Termine mindestens 24 Stunden vorher ab. Das Formular ist ein Musterformular.</span><span lang="en">Please cancel at least 24 hours in advance. The form is a sample form.</span></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Terminanfrage -->
+<section id="termin" class="book" aria-labelledby="termin-title">
+  <div class="wrap book-grid">
+    <div>
+      <span class="kicker"><span lang="de">Termin</span><span lang="en">Appointment</span></span>
+      <h2 id="termin-title"><span lang="de">Terminanfrage senden</span><span lang="en">Send a booking request</span></h2>
+      <p><span lang="de">Wir melden uns innerhalb eines Werktags. Bei Schmerzen bitte direkt anrufen.</span><span lang="en">We reply within one working day. In case of pain, please call us directly.</span></p>
+      <ul class="check-list">
+        <li><span><span lang="de">Antwort innerhalb eines Werktags</span><span lang="en">Reply within one working day</span></span></li>
+        <li><span><span lang="de">Akutfälle telefonisch bevorzugt</span><span lang="en">Urgent cases preferably by phone</span></span></li>
+      </ul>
+    </div>
+    <div class="book-card">
+      <form data-order-form aria-describedby="booking-note">
+        <label><span lang="de">Name</span><span lang="en">Name</span><input type="text" name="name" required autocomplete="name"></label>
+        <label><span lang="de">E-Mail oder Telefon</span><span lang="en">Email or phone</span><input type="text" name="contact" required autocomplete="email"></label>
+        <label><span lang="de">Anliegen</span><span lang="en">Reason</span>
+          <select name="service">
+            <option value="prophylaxe">Prophylaxe / Cleaning</option>
+            <option value="implantat">Implantate / Implants</option>
+            <option value="aesthetik">Ästhetik / Cosmetic</option>
+            <option value="kind">Kinderzahnheilkunde / Children's dentistry</option>
+            <option value="notfall">Notfall / Emergency</option>
+          </select>
+        </label>
+        <label><span lang="de">Wunschtag</span><span lang="en">Preferred day</span><input type="date" name="date" required></label>
+        <label><span lang="de">Nachricht (optional)</span><span lang="en">Message (optional)</span><textarea name="message"></textarea></label>
+        <button class="btn" type="submit"><span lang="de">Anfrage senden</span><span lang="en">Send request</span></button>
+        <p class="form-note" id="booking-note"><span lang="de">Musterformular. Es werden keine Daten gesendet.</span><span lang="en">Sample form. No data is sent.</span></p>
+        <div class="form-ok" data-form-ok role="status"><span lang="de">Danke, Ihre Anfrage ist angekommen.</span><span lang="en">Thank you, your request has arrived.</span></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Öffnungszeiten und Kontakt -->
+<section id="kontakt" aria-labelledby="kontakt-title">
+  <div class="wrap info-grid">
+    <div>
+      <span class="kicker"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></span>
+      <h2 id="kontakt-title"><span lang="de">Besuchen Sie uns</span><span lang="en">Visit us</span></h2>
+      <dl class="hours">
+        <div><dt><span lang="de">Montag bis Freitag</span><span lang="en">Monday to Friday</span></dt><dd>08:00–18:00</dd></div>
+        <div><dt><span lang="de">Samstag</span><span lang="en">Saturday</span></dt><dd>09:00–12:00</dd></div>
+        <div><dt><span lang="de">Sonntag</span><span lang="en">Sunday</span></dt><dd><span lang="de">geschlossen</span><span lang="en">closed</span></dd></div>
+      </dl>
+    </div>
+    <div class="contact">
+      <h3><span lang="de">Kontakt</span><span lang="en">Contact</span></h3>
+      <p>Musterstraße 3<br>80331 München</p>
+      <p><a href="tel:+4989000000">+49 89 000000</a><br><a href="mailto:praxis@beispiel.de">praxis@beispiel.de</a></p>
+      <p class="form-note" style="color:#A9D6D6"><span lang="de">Fiktive Adresse und Kontaktdaten für ein Musterprojekt.</span><span lang="en">Fictional address and contact details for a sample project.</span></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <h3>Zahnarztpraxis Sonnenlicht</h3>
+      <p><span lang="de">Zahnmedizin mit Ruhe und Erklärung. Beispieltext für ein Musterprojekt.</span><span lang="en">Dentistry with calm and clear explanations. Sample text for a sample project.</span></p>
+    </div>
+    <div>
+      <h3><span lang="de">Navigation</span><span lang="en">Navigation</span></h3>
+      <ul>
+        <li><a href="#leistungen"><span lang="de">Leistungen</span><span lang="en">Services</span></a></li>
+        <li><a href="#ablauf"><span lang="de">Ablauf</span><span lang="en">Process</span></a></li>
+        <li><a href="#termin"><span lang="de">Termin buchen</span><span lang="en">Book appointment</span></a></li>
+        <li><a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h3><span lang="de">Mehr</span><span lang="en">More</span></h3>
+      <ul>
+        <li><a href="leistungen/implants.html">Implantate / Implants</a></li>
+        <li><a href="leistungen/cleaning.html"><span lang="de">Zahnreinigung</span><span lang="en">Cleaning</span></a></li>
+        <li><a href="#top"><span lang="de">Nach oben</span><span lang="en">Back to top</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap sample">
+    <span lang="de">Musterprojekt · Beispielwebsite für das Portfolio, keine echte Praxis. Alle Namen, Preise und Kontaktdaten sind fiktiv.</span>
+    <span lang="en">Sample project · Portfolio example website, not a real practice. All names, prices and contact details are fictional.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,24 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://nikacrafter.github.io/examples/bakery/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/yoga/</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/sauerteigbrot.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/butter-croissant.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/apfelkuchen.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/roggenbrot.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/laugenbrezel.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/bienenstich.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/dinkelbroetchen.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/mandelhoernchen.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/kaesestange.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/hatha.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/vinyasa.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/yin.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/atem.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/mittagspause.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/kraft.html</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://nikacrafter.github.io/examples/bakery/prozess.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://nikacrafter.github.io/examples/bakery/community.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/apfelkuchen.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/bienenstich.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/butter-croissant.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/dinkelbroetchen.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/kaesestange.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/laugenbrezel.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/mandelhoernchen.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/roggenbrot.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/produkte/sauerteigbrot.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/bakery/prozess.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/dentist/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/dentist/leistungen/cleaning.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/dentist/leistungen/implants.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/fitness/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/fitness/kurse/hiit.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/fitness/kurse/strength.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/friseur/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/friseur/leistungen/color.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/friseur/leistungen/haircut.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/musicians/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/musicians/kurse/guitar.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/musicians/kurse/piano.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/restaurant/gerichte/pasta.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/restaurant/gerichte/tiramisu.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/restaurant/index.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://nikacrafter.github.io/examples/yoga/ablauf.html</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://nikacrafter.github.io/examples/yoga/community.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/yoga/index.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/atem.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/hatha.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/kraft.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/mittagspause.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/vinyasa.html</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://nikacrafter.github.io/examples/yoga/kurse/yin.html</loc><lastmod>2026-12-16</lastmod></url>
 </urlset>

@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Osteria Piazza – Musterprojekt. Italienische Küche mit saisonaler Karte, Mittagstisch, Private Dining und Tischreservierung in München. / Sample project for a restaurant website.">
+<title>Osteria Piazza · Musterprojekt</title>
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://nikacrafter.github.io/examples/restaurant/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2E3A1F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Osteria Piazza · Musterprojekt">
+<meta property="og:url" content="https://nikacrafter.github.io/examples/restaurant/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Osteria Piazza (Musterprojekt)","description":"Italienische Küche mit saisonaler Karte, Mittagstisch und Private Dining in München. Fiktive Beispieldaten.","servesCuisine":"Italian","telephone":"+49 89 000000","email":"tisch@beispiel.de","address":{"@type":"PostalAddress","streetAddress":"Musterstraße 9","postalCode":"80331","addressLocality":"München","addressCountry":"DE"},"openingHours":["Mo-Fr 12:00-22:30","Sa 17:00-23:00","Su 12:00-21:00"],"acceptsReservations":"True","priceRange":"€€"}</script>
+</head>
+<body>
+<a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+<header class="site-head" id="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Osteria Piazza</a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#speisekarte"><span lang="de">Speisekarte</span><span lang="en">Menu</span></a>
+      <a href="#mittag"><span lang="de">Mittagstisch</span><span lang="en">Lunch</span></a>
+      <a href="#events"><span lang="de">Events</span><span lang="en">Events</span></a>
+      <a href="#reservierung"><span lang="de">Reservieren</span><span lang="en">Reserve</span></a>
+      <a href="#besuch"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="head-actions">
+      <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span lang="de">Menü</span><span lang="en">Menu</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobile-nav" data-mobile-nav>
+    <div class="wrap">
+      <a href="#speisekarte"><span lang="de">Speisekarte</span><span lang="en">Menu</span></a>
+      <a href="#mittag"><span lang="de">Mittagstisch</span><span lang="en">Lunch</span></a>
+      <a href="#geschichte"><span lang="de">Unsere Geschichte</span><span lang="en">Our story</span></a>
+      <a href="#events"><span lang="de">Events &amp; Private Dining</span><span lang="en">Events &amp; private dining</span></a>
+      <a href="#team"><span lang="de">Küche</span><span lang="en">Kitchen</span></a>
+      <a href="#faq"><span lang="de">Fragen</span><span lang="en">Questions</span></a>
+      <a class="nav-cta" href="#reservierung"><span lang="de">Tisch reservieren</span><span lang="en">Reserve a table</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="kicker"><span lang="de">Osteria · Nachbarschaft seit 2019</span><span lang="en">Osteria · neighborhood since 2019</span></p>
+      <h1 id="hero-title"><span lang="de">Saisonal kochen, an einem langen Tisch essen.</span><span lang="en">Seasonal cooking, eaten at one long table.</span></h1>
+      <p class="lead"><span lang="de">Eine kleine Osteria mit Karte, die sich mit den Jahreszeiten ändert. Pasta machen wir jeden Morgen selbst.</span><span lang="en">A small osteria with a menu that changes with the seasons. We make our pasta by hand every morning.</span></p>
+      <p class="sample-note"><span lang="de">Musterprojekt: Namen, Adresse, Preise und Gerichte sind fiktiv.</span><span lang="en">Sample project: names, address, prices and dishes are fictional.</span></p>
+      <div class="btn-row">
+        <a class="btn" href="#reservierung"><span lang="de">Tisch reservieren</span><span lang="en">Reserve a table</span></a>
+        <a class="btn-ghost" href="#speisekarte"><span lang="de">Speisekarte ansehen</span><span lang="en">View the menu</span></a>
+      </div>
+      <div class="hero-tags">
+        <span><span lang="de">Saisonale Karte</span><span lang="en">Seasonal menu</span></span>
+        <span><span lang="de">Hausgemachte Pasta</span><span lang="en">House-made pasta</span></span>
+        <span><span lang="de">Vegetarische Gerichte</span><span lang="en">Vegetarian dishes</span></span>
+      </div>
+    </div>
+    <figure class="hero-media" style="margin:0">
+      <div class="ph" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+    </figure>
+  </div>
+</section>
+
+<!-- Mittagstisch: full-width dark green band -->
+<section id="mittag" class="lunch" aria-labelledby="mittag-title">
+  <div class="wrap lunch-grid">
+    <div>
+      <p class="kicker"><span lang="de">Mittagstisch · Mo bis Fr, 12:00–14:30</span><span lang="en">Lunch · Mon to Fri, 12:00–2:30 p.m.</span></p>
+      <h2 id="mittag-title"><span lang="de">Pasta des Tages mit Espresso</span><span lang="en">Pasta of the day with espresso</span></h2>
+      <p><span lang="de">Ein Hauptgericht und ein Espresso zum Mittag, solange die Küche Pasta anbietet. Wochenplan als Musterdaten:</span><span lang="en">One main course and an espresso at lunch, while the kitchen has pasta. Weekly plan as sample data:</span></p>
+      <ol class="week">
+        <li><b>Mo</b><span><span lang="de">Gnocchi, Salbeibutter</span><span lang="en">Gnocchi, sage butter</span></span></li>
+        <li><b>Di</b><span><span lang="de">Risotto mit Zitrone</span><span lang="en">Lemon risotto</span></span></li>
+        <li><b>Mi</b><span><span lang="de">Lasagne alla Bolognese</span><span lang="en">Lasagne alla Bolognese</span></span></li>
+        <li><b>Do</b><span><span lang="de">Fisch des Tages mit Fenchel</span><span lang="en">Fish of the day with fennel</span></span></li>
+        <li><b>Fr</b><span><span lang="de">Tagliatelle, Pesto</span><span lang="en">Tagliatelle, pesto</span></span></li>
+      </ol>
+    </div>
+    <div>
+      <p class="lunch-price">12,90 €</p>
+      <p><span lang="de">Inklusive Espresso. Preis als Musterwert.</span><span lang="en">Espresso included. Price is a sample value.</span></p>
+      <a class="btn btn-light" href="#reservierung"><span lang="de">Mittag reservieren</span><span lang="en">Reserve lunch</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Geschichte: story with pull quote, no image -->
+<section id="geschichte" class="story" aria-labelledby="geschichte-title">
+  <div class="wrap">
+    <div class="story-col">
+      <p class="kicker"><span lang="de">Unsere Geschichte</span><span lang="en">Our story</span></p>
+      <h2 id="geschichte-title"><span lang="de">Ein Raum, eine Küche, ein Rezept pro Jahreszeit</span><span lang="en">One room, one kitchen, one recipe per season</span></h2>
+      <p><span lang="de">Die Osteria Piazza öffnete 2019 als kleines Lokal am Platz. Seitdem wechselt die Karte nach Markt und Saison, und die Gäste sitzen am langen Tisch zusammen.</span><span lang="en">Osteria Piazza opened in 2019 as a small restaurant on the square. Since then the menu has changed with the market and the season, and guests sit together at the long table.</span></p>
+      <blockquote class="pull">
+        <span lang="de">„Wir kochen so, wie wir zu Hause kochen würden, nur mit mehr Töpfen.“</span><span lang="en">“We cook the way we would at home, just with more pots.”</span>
+        <cite><span lang="de">Küchenchef · Musterzitat</span><span lang="en">Head chef · sample quote</span></cite>
+      </blockquote>
+      <p><span lang="de">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</span><span lang="en">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- Speisekarte: menu card, dotted leaders -->
+<section id="speisekarte" aria-labelledby="speisekarte-title">
+  <div class="wrap">
+    <div class="sec-intro">
+      <p class="kicker"><span lang="de">Speisekarte</span><span lang="en">Menu</span></p>
+      <h2 id="speisekarte-title"><span lang="de">Die Karte der Saison</span><span lang="en">The seasonal menu</span></h2>
+      <p><span lang="de">Alle Preise in Euro, Musterwerte. Gerichte mit Namen sind verlinkt.</span><span lang="en">All prices in euro, sample values. Dishes with a name link to their page.</span></p>
+    </div>
+    <div class="menu-card">
+      <div class="menu-cat">
+        <h3><span lang="de">Vorspeisen</span><span lang="en">Starters</span></h3>
+        <p class="cat-note"><span lang="de">Zum Teilen gedacht</span><span lang="en">Meant for sharing</span></p>
+        <ul class="dish-list">
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Bruschetta al pomodoro</span><span lang="en">Bruschetta al pomodoro</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">7,50 €</span></span><span class="dish-desc"><span lang="de">Tomate, Basilikum, Olivenöl</span><span lang="en">Tomato, basil, olive oil</span></span></li>
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Vitello tonnato</span><span lang="en">Vitello tonnato</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">13,50 €</span></span><span class="dish-desc"><span lang="de">Kalbfleisch, Thunfischsauce, Kapern</span><span lang="en">Veal, tuna sauce, capers</span></span></li>
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Burrata mit Saisongemüse</span><span lang="en">Burrata with seasonal vegetables</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">11,80 €</span></span><span class="dish-desc"><span lang="de">Ofengemüse, Brot aus der Pfanne</span><span lang="en">Roasted vegetables, pan bread</span></span></li>
+        </ul>
+      </div>
+      <div class="menu-cat">
+        <h3><span lang="de">Pasta</span><span lang="en">Pasta</span></h3>
+        <p class="cat-note"><span lang="de">Jeden Morgen frisch gemacht</span><span lang="en">Made fresh every morning</span></p>
+        <ul class="dish-list">
+          <li class="dish"><span class="dish-line"><span class="dish-name"><a href="gerichte/pasta.html"><span lang="de">Tagliatelle al ragù</span><span lang="en">Tagliatelle al ragù</span></a></span><span class="dots" aria-hidden="true"></span><span class="dish-price">14,50 €</span></span><span class="dish-desc"><span lang="de">Eierbandnudeln, geschmortes Rindfleisch</span><span lang="en">Egg tagliatelle, braised beef</span></span></li>
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Gnocchi al pesto</span><span lang="en">Gnocchi al pesto</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">14,20 €</span></span><span class="dish-desc"><span lang="de">Kartoffelgnocchi, Basilikumpesto</span><span lang="en">Potato gnocchi, basil pesto</span></span></li>
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Spaghetti aglio e olio</span><span lang="en">Spaghetti aglio e olio</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">11,90 €</span></span><span class="dish-desc"><span lang="de">Knoblauch, Chili, Petersilie</span><span lang="en">Garlic, chili, parsley</span></span></li>
+        </ul>
+      </div>
+      <div class="menu-cat">
+        <h3><span lang="de">Hauptgänge</span><span lang="en">Mains</span></h3>
+        <p class="cat-note"><span lang="de">Vom Grill und aus dem Ofen</span><span lang="en">From the grill and the oven</span></p>
+        <ul class="dish-list">
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Saltimbocca alla romana</span><span lang="en">Saltimbocca alla romana</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">19,50 €</span></span><span class="dish-desc"><span lang="de">Kalbsschnitzel, Salbei, Parmaschinken</span><span lang="en">Veal escalope, sage, prosciutto</span></span></li>
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Branzino al forno</span><span lang="en">Branzino al forno</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">22,00 €</span></span><span class="dish-desc"><span lang="de">Wolfsbarsch, Zitrone, Kräuter</span><span lang="en">Sea bass, lemon, herbs</span></span></li>
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Melanzane alla parmigiana</span><span lang="en">Melanzane alla parmigiana</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">15,80 €</span></span><span class="dish-desc"><span lang="de">Vegetarisch: Aubergine, Tomate, Büffelmozzarella</span><span lang="en">Vegetarian: aubergine, tomato, buffalo mozzarella</span></span></li>
+        </ul>
+      </div>
+      <div class="menu-cat">
+        <h3><span lang="de">Desserts</span><span lang="en">Desserts</span></h3>
+        <p class="cat-note"><span lang="de">Zum Abschluss</span><span lang="en">To finish</span></p>
+        <ul class="dish-list">
+          <li class="dish"><span class="dish-line"><span class="dish-name"><a href="gerichte/tiramisu.html"><span lang="de">Tiramisu</span><span lang="en">Tiramisu</span></a></span><span class="dots" aria-hidden="true"></span><span class="dish-price">7,50 €</span></span><span class="dish-desc"><span lang="de">Mascarpone, Löffelbiskuit, Espresso</span><span lang="en">Mascarpone, ladyfingers, espresso</span></span></li>
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Panna cotta</span><span lang="en">Panna cotta</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">6,80 €</span></span><span class="dish-desc"><span lang="de">Mit Saisonfrüchten</span><span lang="en">With seasonal fruit</span></span></li>
+          <li class="dish"><span class="dish-line"><span class="dish-name"><span lang="de">Affogato</span><span lang="en">Affogato</span></span><span class="dots" aria-hidden="true"></span><span class="dish-price">5,50 €</span></span><span class="dish-desc"><span lang="de">Vanilleeis, Espresso</span><span lang="en">Vanilla ice cream, espresso</span></span></li>
+        </ul>
+      </div>
+    </div>
+    <p class="menu-foot"><span lang="de">Allergene auf Anfrage. Alle Preise sind Musterdaten.</span><span lang="en">Allergens on request. All prices are sample data.</span></p>
+  </div>
+</section>
+
+<!-- Events & Private Dining -->
+<section id="events" aria-labelledby="events-title">
+  <div class="wrap">
+    <div class="sec-intro">
+      <p class="kicker"><span lang="de">Events &amp; Private Dining</span><span lang="en">Events &amp; private dining</span></p>
+      <h2 id="events-title"><span lang="de">Ein eigener Raum für bis zu 24 Gäste</span><span lang="en">A private room for up to 24 guests</span></h2>
+      <p><span lang="de">Geburtstage, Firmenessen oder ein Weinabend. Menü und Getränke stellen wir nach Ihren Wünschen zusammen.</span><span lang="en">Birthdays, company dinners or a wine evening. We put together the menu and drinks to your wishes.</span></p>
+    </div>
+    <div class="events">
+      <article class="event">
+        <span class="num">01</span>
+        <h3><span lang="de">Geburtstage</span><span lang="en">Birthdays</span></h3>
+        <p><span lang="de">Ein gedeckter Tisch, eine Torte aus der Küche und Musik nach Wunsch.</span><span lang="en">A set table, a cake from the kitchen and music of your choice.</span></p>
+        <p class="from"><span lang="de">ab 890 € · Musterpreis</span><span lang="en">from 890 € · sample price</span></p>
+      </article>
+      <article class="event">
+        <span class="num">02</span>
+        <h3><span lang="de">Firmenessen</span><span lang="en">Company dinners</span></h3>
+        <p><span lang="de">Gesetztes Menü mit Rechnung, Beamer und Raum für Gespräche.</span><span lang="en">A set menu with invoicing, a projector and room for conversation.</span></p>
+        <p class="from"><span lang="de">ab 65 € pro Person · Musterpreis</span><span lang="en">from 65 € per person · sample price</span></p>
+      </article>
+      <article class="event">
+        <span class="num">03</span>
+        <h3><span lang="de">Weinabende</span><span lang="en">Wine evenings</span></h3>
+        <p><span lang="de">Vier Weine aus einer Region, dazu passende Teller. Lorem ipsum dolor sit amet.</span><span lang="en">Four wines from one region, with matching plates. Lorem ipsum dolor sit amet.</span></p>
+        <p class="from"><span lang="de">Auf Anfrage</span><span lang="en">On request</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Küche: chef carousel, two placeholders -->
+<section id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <div class="sec-intro">
+      <p class="kicker"><span lang="de">Küche</span><span lang="en">Kitchen</span></p>
+      <h2 id="team-title"><span lang="de">Wer am Herd steht</span><span lang="en">Who stands at the stove</span></h2>
+      <p><span lang="de">Platzhalter für das Küchenteam. Namen und Fotos folgen.</span><span lang="en">Placeholders for the kitchen team. Names and photos to come.</span></p>
+    </div>
+    <div class="grid carousel">
+      <article class="chef">
+        <div class="ph" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+        <div class="body">
+          <p class="role"><span lang="de">Küchenchef</span><span lang="en">Head chef</span></p>
+          <h3><span lang="de">Name folgt</span><span lang="en">Name to come</span></h3>
+          <p><span lang="de">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.</span><span lang="en">Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do.</span></p>
+        </div>
+      </article>
+      <article class="chef">
+        <div class="ph" role="img" aria-label="Foto folgt / Photo to come"><span lang="de">Foto folgt</span><span lang="en">Photo to come</span></div>
+        <div class="body">
+          <p class="role"><span lang="de">Pasta und Patisserie</span><span lang="en">Pasta and pastry</span></p>
+          <h3><span lang="de">Name folgt</span><span lang="en">Name to come</span></h3>
+          <p><span lang="de">Ut enim ad minim veniam, quis nostrud exercitation ullamco.</span><span lang="en">Ut enim ad minim veniam, quis nostrud exercitation ullamco.</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Stimmen: testimonials carousel -->
+<section aria-labelledby="stimmen-title" class="lunch-quiet" style="background:var(--sage)">
+  <div class="wrap">
+    <div class="sec-intro">
+      <p class="kicker"><span lang="de">Stimmen</span><span lang="en">Reviews</span></p>
+      <h2 id="stimmen-title"><span lang="de">Was Gäste sagen</span><span lang="en">What guests say</span></h2>
+      <p class="stars" aria-label="Beispielbewertung 4,8 von 5"><span aria-hidden="true">★★★★★</span> <span style="color:var(--muted)"><span lang="de">4,8 / 5 · Beispielwert</span><span lang="en">4.8 / 5 · sample value</span></span></p>
+    </div>
+    <div class="carousel reviews">
+      <figure class="review"><p><span lang="de">„Die Tagliatelle schmecken wie bei einer Freundin in Bologna.“</span><span lang="en">“The tagliatelle taste like a friend’s kitchen in Bologna.”</span></p><footer><b>Anna K.</b> · <span lang="de">Mittagsgast</span><span lang="en">Lunch guest</span></footer></figure>
+      <figure class="review"><p><span lang="de">„Unser Firmenessen im Nebenraum war organisiert bis ins Detail.“</span><span lang="en">“Our company dinner in the side room was organized down to the last detail.”</span></p><footer><b>Markus R.</b> · <span lang="de">Firmenkunde</span><span lang="en">Corporate client</span></footer></figure>
+      <figure class="review"><p><span lang="de">„Das Tiramisu ist klein, aber jeder Löffel zählt.“</span><span lang="en">“The tiramisu is small, but every spoonful counts.”</span></p><footer><b>Lea S.</b> · <span lang="de">Stammgast</span><span lang="en">Regular</span></footer></figure>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-intro">
+      <p class="kicker"><span lang="de">Fragen</span><span lang="en">Questions</span></p>
+      <h2 id="faq-title"><span lang="de">Häufige Fragen</span><span lang="en">Frequently asked questions</span></h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary><span lang="de">Wie weit im Voraus kann ich reservieren?</span><span lang="en">How far ahead can I reserve?</span></summary>
+        <p><span lang="de">Bis zu 30 Tage. Für Gruppen ab acht Personen bitten wir um eine Woche Vorlauf.</span><span lang="en">Up to 30 days. For groups of eight or more we ask for one week’s notice.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Gibt es vegetarische und glutenfreie Gerichte?</span><span lang="en">Do you have vegetarian and gluten-free dishes?</span></summary>
+        <p><span lang="de">Mehrere Gerichte sind vegetarisch. Glutenfreie Pasta gibt es auf Anfrage, bitte vorher melden.</span><span lang="en">Several dishes are vegetarian. Gluten-free pasta is available on request, please let us know in advance.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Kann ich einen Tisch für Kinder reservieren?</span><span lang="en">Can I reserve a table for children?</span></summary>
+        <p><span lang="de">Ja, wir haben einen Kinderstuhl und eine kleine Portion Pasta für die Jüngsten.</span><span lang="en">Yes, we have a high chair and a small portion of pasta for the youngest guests.</span></p>
+      </details>
+      <details>
+        <summary><span lang="de">Ist der Mittagstisch auch zum Mitnehmen?</span><span lang="en">Is the lunch offer available to take away?</span></summary>
+        <p><span lang="de">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</span><span lang="en">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.</span></p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- Reservierung -->
+<section id="reservierung" aria-labelledby="reservierung-title" style="padding-top:0">
+  <div class="wrap reserve">
+    <div>
+      <p class="kicker"><span lang="de">Reservierung</span><span lang="en">Reservation</span></p>
+      <h2 id="reservierung-title"><span lang="de">Tisch reservieren</span><span lang="en">Reserve a table</span></h2>
+      <p><span lang="de">Wir bestätigen Ihre Anfrage in der Regel am selben Tag per E-Mail oder Telefon.</span><span lang="en">We usually confirm your request the same day by email or phone.</span></p>
+      <p><span lang="de">Stornierung kostenfrei bis 24 Stunden vorher.</span><span lang="en">Free cancellation up to 24 hours before.</span></p>
+    </div>
+    <div class="form-card">
+      <form data-order-form aria-describedby="reserve-note">
+        <div class="form-grid">
+          <label><span lang="de">Name</span><span lang="en">Name</span><input type="text" name="name" required autocomplete="name"></label>
+          <label><span lang="de">E-Mail oder Telefon</span><span lang="en">Email or phone</span><input type="text" name="contact" required autocomplete="email"></label>
+        </div>
+        <div class="form-grid">
+          <label><span lang="de">Datum</span><span lang="en">Date</span><input type="date" name="date" required></label>
+          <label><span lang="de">Uhrzeit</span><span lang="en">Time</span><input type="time" name="time" required></label>
+        </div>
+        <div class="form-grid">
+          <label><span lang="de">Personen</span><span lang="en">Guests</span>
+            <select name="guests">
+              <option value="2">2</option>
+              <option value="4">4</option>
+              <option value="6">6</option>
+              <option value="8">8</option>
+              <option value="9">9–24</option>
+            </select>
+          </label>
+          <label><span lang="de">Anlass</span><span lang="en">Occasion</span>
+            <select name="occasion">
+              <option value="essen">Essen / Dinner</option>
+              <option value="geburtstag">Geburtstag / Birthday</option>
+              <option value="firma">Firmenessen / Company dinner</option>
+              <option value="mittag">Mittagstisch / Lunch</option>
+            </select>
+          </label>
+        </div>
+        <label><span lang="de">Nachricht (optional)</span><span lang="en">Message (optional)</span><textarea name="message"></textarea></label>
+        <button class="btn" type="submit"><span lang="de">Anfrage senden</span><span lang="en">Send request</span></button>
+        <p class="form-note" id="reserve-note"><span lang="de">Musterformular. Es werden keine Daten gesendet.</span><span lang="en">Sample form. No data is sent.</span></p>
+        <div class="form-ok" data-form-ok role="status"><span lang="de">Danke, Ihre Anfrage ist angekommen.</span><span lang="en">Thank you, your request has arrived.</span></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Besuch: hours and contact -->
+<section id="besuch" aria-labelledby="besuch-title" style="padding-top:0">
+  <div class="wrap visit">
+    <div>
+      <p class="kicker"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></p>
+      <h2 id="besuch-title"><span lang="de">Besuchen Sie uns</span><span lang="en">Visit us</span></h2>
+      <dl class="hours">
+        <div><dt><span lang="de">Montag bis Freitag</span><span lang="en">Monday to Friday</span></dt><dd>12:00–22:30</dd></div>
+        <div><dt><span lang="de">Samstag</span><span lang="en">Saturday</span></dt><dd>17:00–23:00</dd></div>
+        <div><dt><span lang="de">Sonntag</span><span lang="en">Sunday</span></dt><dd>12:00–21:00</dd></div>
+      </dl>
+    </div>
+    <div class="address">
+      <h3><span lang="de">Kontakt</span><span lang="en">Contact</span></h3>
+      <p>Musterstraße 9<br>80331 München</p>
+      <p><a href="tel:+498900000">+49 89 000000</a><br><a href="mailto:tisch@beispiel.de">tisch@beispiel.de</a></p>
+      <p class="form-note"><span lang="de">Fiktive Adresse und Kontaktdaten für ein Musterprojekt.</span><span lang="en">Fictional address and contact details for a sample project.</span></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <h3>Osteria Piazza</h3>
+      <p><span lang="de">Italienische Küche mit saisonaler Karte. Mittagstisch, Events und Private Dining.</span><span lang="en">Italian kitchen with a seasonal menu. Lunch, events and private dining.</span></p>
+    </div>
+    <div>
+      <h3><span lang="de">Navigation</span><span lang="en">Navigation</span></h3>
+      <ul>
+        <li><a href="#speisekarte"><span lang="de">Speisekarte</span><span lang="en">Menu</span></a></li>
+        <li><a href="#mittag"><span lang="de">Mittagstisch</span><span lang="en">Lunch</span></a></li>
+        <li><a href="#events"><span lang="de">Events</span><span lang="en">Events</span></a></li>
+        <li><a href="#reservierung"><span lang="de">Reservieren</span><span lang="en">Reserve</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h3><span lang="de">Mehr</span><span lang="en">More</span></h3>
+      <ul>
+        <li><a href="gerichte/pasta.html"><span lang="de">Tagliatelle im Detail</span><span lang="en">Tagliatelle in detail</span></a></li>
+        <li><a href="gerichte/tiramisu.html"><span lang="de">Tiramisu im Detail</span><span lang="en">Tiramisu in detail</span></a></li>
+        <li><a href="#top"><span lang="de">Nach oben</span><span lang="en">Back to top</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap sample">
+    <span lang="de">Musterprojekt · Beispielwebsite für das Portfolio, kein echtes Restaurant. Namen, Adresse, Preise und Gerichte sind fiktiv.</span>
+    <span lang="en">Sample project · Portfolio example website, not a real restaurant. Names, address, prices and dishes are fictional.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
