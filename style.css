@@ -148,7 +148,7 @@ a:hover{color:var(--accent-deep);text-shadow:0 0 10px rgba(255,43,214,.6)}
 .soon-note,.lead,.hero-lead,p{color:var(--muted)}
 .hero-lead{color:#C9D3E8}
 .hero-shots img,.about-img{border:1px solid rgba(0,240,255,.35);box-shadow:0 0 28px rgba(0,240,255,.25)}
-.avatar{border:2px solid var(--accent);box-shadow:0 0 14px rgba(0,240,255,.6),0 0 22px rgba(255,43,214,.35)}
+.avatar{width:auto!important;height:64px!important;border-radius:0!important;object-fit:contain!important;border:0!important;box-shadow:none!important;filter:drop-shadow(0 0 6px rgba(0,240,255,.6)) drop-shadow(0 0 10px rgba(255,43,214,.4))}
 .photo-slot{color:var(--muted)}
 .hero-shots figcaption{color:var(--muted)}
 input,select,textarea{background:#0B0B14;color:var(--ink);border:1px solid #2F2F4D}
