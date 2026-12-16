@@ -261,3 +261,29 @@ footer a{color:#F6EEE3}
   .reviews.carousel{grid-template-columns:repeat(3,1fr)}
   .carousel>*{flex:none}
 }
+
+/* Detail pages: breadcrumbs, specs, placeholders, linked headings */
+.crumbs{font-family:var(--sans);font-size:.88rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:var(--s4)}
+.crumbs a{color:var(--accent-deep);text-decoration:none;font-weight:600}
+.crumbs a:hover{text-decoration:underline}
+.price-xl{font-family:var(--serif);font-size:2.3rem;color:var(--accent-deep);line-height:1}
+.price-row{display:flex;gap:var(--s3);align-items:baseline;flex-wrap:wrap;margin:var(--s5) 0 var(--s6)}
+.price-row small{font-family:var(--sans);color:var(--muted)}
+.ph{aspect-ratio:4/3;background:var(--sand);display:flex;align-items:center;justify-content:center;color:var(--muted);font-family:var(--serif);font-style:italic;font-size:1.05rem;border-radius:var(--r-m);width:100%}
+.specs{display:grid;grid-template-columns:1fr;margin:0;background:var(--surface);border-radius:var(--r-m);box-shadow:var(--shadow);padding:var(--s3) var(--s5);font-family:var(--sans)}
+.specs div{padding:16px 0;border-bottom:1px dashed var(--line)}
+.specs div:last-child{border-bottom:0}
+.specs dt{color:var(--muted);font-size:.86rem;margin:0}
+.specs dd{margin:4px 0 0;font-weight:700}
+.detail-section{max-width:48em}
+.detail-section h2{margin-bottom:var(--s4)}
+.detail-section p{font-size:1.05rem}
+.checks{list-style:none;padding:0;margin:var(--s5) 0 0;display:grid;gap:var(--s3);font-family:var(--sans)}
+.checks li{display:grid;grid-template-columns:28px 1fr;gap:var(--s3);align-items:start}
+.checks li::before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--accent-deep);color:#fff;font-weight:700;font-size:.85rem}
+.checks b{display:block;font-family:var(--serif);font-weight:600}
+.checks span{color:var(--muted);font-size:.95rem}
+h3 a{color:inherit;text-decoration:none}
+h3 a:hover{text-decoration:underline}
+.band-cocoa h2{color:var(--cocoa-text)}
+@media (min-width:600px){.specs{grid-template-columns:1fr 1fr;column-gap:var(--s6);padding:var(--s3) var(--s6)}.specs div:nth-last-child(-n+2){border-bottom:0}}
