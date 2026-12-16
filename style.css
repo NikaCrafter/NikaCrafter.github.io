@@ -158,3 +158,14 @@ label{color:var(--ink)}
 .foot-links a{color:var(--accent)}
 .skip{background:var(--accent);color:#07070C}
 :focus-visible{outline-color:var(--accent-deep)}
+
+/* Layout fixes for the neon theme */
+.hero-shots{display:grid!important;grid-template-columns:1fr 1fr!important;gap:14px!important;max-width:760px;margin:28px 0 0!important}
+.hero-shots img{width:100%!important;height:auto!important;aspect-ratio:4/3!important;object-fit:cover!important;border-radius:14px!important}
+.hero-shots figcaption{grid-column:1/-1;margin-top:4px}
+.tags{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.tags li{border:1px solid rgba(0,240,255,.45);border-radius:999px;padding:6px 14px;box-shadow:0 0 10px rgba(0,240,255,.2);background:transparent}
+.tags li span,.tags span{border:0!important;box-shadow:none!important;background:none!important;padding:0!important;color:var(--accent)}
+.price{display:inline-block;margin:18px 0 6px;padding:8px 14px;border:1px solid rgba(255,43,214,.45);border-radius:999px;font-size:.92rem;color:#F5C2EC;text-shadow:none;box-shadow:0 0 12px rgba(255,43,214,.25)}
+@media (max-width:600px){.hero-shots{max-width:100%}}
+.about-img{width:min(100%,260px)!important;max-width:260px!important}
