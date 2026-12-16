@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bäckerei Morgenbrot · Design-Übersicht</title>
+<link rel="stylesheet" href="style.css">
+<style>
+/* Figma-style board: grey canvas, labelled frames, auto layout rows */
+body{background:#E9E4DC}
+.canvas{padding:var(--space-6) 0 var(--space-8)}
+.board-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--space-3);margin-bottom:var(--space-6)}
+.board-head h1{font-size:1.8rem;margin:0}
+.frame{background:var(--bg);border-radius:10px;padding:var(--space-5);margin-bottom:var(--space-6);box-shadow:0 1px 0 rgba(0,0,0,.06),0 0 0 1px rgba(0,0,0,.06)}
+.frame-label{font-family:var(--sans);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:#7A6A5C;margin:0 0 var(--space-4);display:flex;gap:var(--space-2);align-items:center}
+.frame-label::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--accent)}
+.swatches{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--space-3)}
+.swatch{border-radius:var(--radius-m);overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.swatch .chip{height:72px}
+.swatch .meta{padding:var(--space-3);font-size:.85rem}
+.swatch .meta b{display:block;font-weight:600}
+.swatch .meta code{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--muted)}
+.text-row{display:grid;gap:var(--space-2);padding:var(--space-4) 0;border-bottom:1px solid var(--line)}
+.text-row:last-child{border-bottom:0}
+.text-row .spec{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem;color:var(--muted)}
+.states{display:grid;gap:var(--space-4)}
+.state{display:grid;gap:var(--space-2)}
+.state .spec{font-size:.75rem;color:var(--muted);font-family:ui-monospace,Menlo,Consolas,monospace}
+.spacing{display:grid;gap:var(--space-2)}
+.spacing div{display:flex;align-items:center;gap:var(--space-3);font-size:.85rem}
+.spacing i{display:block;height:12px;background:var(--accent);border-radius:2px}
+.spacing span{width:70px;color:var(--muted);font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.75rem}
+.frames{display:grid;gap:var(--space-5);align-items:start}
+.device{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.device .top{padding:8px 12px;font-size:.75rem;color:var(--muted);border-bottom:1px solid var(--line);font-family:ui-monospace,Menlo,Consolas,monospace}
+.device .screen{padding:var(--space-3)}
+.wire{background:var(--sand);border-radius:6px;height:14px;margin:6px 0}
+.wire.lg{height:34px}
+.wire.img{height:70px;background:#E2CFB5}
+.wire.btn{height:20px;width:45%;background:var(--accent)}
+.wire.row{display:flex;gap:6px}
+.wire.row i{flex:1;height:44px;background:#EADBC6;border-radius:6px;display:block}
+.notes{display:grid;gap:var(--space-3)}
+.notes li{list-style:none;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-s);padding:var(--space-3);font-size:.9rem}
+.notes{padding:0;margin:0}
+@media (min-width:600px){
+  .swatches{grid-template-columns:repeat(3,1fr)}
+  .states{grid-template-columns:repeat(3,1fr)}
+  .frames{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:900px){
+  .swatches{grid-template-columns:repeat(4,1fr)}
+  .text-row{grid-template-columns:200px 1fr;align-items:center}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#board"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Bäckerei Morgenbrot</a>
+    <div class="head-actions">
+      <a class="btn-ghost" href="index.html"><span lang="de">Zur Website</span><span lang="en">Back to site</span></a>
+      <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="canvas wrap" id="board">
+  <div class="board-head">
+    <h1><span lang="de">Design-Übersicht</span><span lang="en">Design overview</span></h1>
+    <p class="form-note" style="margin:0"><span lang="de">Farben, Schrift, Komponenten und Geräte-Rahmen. Musterprojekt.</span><span lang="en">Colors, type, components and device frames. Sample project.</span></p>
+  </div>
+
+  <!-- Farben -->
+  <section class="frame" style="border-top:0">
+    <p class="frame-label"><span lang="de">Farbstile</span><span lang="en">Color styles</span></p>
+    <div class="swatches">
+      <div class="swatch"><div class="chip" style="background:#FBF5EC"></div><div class="meta"><b><span lang="de">Hintergrund</span><span lang="en">Background</span></b><code>--bg · #FBF5EC</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#FFFFFF"></div><div class="meta"><b><span lang="de">Fläche</span><span lang="en">Surface</span></b><code>--surface · #FFFFFF</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#F3E7D5"></div><div class="meta"><b><span lang="de">Sand</span><span lang="en">Sand</span></b><code>--sand · #F3E7D5</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#3A2A1E"></div><div class="meta"><b><span lang="de">Text</span><span lang="en">Ink</span></b><code>--ink · #3A2A1E</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#6B5646"></div><div class="meta"><b><span lang="de">Text dezent</span><span lang="en">Muted text</span></b><code>--muted · #6B5646</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#B5562C"></div><div class="meta"><b><span lang="de">Akzent</span><span lang="en">Accent</span></b><code>--accent · #B5562C</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#8F3F1E"></div><div class="meta"><b><span lang="de">Akzent dunkel</span><span lang="en">Accent deep</span></b><code>--accent-deep · #8F3F1E</code></div></div>
+      <div class="swatch"><div class="chip" style="background:#EADCC8"></div><div class="meta"><b><span lang="de">Linie</span><span lang="en">Line</span></b><code>--line · #EADCC8</code></div></div>
+    </div>
+  </section>
+
+  <!-- Texte -->
+  <section class="frame">
+    <p class="frame-label"><span lang="de">Textstile</span><span lang="en">Text styles</span></p>
+    <div class="text-row"><span class="spec">H1 · Georgia 500 · 2.1 / 2.7 / 3.2 rem</span><h1 style="margin:0"><span lang="de">Frisch gebacken</span><span lang="en">Freshly baked</span></h1></div>
+    <div class="text-row"><span class="spec">H2 · Georgia 500 · 1.6 / 2.0 rem</span><h2 style="margin:0"><span lang="de">Unsere Klassiker</span><span lang="en">Our classics</span></h2></div>
+    <div class="text-row"><span class="spec">H3 · Georgia 500 · 1.2 rem</span><h3 style="margin:0"><span lang="de">Sauerteigbrot</span><span lang="en">Sourdough loaf</span></h3></div>
+    <div class="text-row"><span class="spec">Eyebrow · System 0.8 rem · Großbuchstaben</span><p class="eyebrow" style="margin:0"><span lang="de">Seit 1987 in Ihrem Viertel</span><span lang="en">Baking since 1987</span></p></div>
+    <div class="text-row"><span class="spec">Lead · System 1.05 rem · Muted</span><p class="lead" style="margin:0"><span lang="de">Brot nach alter Art, mit Sauerteig und genug Zeit.</span><span lang="en">Bread the old way, with sourdough and plenty of time.</span></p></div>
+    <div class="text-row"><span class="spec">Body · System 16 px / 1.6</span><p style="margin:0"><span lang="de">Alle Texte sind auf Deutsch geschrieben und in Englisch übersetzt.</span><span lang="en">All text is written in German and translated into English.</span></p></div>
+  </section>
+
+  <!-- Komponenten -->
+  <section class="frame">
+    <p class="frame-label"><span lang="de">Komponenten · Zustände</span><span lang="en">Components · states</span></p>
+    <div class="states">
+      <div class="state"><span class="btn"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></span><span class="spec">Button · Standard · 48 px hoch</span></div>
+      <div class="state"><span class="btn" style="background:var(--accent-deep)"><span lang="de">Vorbestellen</span><span lang="en">Pre-order</span></span><span class="spec">Button · Hover</span></div>
+      <div class="state"><span class="btn-ghost" style="outline:3px solid var(--accent);outline-offset:3px"><span lang="de">Ansehen</span><span lang="en">View</span></span><span class="spec">Ghost · Fokus (Tastatur)</span></div>
+      <div class="state"><article class="card" style="max-width:none"><div class="placeholder" style="aspect-ratio:16/9">Foto</div><div class="body"><h3 style="margin:0;font-size:1rem"><span lang="de">Sauerteigbrot</span><span lang="en">Sourdough loaf</span></h3><div class="row"><span class="price">4,80 €</span></div></div></article><span class="spec">Produktkarte</span></div>
+      <div class="state"><label><span lang="de">Name</span><span lang="en">Name</span><input type="text" placeholder="Max Mustermann"></label><span class="spec">Eingabefeld · 48 px</span></div>
+      <div class="state"><span class="tag"><span lang="de">Sauerteig</span><span lang="en">Sourdough</span></span><span class="spec">Tag</span></div>
+    </div>
+  </section>
+
+  <!-- Abstände -->
+  <section class="frame">
+    <p class="frame-label"><span lang="de">Abstände</span><span lang="en">Spacing</span></p>
+    <div class="spacing">
+      <div><span>--space-2</span><i style="width:8px"></i>8 px</div>
+      <div><span>--space-3</span><i style="width:12px"></i>12 px</div>
+      <div><span>--space-4</span><i style="width:16px"></i>16 px</div>
+      <div><span>--space-5</span><i style="width:24px"></i>24 px</div>
+      <div><span>--space-6</span><i style="width:32px"></i>32 px</div>
+      <div><span>--space-7</span><i style="width:48px"></i>48 px</div>
+      <div><span>--space-8</span><i style="width:64px"></i>64 px</div>
+    </div>
+  </section>
+
+  <!-- Geräte-Rahmen -->
+  <section class="frame">
+    <p class="frame-label"><span lang="de">Geräte-Rahmen · Mobil zuerst</span><span lang="en">Device frames · mobile first</span></p>
+    <div class="frames">
+      <div class="device">
+        <div class="top">375 px · <span lang="de">Telefon</span><span lang="en">Phone</span></div>
+        <div class="screen">
+          <div class="wire" style="height:10px;width:40%"></div>
+          <div class="wire lg" style="width:90%"></div>
+          <div class="wire lg" style="width:70%"></div>
+          <div class="wire img"></div>
+          <div class="wire btn"></div>
+          <div class="wire row"><i></i><i></i></div>
+          <div class="wire row"><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="top">768 px · <span lang="de">Tablet</span><span lang="en">Tablet</span></div>
+        <div class="screen">
+          <div class="wire" style="height:10px;width:30%"></div>
+          <div class="wire lg" style="width:80%"></div>
+          <div class="wire row"><i></i><i></i><i></i></div>
+          <div class="wire row"><i></i><i></i><i></i></div>
+          <div class="wire btn"></div>
+        </div>
+      </div>
+      <div class="device">
+        <div class="top">1280 px · <span lang="de">Desktop</span><span lang="en">Desktop</span></div>
+        <div class="screen">
+          <div class="wire row" style="height:22px"><i style="height:22px;flex:0 0 18%"></i><i style="height:22px;flex:0 0 12%"></i><i style="height:22px;flex:0 0 12%"></i></div>
+          <div class="wire lg" style="width:60%;height:44px"></div>
+          <div class="wire row"><i></i><i></i><i></i><i></i></div>
+          <div class="wire btn"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hinweise -->
+  <section class="frame">
+    <p class="frame-label"><span lang="de">Regeln</span><span lang="en">Rules</span></p>
+    <ul class="notes">
+      <li><span lang="de">Mobil zuerst: Layout beginnt bei 375 px, dann ab 600, 900 und 1200 px.</span><span lang="en">Mobile first: layout starts at 375 px, then at 600, 900 and 1200 px.</span></li>
+      <li><span lang="de">Kontrast: Text erreicht mindestens 4,5 zu 1 auf dem Hintergrund.</span><span lang="en">Contrast: text reaches at least 4.5 to 1 on the background.</span></li>
+      <li><span lang="de">Bewegung: Animationen werden bei „Reduzierte Bewegung“ abgeschaltet.</span><span lang="en">Motion: animations are turned off when “reduce motion” is set.</span></li>
+      <li><span lang="de">Fotos: hochauflösend, mit sinnvollen Alternativtexten.</span><span lang="en">Photos: high resolution, with meaningful alt text.</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap sample">
+    <span lang="de">Musterprojekt · Design-Übersicht für das Portfolio, kein echtes Unternehmen.</span>
+    <span lang="en">Sample project · Design overview for the portfolio, not a real business.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
