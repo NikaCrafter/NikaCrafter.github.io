@@ -107,10 +107,12 @@ section{padding:var(--s7) 0}
 
 /* Photos on the home page */
 .brand{display:flex;align-items:center;gap:10px}
-.avatar{display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--accent,#1F3A5F);color:#fff;font-weight:700;font-size:.95rem}
+.avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 20%;flex:none}
 .hero-shots{margin:var(--s5,24px) 0 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .hero-shots img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
 .hero-shots figcaption{grid-column:1/-1;font-size:.85rem;color:#5b6472}
 .about-photo{margin:0 0 24px}
 .photo-slot{display:flex;align-items:center;justify-content:center;aspect-ratio:4/5;max-width:320px;border-radius:18px;background:#e7ecf2;color:#5b6472;font-style:italic}
 @media (min-width:900px){.hero-shots{max-width:720px}}
+
+.about-img{width:100%;max-width:320px;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
