@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Adresse, Telefon, Öffnungszeiten und Tischreservierung für Café Lindenhof in München. Musterprojekt mit fiktiven Daten. / Address, phone, opening hours and table reservations for Café Lindenhof in Munich. Sample project with fictional data.">
+<title>Kontakt · Café Lindenhof · Musterprojekt</title>
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#B5562E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kontakt · Café Lindenhof · Musterprojekt">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+</head>
+<body>
+<a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+<div class="sample-strip"><span lang="de">Musterprojekt · alle Namen, Preise und Kontaktdaten sind fiktiv</span><span lang="en">Sample project · all names, prices and contact details are fictional</span></div>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html">Café Lindenhof<small><span lang="de">Café in München</span><span lang="en">Café in Munich</span></small></a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="index.html"><span lang="de">Startseite</span><span lang="en">Home</span></a>
+      <a href="karte.html"><span lang="de">Karte</span><span lang="en">Menu</span></a>
+      <a href="ueber-uns.html"><span lang="de">Über uns</span><span lang="en">About us</span></a>
+      <a href="kontakt.html" aria-current="page"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="head-actions">
+      <button class="lang" type="button" data-lang-toggle aria-label="Switch language / Sprache wechseln">EN</button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
+        <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span lang="de">Menü</span><span lang="en">Menu</span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-nav" id="mobile-nav" data-mobile-nav>
+    <div class="wrap">
+      <a href="index.html"><span lang="de">Startseite</span><span lang="en">Home</span></a>
+      <a href="karte.html"><span lang="de">Karte</span><span lang="en">Menu</span></a>
+      <a href="ueber-uns.html"><span lang="de">Über uns</span><span lang="en">About us</span></a>
+      <a href="kontakt.html"><span lang="de">Kontakt &amp; Reservierung</span><span lang="en">Contact &amp; reservation</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+
+<section class="page-head">
+  <div class="wrap">
+    <p class="kicker"><span lang="de">Kontakt</span><span lang="en">Contact</span></p>
+    <h1><span lang="de">Besuchen, anrufen, schreiben.</span><span lang="en">Visit, call or write.</span></h1>
+  </div>
+</section>
+
+<section style="padding-top:1.4rem" id="kontakt">
+  <div class="wrap contact-grid">
+    <div>
+      <address class="address-block">
+        <p><span class="label"><span lang="de">Adresse</span><span lang="en">Address</span></span>
+          Café Lindenhof<br>Musterstraße 14<br>80331 München</p>
+        <p><span class="label"><span lang="de">Telefon</span><span lang="en">Phone</span></span>
+          <a href="tel:+498900000000">+49 89 000000</a></p>
+        <p><span class="label">E-Mail</span>
+          <a href="mailto:hallo@beispiel.de">hallo@beispiel.de</a></p>
+        <p><span class="label"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></span>
+          <span lang="de">Mo–Fr 7:30–18:00 Uhr<br>Sa 8:30–17:00 Uhr<br>So 9:00–16:00 Uhr</span><span lang="en">Mon–Fri 7:30 am–6 pm<br>Sat 8:30 am–5 pm<br>Sun 9 am–4 pm</span></p>
+        <p style="margin-bottom:0"><span class="label"><span lang="de">Anfahrt</span><span lang="en">Getting here</span></span>
+          <span lang="de">U-Bahn-Haltestelle Musterplatz, 4 Minuten zu Fuß. Parkplätze gibt es in der Umgebung nur wenige.</span><span lang="en">Musterplatz U-Bahn station, a 4-minute walk. There are only a few parking spaces nearby.</span></p>
+      </address>
+    </div>
+
+    <div id="reservierung">
+      <div class="form-card">
+        <h2><span lang="de">Tisch reservieren</span><span lang="en">Reserve a table</span></h2>
+        <p class="form-note" style="margin-top:0;margin-bottom:1.1rem"><span lang="de">Dies ist ein Musterformular. Es wird nichts gesendet.</span><span lang="en">This is a sample form. Nothing is sent.</span></p>
+        <form data-sample-form>
+          <div class="form-grid">
+            <div class="field">
+              <label for="res-name"><span lang="de">Name</span><span lang="en">Name</span></label>
+              <input id="res-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="res-mail"><span lang="de">E-Mail oder Telefon</span><span lang="en">Email or phone</span></label>
+              <input id="res-mail" name="contact" type="text" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="res-date"><span lang="de">Datum</span><span lang="en">Date</span></label>
+              <input id="res-date" name="date" type="date" required>
+            </div>
+            <div class="field">
+              <label for="res-time"><span lang="de">Uhrzeit</span><span lang="en">Time</span></label>
+              <select id="res-time" name="time" required>
+                <option value="">Bitte wählen / Please choose</option>
+                <option>8:00</option>
+                <option>9:30</option>
+                <option>11:00</option>
+                <option>12:30</option>
+                <option>14:00</option>
+                <option>15:30</option>
+                <option>17:00</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="res-people"><span lang="de">Personen</span><span lang="en">Guests</span></label>
+              <select id="res-people" name="people" required>
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+              </select>
+            </div>
+            <div class="field full">
+              <label for="res-note"><span lang="de">Nachricht (optional)</span><span lang="en">Message (optional)</span></label>
+              <textarea id="res-note" name="note"></textarea>
+            </div>
+          </div>
+          <button class="btn" type="submit"><span lang="de">Anfrage senden</span><span lang="en">Send request</span></button>
+        </form>
+        <div class="form-ok" data-form-ok role="status">
+          <span lang="de">Danke! In diesem Musterprojekt wurde nichts gesendet.</span><span lang="en">Thank you! Nothing was sent in this sample project.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h2>Café Lindenhof</h2>
+        <p><span lang="de">Musterstraße 14, 80331 München</span><span lang="en">Musterstraße 14, 80331 Munich</span></p>
+      </div>
+      <ul class="foot-links">
+        <li><a href="index.html"><span lang="de">Startseite</span><span lang="en">Home</span></a></li>
+        <li><a href="karte.html"><span lang="de">Karte</span><span lang="en">Menu</span></a></li>
+        <li><a href="ueber-uns.html"><span lang="de">Über uns</span><span lang="en">About us</span></a></li>
+        <li><a href="kontakt.html"><span lang="de">Kontakt</span><span lang="en">Contact</span></a></li>
+      </ul>
+      <div>
+        <p><span lang="de">Mo–Fr 7:30–18:00 · Sa 8:30–17:00 · So 9:00–16:00</span><span lang="en">Mon–Fri 7:30–18:00 · Sat 8:30–17:00 · Sun 9:00–16:00</span></p>
+      </div>
+    </div>
+    <p class="disclaimer"><span lang="de">Musterprojekt · alle Namen, Preise und Kontaktdaten sind fiktiv</span><span lang="en">Sample project · all names, prices and contact details are fictional</span></p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

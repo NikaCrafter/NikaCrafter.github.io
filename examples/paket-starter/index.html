@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="de" data-lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Fahrradwerkstatt Pedal – Musterprojekt. Inspektion, Reifenwechsel, Bremsen und E-Bike-Service in München. / Sample project for a bicycle repair shop in Munich.">
+<title>Fahrradwerkstatt Pedal · Musterprojekt</title>
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://nikacrafter.github.io/examples/paket-starter/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1F4D3A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fahrradwerkstatt Pedal · Musterprojekt">
+<meta property="og:url" content="https://nikacrafter.github.io/examples/paket-starter/">
+<meta property="og:description" content="Inspektion, Reifenwechsel, Bremsen und E-Bike-Service in München. Musterprojekt mit fiktiven Daten.">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BicycleStore","name":"Fahrradwerkstatt Pedal (Musterprojekt)","description":"Inspektion, Reifenwechsel, Bremsen einstellen, E-Bike-Service und Kettenwechsel in München. Fiktive Beispieldaten.","telephone":"+49 89 000000","url":"https://nikacrafter.github.io/examples/paket-starter/","address":{"@type":"PostalAddress","streetAddress":"Musterstraße 12","postalCode":"80335","addressLocality":"München","addressCountry":"DE"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"18:30"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"14:00"}],"priceRange":"€"}</script>
+</head>
+<body>
+<a class="skip" href="#inhalt"><span lang="de">Zum Inhalt springen</span><span lang="en">Skip to content</span></a>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="brand" href="#top" id="top"><span class="brand-mark" aria-hidden="true"></span>Pedal</a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="#leistungen"><span lang="de">Leistungen</span><span lang="en">Services</span></a>
+      <a href="#warum"><span lang="de">Warum wir</span><span lang="en">Why us</span></a>
+      <a href="#oeffnungszeiten"><span lang="de">Öffnungszeiten</span><span lang="en">Hours</span></a>
+      <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="head-actions">
+      <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
+        <span lang="de">Menü</span><span lang="en">Menu</span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation" hidden>
+    <div class="wrap">
+      <a href="#leistungen"><span lang="de">Leistungen &amp; Preise</span><span lang="en">Services &amp; prices</span></a>
+      <a href="#warum"><span lang="de">Warum wir</span><span lang="en">Why us</span></a>
+      <a href="#oeffnungszeiten"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></a>
+      <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
+    </div>
+  </nav>
+</header>
+
+<main id="inhalt">
+
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="kicker"><span lang="de">Fahrradwerkstatt in München</span><span lang="en">Bicycle workshop in Munich</span></p>
+      <h1 id="hero-title"><span lang="de">Ihr Rad läuft wieder.</span><span lang="en">Your bike rides again.</span></h1>
+      <p class="lead"><span lang="de">Reparatur, Inspektion und Service für Rad und E-Bike, direkt in München. Kleine Reparaturen sind oft am selben Tag fertig.</span><span lang="en">Repairs, inspections and servicing for bikes and e-bikes, right here in Munich. Small repairs are often ready the same day.</span></p>
+      <div class="btn-row">
+        <a class="btn" href="#kontakt"><span lang="de">Termin anfragen</span><span lang="en">Request an appointment</span></a>
+        <a class="btn-line" href="#leistungen"><span lang="de">Leistungen ansehen</span><span lang="en">View services</span></a>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="photos/hero.webp" width="960" height="640" alt="Mitarbeiter in Schürze hält einen hellblauen Fahrradrahmen in der Werkstatt" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<!-- Leistungen -->
+<section id="leistungen" aria-labelledby="leistungen-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker"><span lang="de">Leistungen &amp; Preise</span><span lang="en">Services &amp; prices</span></p>
+      <h2 id="leistungen-title"><span lang="de">Was wir machen</span><span lang="en">What we do</span></h2>
+      <p class="intro"><span lang="de">Richtwerte ohne Ersatzteile. Den genauen Preis nennen wir Ihnen vor der Arbeit.</span><span lang="en">Guide prices, parts not included. We confirm the exact price before we start.</span></p>
+    </div>
+    <div class="services-grid">
+      <ul class="services">
+        <li>
+          <h3><span lang="de">Inspektion</span><span lang="en">Inspection</span></h3>
+          <p><span lang="de">Bremsen, Schaltung, Kette und Laufräder prüfen. Sie bekommen eine kurze Liste, was ansteht.</span><span lang="en">We check brakes, gears, chain and wheels, and give you a short list of what needs doing.</span></p>
+          <span class="price"><span lang="de">ab 49 €</span><span lang="en">from €49</span></span>
+        </li>
+        <li>
+          <h3><span lang="de">Reifenwechsel</span><span lang="en">Tyre change</span></h3>
+          <p><span lang="de">Reifen oder Schlauch wechseln, Felge prüfen und den Luftdruck richtig einstellen.</span><span lang="en">Tyre or inner tube change, rim check and the right air pressure.</span></p>
+          <span class="price"><span lang="de">ab 15 € pro Rad</span><span lang="en">from €15 per wheel</span></span>
+        </li>
+        <li>
+          <h3><span lang="de">Bremsen einstellen</span><span lang="en">Brake adjustment</span></h3>
+          <p><span lang="de">Bremsbeläge und Züge einstellen, Bremsscheiben reinigen. Für sicheres Bremsen bei Nässe.</span><span lang="en">Brake pads and cables adjusted, discs cleaned. For safe braking in the wet.</span></p>
+          <span class="price"><span lang="de">ab 19 €</span><span lang="en">from €19</span></span>
+        </li>
+        <li>
+          <h3><span lang="de">E-Bike-Service</span><span lang="en">E-bike service</span></h3>
+          <p><span lang="de">Motor, Akkukontakte und Software prüfen. Bremsen und Kette sind inklusive.</span><span lang="en">Motor, battery contacts and software checked. Brakes and chain included.</span></p>
+          <span class="price"><span lang="de">ab 99 €</span><span lang="en">from €99</span></span>
+        </li>
+        <li>
+          <h3><span lang="de">Kettenwechsel</span><span lang="en">Chain change</span></h3>
+          <p><span lang="de">Kette, Ritzel und Kettenblatt prüfen und eine neue Kette einbauen.</span><span lang="en">Chain, cassette and chainrings checked, and a new chain fitted.</span></p>
+          <span class="price"><span lang="de">ab 25 €</span><span lang="en">from €25</span></span>
+        </li>
+      </ul>
+      <figure class="side-photo">
+        <img src="photos/tire.webp" width="960" height="640" loading="lazy" decoding="async" alt="Mechaniker hält einen Fahrradreifen in der Hand">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Warum wir -->
+<section id="warum" class="band" aria-labelledby="warum-title">
+  <div class="wrap reasons-grid">
+    <figure class="side-photo">
+      <img src="photos/reasons.webp" width="960" height="640" loading="lazy" decoding="async" alt="Nahaufnahme einer Person, die an einem Fahrrad arbeitet">
+    </figure>
+    <div>
+      <p class="kicker"><span lang="de">Warum wir</span><span lang="en">Why us</span></p>
+      <h2 id="warum-title"><span lang="de">Drei Gründe für uns</span><span lang="en">Three reasons to choose us</span></h2>
+      <ol class="reasons">
+        <li>
+          <h3><span lang="de">Preis vorher</span><span lang="en">Price first</span></h3>
+          <p><span lang="de">Sie wissen vor der Arbeit, was es kostet. Wir rufen an, bevor es teurer wird.</span><span lang="en">You know the cost before any work starts. We call before anything gets more expensive.</span></p>
+        </li>
+        <li>
+          <h3><span lang="de">Oft am selben Tag</span><span lang="en">Often the same day</span></h3>
+          <p><span lang="de">Kleine Reparaturen sind meist noch am selben Tag fertig. Bei größeren Arbeiten sagen wir Ihnen die Zeit vorher.</span><span lang="en">Small repairs are usually ready the same day. For bigger jobs we tell you the time up front.</span></p>
+        </li>
+        <li>
+          <h3><span lang="de">Alle Arten von Rädern</span><span lang="en">All kinds of bikes</span></h3>
+          <p><span lang="de">Rennrad, Mountainbike, Lastenrad oder E-Bike. Wir arbeiten an den gängigen Marken.</span><span lang="en">Road bike, mountain bike, cargo bike or e-bike. We work on the common brands.</span></p>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- Öffnungszeiten -->
+<section id="oeffnungszeiten" aria-labelledby="oeffnungszeiten-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker"><span lang="de">Öffnungszeiten</span><span lang="en">Opening hours</span></p>
+      <h2 id="oeffnungszeiten-title"><span lang="de">Wann Sie vorbeikommen können</span><span lang="en">When you can drop by</span></h2>
+    </div>
+    <dl class="hours">
+      <div>
+        <dt><span lang="de">Montag bis Freitag</span><span lang="en">Monday to Friday</span></dt>
+        <dd><span lang="de">9:00 bis 18:30 Uhr</span><span lang="en">9:00 am to 6:30 pm</span></dd>
+      </div>
+      <div>
+        <dt><span lang="de">Samstag</span><span lang="en">Saturday</span></dt>
+        <dd><span lang="de">9:00 bis 14:00 Uhr</span><span lang="en">9:00 am to 2:00 pm</span></dd>
+      </div>
+      <div>
+        <dt><span lang="de">Sonntag</span><span lang="en">Sunday</span></dt>
+        <dd><span lang="de">geschlossen</span><span lang="en">closed</span></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- Kontakt -->
+<section id="kontakt" class="band" aria-labelledby="kontakt-title">
+  <div class="wrap contact-grid">
+    <div>
+      <p class="kicker"><span lang="de">Kontakt</span><span lang="en">Contact</span></p>
+      <h2 id="kontakt-title"><span lang="de">Kommen Sie vorbei oder schreiben Sie uns</span><span lang="en">Come by or write to us</span></h2>
+      <address class="contact-info">
+        <p><span lang="de">Musterstraße 12</span><span lang="en">Musterstraße 12</span><br>80335 München</p>
+        <p><span lang="de">Telefon:</span><span lang="en">Phone:</span> <a href="tel:+498900000">+49 89 000000</a></p>
+      </address>
+      <p class="small-note"><span lang="de">Ein kurzer Anruf reicht oft, um einen Platz in der Werkstatt zu bekommen.</span><span lang="en">A short phone call is often enough to get a spot in the workshop.</span></p>
+    </div>
+
+    <form class="contact-form" id="kontakt-form" novalidate>
+      <fieldset>
+        <legend><span lang="de">Welche Leistung brauchen Sie?</span><span lang="en">Which service do you need?</span></legend>
+        <div class="chips">
+          <label class="chip"><input type="radio" name="leistung" value="inspektion" checked><span lang="de">Inspektion</span><span lang="en">Inspection</span></label>
+          <label class="chip"><input type="radio" name="leistung" value="reifen"><span lang="de">Reifenwechsel</span><span lang="en">Tyre change</span></label>
+          <label class="chip"><input type="radio" name="leistung" value="bremsen"><span lang="de">Bremsen</span><span lang="en">Brakes</span></label>
+          <label class="chip"><input type="radio" name="leistung" value="e-bike"><span lang="de">E-Bike-Service</span><span lang="en">E-bike service</span></label>
+          <label class="chip"><input type="radio" name="leistung" value="kette"><span lang="de">Kettenwechsel</span><span lang="en">Chain change</span></label>
+          <label class="chip"><input type="radio" name="leistung" value="andere"><span lang="de">Anderes</span><span lang="en">Other</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="name"><span lang="de">Name</span><span lang="en">Name</span></label>
+        <input id="name" name="name" type="text" autocomplete="name">
+      </div>
+      <div class="field">
+        <label for="kontakt-wert"><span lang="de">Telefon oder E-Mail</span><span lang="en">Phone or email</span></label>
+        <input id="kontakt-wert" name="kontakt" type="text" autocomplete="tel">
+      </div>
+      <div class="field">
+        <label for="nachricht"><span lang="de">Was ist am Rad los? (optional)</span><span lang="en">What is wrong with the bike? (optional)</span></label>
+        <textarea id="nachricht" name="nachricht" rows="4"></textarea>
+      </div>
+
+      <button class="btn form-submit" type="submit"><span lang="de">Anfrage senden</span><span lang="en">Send request</span></button>
+      <p class="form-note" role="status" aria-live="polite" hidden></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-row">
+    <p class="brand brand-foot">Pedal</p>
+    <p class="disclaimer"><span lang="de">Musterprojekt · alle Namen, Preise und Kontaktdaten sind fiktiv</span><span lang="en">Sample project · all names, prices and contact details are fictional</span></p>
+    <a class="foot-top" href="#top"><span lang="de">Nach oben</span><span lang="en">Back to top</span></a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
