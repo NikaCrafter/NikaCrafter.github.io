@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="https://nikacrafter.github.io/">
 <meta name="robots" content="index,follow">
-<meta name="theme-color" content="#1F5C4A">
+<meta name="theme-color" content="#0B0B0B">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NikaCrafter">
 <meta property="og:title" content="NikaCrafter · Webseiten für lokale Betriebe">
@@ -24,11 +24,12 @@
 
 <header class="site-head" id="top">
   <div class="wrap">
-    <a class="brand" href="#top"><img class="avatar" src="photos/nika-cut-480.webp" width="347" height="480" alt="Nika, Webdesigner / Web designer" decoding="async">NikaCrafter</a>
+    <a class="brand" href="#top">NikaCrafter</a>
     <div class="head-actions">
       <nav class="nav" aria-label="Hauptnavigation">
         <a href="#portfolio"><span lang="de">Portfolio</span><span lang="en">Portfolio</span></a>
         <a href="#ueber-mich"><span lang="de">Über mich</span><span lang="en">About</span></a>
+        <a href="#ablauf"><span lang="de">Ablauf</span><span lang="en">Process</span></a>
         <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
       </nav>
       <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
@@ -39,26 +40,45 @@
 <main id="inhalt">
 
   <section class="hero" aria-labelledby="hero-titel">
-    <div class="wrap">
-      <p class="eyebrow"><span lang="de">Webdesign für lokale Betriebe</span><span lang="en">Web design for local businesses</span></p>
-      <h1 id="hero-titel"><span lang="de">Webseiten, die lokale Kundschaft finden</span><span lang="en">Websites that local customers can find</span></h1>
-      <p class="hero-lead"><span lang="de">Ich baue Webseiten für Handwerk, Dienstleister, Gastronomie, Gesundheit und Bildung. Schnell, mobil optimiert und SEO-ready, damit Menschen in Ihrer Nähe Sie online finden.</span><span lang="en">I build websites for trades, services, hospitality, health and education. Fast, mobile-first and SEO-ready, so people nearby can find you online.</span></p>
-      <p class="price"><span lang="de">Beispiel: Webseiten ab 300 € (Beispielangabe, kein verbindliches Angebot)</span><span lang="en">Example: websites from 300 € (sample figure, not a binding offer)</span></p>
-      <ul class="tags" aria-label="Branchen / Industries">
-        <li><span lang="de">Handwerk</span><span lang="en">Trades</span></li>
-        <li><span lang="de">Dienstleister</span><span lang="en">Services</span></li>
-        <li><span lang="de">Gastronomie</span><span lang="en">Hospitality</span></li>
-        <li><span lang="de">Gesundheit</span><span lang="en">Health</span></li>
-        <li><span lang="de">Bildung</span><span lang="en">Education</span></li>
-      </ul>
-      <figure class="hero-shots">
-        <img src="examples/bakery/photos/team-800.webp" srcset="examples/bakery/photos/team-800.webp 800w, examples/bakery/photos/team-1600.webp 1600w" sizes="(min-width:900px) 40vw, 92vw" width="1600" height="1067" alt="Bäckerei Morgenbrot, Beispielwebsite" loading="lazy" decoding="async">
-        <img src="examples/yoga/photos/studio-800.webp" srcset="examples/yoga/photos/studio-800.webp 800w, examples/yoga/photos/studio-1600.webp 1600w" sizes="(min-width:900px) 40vw, 92vw" width="1600" height="1067" alt="Yoga Raum Stille, Beispielwebsite" loading="lazy" decoding="async">
-        <figcaption><span lang="de">Beispielprojekte: Bäckerei und Yoga-Studio</span><span lang="en">Sample projects: bakery and yoga studio</span></figcaption>
-      </figure>
-      <div class="btn-row">
-        <a class="btn" href="#portfolio"><span lang="de">Beispiele ansehen</span><span lang="en">See examples</span></a>
-        <a class="btn-ghost" href="#kontakt"><span lang="de">Kontakt aufnehmen</span><span lang="en">Get in touch</span></a>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow"><span lang="de">Webdesign für lokale Betriebe</span><span lang="en">Web design for local businesses</span></p>
+        <h1 id="hero-titel"><span lang="de">Hallo, ich bin Nika.</span><span lang="en">Hello, I am Nika.</span></h1>
+        <p class="role"><span lang="de">Webdesignerin &amp; Webentwicklerin</span><span lang="en">Web designer &amp; web developer</span></p>
+        <p class="hero-lead"><span lang="de">Ich baue Webseiten für Handwerk, Dienstleister, Gastronomie, Gesundheit und Bildung. Schnell, mobil optimiert und SEO-ready, damit Menschen in Ihrer Nähe Sie online finden.</span><span lang="en">I build websites for trades, services, hospitality, health and education. Fast, mobile-first and SEO-ready, so people nearby can find you online.</span></p>
+        <div class="btn-row">
+          <a class="btn" href="#portfolio"><span lang="de">Beispiele ansehen</span><span lang="en">See examples</span></a>
+          <a class="btn-ghost" href="#kontakt"><span lang="de">Kontakt aufnehmen</span><span lang="en">Get in touch</span></a>
+        </div>
+      </div>
+      <div class="hero-portrait">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <img class="hero-img" src="photos/nika-cut-full.webp" width="434" height="832" alt="Nika, Webdesignerin / Web designer" decoding="async" fetchpriority="high">
+        <div class="float-badge badge-a">
+          <strong>7</strong>
+          <span><span lang="de">Musterprojekte</span><span lang="en">sample projects</span></span>
+        </div>
+        <div class="float-badge badge-b">
+          <strong>5</strong>
+          <span><span lang="de">Branchen</span><span lang="en">industries</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="Kennzahlen / Key facts">
+    <div class="wrap stats-grid">
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label"><span lang="de">mobil optimiert</span><span lang="en">mobile-optimised</span></span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">SEO</span>
+        <span class="stat-label"><span lang="de">Titel, Beschreibungen, Daten</span><span lang="en">titles, descriptions, data</span></span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">DE / EN</span>
+        <span class="stat-label"><span lang="de">zweisprachige Seiten</span><span lang="en">bilingual sites</span></span>
       </div>
     </div>
   </section>
@@ -107,7 +127,7 @@
 
         <article class="card">
           <div class="card-frame">
-            <iframe src="examples/dentist/" loading="lazy" tabindex="-1" title="Vorschau: Zahnarztpraxis Sonnenlicht (Musterprojekt) / Preview: sample zahnarztpraxis website"></iframe>
+            <iframe src="examples/dentist/" loading="lazy" tabindex="-1" title="Vorschau: Zahnarztpraxis Sonnenlicht (Musterprojekt) / Preview: sample dental practice website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Zahnarztpraxis</span><span lang="en">Dental practice</span></h3>
@@ -140,7 +160,7 @@
 
         <article class="card">
           <div class="card-frame">
-            <iframe src="examples/musicians/" loading="lazy" tabindex="-1" title="Vorschau: Klangraum Musikschule (Musterprojekt) / Preview: sample klangraum website"></iframe>
+            <iframe src="examples/musicians/" loading="lazy" tabindex="-1" title="Vorschau: Klangraum Musikschule (Musterprojekt) / Preview: sample music school website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Musikschule</span><span lang="en">Music school</span></h3>
@@ -154,13 +174,51 @@
   </section>
 
   <section id="ueber-mich" aria-labelledby="ueber-titel">
-    <div class="wrap narrow">
-      <figure class="about-photo">
-      </figure>
-      <p class="eyebrow"><span lang="de">Über mich</span><span lang="en">About</span></p>
-      <h2 id="ueber-titel"><span lang="de">Klare Webseiten für den Ort, an dem Sie arbeiten</span><span lang="en">Clear websites for the place where you work</span></h2>
-      <p class="lead"><span lang="de">Ich bin Nika. NikaCrafter baut schlanke Webseiten für lokale Betriebe: übersichtlich, schnell und auf dem Handy gut lesbar.</span><span lang="en">I'm Nika. NikaCrafter builds lean websites for local businesses: clear, fast and easy to read on a phone.</span></p>
-      <p><span lang="de">Jede Seite wird für Suchmaschinen vorbereitet, mit sprechenden Titeln, Beschreibungen und strukturierten Daten, und für mobile Geräte entworfen.</span><span lang="en">Every site is prepared for search engines, with clear titles, descriptions and structured data, and designed mobile-first.</span></p>
+    <div class="wrap about-grid">
+      <div class="about-text">
+        <p class="eyebrow"><span lang="de">Über mich</span><span lang="en">About</span></p>
+        <h2 id="ueber-titel"><span lang="de">Klare Webseiten für den Ort, an dem Sie arbeiten</span><span lang="en">Clear websites for the place where you work</span></h2>
+        <p class="lead"><span lang="de">Ich bin Nika. NikaCrafter baut schlanke Webseiten für lokale Betriebe: übersichtlich, schnell und auf dem Handy gut lesbar.</span><span lang="en">I'm Nika. NikaCrafter builds lean websites for local businesses: clear, fast and easy to read on a phone.</span></p>
+        <p><span lang="de">Jede Seite wird für Suchmaschinen vorbereitet, mit sprechenden Titeln, Beschreibungen und strukturierten Daten, und für mobile Geräte entworfen.</span><span lang="en">Every site is prepared for search engines, with clear titles, descriptions and structured data, and designed mobile-first.</span></p>
+      </div>
+      <ul class="facts" aria-label="Details">
+        <li><span class="fact-k"><span lang="de">Name</span><span lang="en">Name</span></span><span class="fact-v">Nika</span></li>
+        <li><span class="fact-k"><span lang="de">Fokus</span><span lang="en">Focus</span></span><span class="fact-v"><span lang="de">Webdesign für lokale Betriebe</span><span lang="en">Web design for local businesses</span></span></li>
+        <li><span class="fact-k"><span lang="de">Technik</span><span lang="en">Tech</span></span><span class="fact-v">HTML, CSS, JavaScript</span></li>
+        <li><span class="fact-k"><span lang="de">Sprachen</span><span lang="en">Languages</span></span><span class="fact-v"><span lang="de">Deutsch, Englisch, Georgisch</span><span lang="en">German, English, Georgian</span></span></li>
+        <li><span class="fact-k">E-Mail</span><span class="fact-v"><a href="mailto:hallo@beispiel.de">hallo@beispiel.de</a></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="ablauf" aria-labelledby="ablauf-titel">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow"><span lang="de">Ablauf</span><span lang="en">Process</span></p>
+        <h2 id="ablauf-titel"><span lang="de">So entsteht Ihre Webseite</span><span lang="en">How your website comes together</span></h2>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <h3><span lang="de">Gespräch</span><span lang="en">Conversation</span></h3>
+          <p><span lang="de">Wir klären, wer Ihre Kundschaft ist und was die Seite leisten soll.</span><span lang="en">We clarify who your customers are and what the site needs to do.</span></p>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <h3><span lang="de">Entwurf</span><span lang="en">Design</span></h3>
+          <p><span lang="de">Sie sehen einen Entwurf für Handy und Desktop, bevor etwas gebaut wird.</span><span lang="en">You see a design for phone and desktop before anything is built.</span></p>
+        </li>
+        <li class="step">
+          <span class="step-num">03</span>
+          <h3><span lang="de">Umsetzung</span><span lang="en">Build</span></h3>
+          <p><span lang="de">Schnelle, saubere Seiten mit sprechenden Titeln und strukturierten Daten.</span><span lang="en">Fast, clean pages with clear titles and structured data.</span></p>
+        </li>
+        <li class="step">
+          <span class="step-num">04</span>
+          <h3><span lang="de">Start</span><span lang="en">Launch</span></h3>
+          <p><span lang="de">Veröffentlichung und Übergabe, damit Sie die Seite selbst weiterführen können.</span><span lang="en">Launch and handover, so you can run the site yourself.</span></p>
+        </li>
+      </ol>
     </div>
   </section>
 
