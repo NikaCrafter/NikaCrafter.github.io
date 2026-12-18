@@ -252,3 +252,23 @@ section{padding:var(--s8) 0}
 
 /* Portfolio previews are static images now (no live iframes) */
 .card-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+
+/* Mobile fix: the hero title must fit the screen, including the long surname */
+@media (max-width: 600px) {
+  .hero-title { font-size: clamp(2.3rem, 11vw, 3.4rem); overflow-wrap: anywhere; }
+}
+
+/* Mobile fix: About section columns must shrink to the screen width */
+.about-grid { grid-template-columns: minmax(0, 1fr); }
+.about-text { min-width: 0; }
+.facts li { grid-template-columns: 96px minmax(0, 1fr); }
+
+/* Mobile fix: portfolio card buttons wrap instead of spilling out of the card */
+.card-actions { flex-wrap: wrap; }
+.card-body { min-width: 0; }
+
+/* Safety net: no sideways scrolling on phones (scrollers such as the portfolio carousel still scroll) */
+html, body { overflow-x: clip; }
+
+/* Mobile fix: long values such as the email address wrap inside the facts card */
+.facts .fact-v { min-width: 0; overflow-wrap: anywhere; }
