@@ -270,3 +270,6 @@ html[data-theme="night"] .lunch .week b{color:#F2EADB}
 /* QA fix: testimonial footers must not inherit the global dark footer band */
 figure footer, .review footer, .voice footer { background: none; box-shadow: none; padding-left: 0; padding-right: 0; color: inherit; }
 figure footer b, .review footer b, .voice footer b { color: inherit; }
+
+/* Safety net: no sideways scrolling on phones */
+html, body { overflow-x: clip; }

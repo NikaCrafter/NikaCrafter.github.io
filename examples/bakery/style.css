@@ -386,3 +386,6 @@ figure footer b, .review footer b, .voice footer b { color: inherit; }
 
 /* QA fix: night-mode button text was white on a light peach background */
 html[data-theme="night"] .btn { color: #1C1511; }
+
+/* Safety net: no sideways scrolling on phones */
+html, body { overflow-x: clip; }
