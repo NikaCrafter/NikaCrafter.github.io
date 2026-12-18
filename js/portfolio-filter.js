@@ -19,7 +19,15 @@
       b.setAttribute('aria-pressed', b.getAttribute('data-filter') === value ? 'true' : 'false');
     });
     cards.forEach(function (card) {
-      card.hidden = value !== 'all' && card.getAttribute('data-category') !== value;
+      var match;
+      if (value === 'all') {
+        match = true;
+      } else if (value.indexOf('tier-') === 0) {
+        match = card.getAttribute('data-tier') === value.slice(5);
+      } else {
+        match = card.getAttribute('data-category') === value;
+      }
+      card.hidden = !match;
     });
     carousel.classList.toggle('is-filtered', value !== 'all');
     carousel.scrollLeft = 0;

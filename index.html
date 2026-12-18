@@ -99,6 +99,9 @@
 
       <div class="filter-bar" role="group" aria-label="Kategorien / Categories">
         <button type="button" class="filter-btn" data-filter="all" aria-pressed="true"><span lang="de">Alle</span><span lang="en">All</span></button>
+        <button type="button" class="filter-btn" data-filter="tier-starter" aria-pressed="false"><span lang="de">Starter</span><span lang="en">Starter</span></button>
+        <button type="button" class="filter-btn" data-filter="tier-business" aria-pressed="false"><span lang="de">Business</span><span lang="en">Business</span></button>
+        <button type="button" class="filter-btn" data-filter="tier-premium" aria-pressed="false"><span lang="de">Premium</span><span lang="en">Premium</span></button>
         <button type="button" class="filter-btn" data-filter="handwerk" aria-pressed="false"><span lang="de">Handwerk &amp; Bau</span><span lang="en">Trades &amp; construction</span></button>
         <button type="button" class="filter-btn" data-filter="gastro" aria-pressed="false"><span lang="de">Gastronomie</span><span lang="en">Hospitality</span></button>
         <button type="button" class="filter-btn" data-filter="gesundheit" aria-pressed="false"><span lang="de">Gesundheit</span><span lang="en">Health</span></button>
@@ -107,8 +110,7 @@
         <button type="button" class="filter-btn" data-filter="bildung" aria-pressed="false"><span lang="de">Bildung &amp; Kultur</span><span lang="en">Education &amp; culture</span></button>
       </div>
 
-      <div class="carousel" data-carousel>
-        <article class="card" data-category="gastro">
+      <div class="carousel" data-carousel><article class="card" data-tier="premium" data-category="gastro">
           <div class="card-frame">
             <iframe src="examples/bakery/" loading="lazy" tabindex="-1" title="Vorschau: Bäckerei Morgenbrot (Musterprojekt) / Preview: sample bakery website"></iframe>
           </div>
@@ -120,9 +122,7 @@
               <a class="btn-ghost" href="projects/bakery.html"><span lang="de">Details</span><span lang="en">Details</span></a>
             </div>
           </div>
-        </article>
-
-        <article class="card" data-category="sport">
+        </article><article class="card" data-tier="premium" data-category="sport">
           <div class="card-frame">
             <iframe src="examples/yoga/" loading="lazy" tabindex="-1" title="Vorschau: Yoga Raum Stille (Musterprojekt) / Preview: sample yoga studio website"></iframe>
           </div>
@@ -134,9 +134,7 @@
               <a class="btn-ghost" href="projects/yoga.html"><span lang="de">Details</span><span lang="en">Details</span></a>
             </div>
           </div>
-        </article>
-
-        <article class="card" data-category="gastro">
+        </article><article class="card" data-tier="business" data-category="gastro">
           <div class="card-frame">
             <iframe src="examples/restaurant/" loading="lazy" tabindex="-1" title="Vorschau: Osteria Piazza (Musterprojekt) / Preview: sample osteria website"></iframe>
           </div>
@@ -148,9 +146,7 @@
               <a class="btn-ghost" href="projects/restaurant.html"><span lang="de">Details</span><span lang="en">Details</span></a>
             </div>
           </div>
-        </article>
-
-        <article class="card" data-category="gesundheit">
+        </article><article class="card" data-tier="business" data-category="gesundheit">
           <div class="card-frame">
             <iframe src="examples/dentist/" loading="lazy" tabindex="-1" title="Vorschau: Zahnarztpraxis Sonnenlicht (Musterprojekt) / Preview: sample dental practice website"></iframe>
           </div>
@@ -162,9 +158,7 @@
               <a class="btn-ghost" href="projects/dentist.html"><span lang="de">Details</span><span lang="en">Details</span></a>
             </div>
           </div>
-        </article>
-
-        <article class="card" data-category="dienstleister">
+        </article><article class="card" data-tier="business" data-category="dienstleister">
           <div class="card-frame">
             <iframe src="examples/friseur/" loading="lazy" tabindex="-1" title="Vorschau: Salon Haarfein (Musterprojekt) / Preview: sample salon website"></iframe>
           </div>
@@ -176,23 +170,7 @@
               <a class="btn-ghost" href="projects/friseur.html"><span lang="de">Details</span><span lang="en">Details</span></a>
             </div>
           </div>
-        </article>
-
-        <article class="card" data-category="sport">
-          <div class="card-frame">
-            <iframe src="examples/fitness/" loading="lazy" tabindex="-1" title="Vorschau: Kraftwerk Studio (Musterprojekt) / Preview: sample kraftwerk website"></iframe>
-          </div>
-          <div class="card-body">
-            <h3><span lang="de">Fitnessstudio</span><span lang="en">Fitness studio</span></h3>
-            <p class="card-text"><span lang="de">Kurse, Mitgliedschaften und Probetraining für Fitnessstudios.</span><span lang="en">Classes, memberships and trial sessions for gyms.</span></p>
-            <div class="card-actions">
-              <a class="btn" href="examples/fitness/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
-              <a class="btn-ghost" href="projects/fitness.html"><span lang="de">Details</span><span lang="en">Details</span></a>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" data-category="bildung">
+        </article><article class="card" data-tier="business" data-category="bildung">
           <div class="card-frame">
             <iframe src="examples/musicians/" loading="lazy" tabindex="-1" title="Vorschau: Klangraum Musikschule (Musterprojekt) / Preview: sample music school website"></iframe>
           </div>
@@ -204,22 +182,7 @@
               <a class="btn-ghost" href="projects/musicians.html"><span lang="de">Details</span><span lang="en">Details</span></a>
             </div>
           </div>
-        </article>
-
-        <article class="card" data-category="handwerk">
-          <div class="card-frame">
-            <iframe src="examples/construction/" loading="lazy" tabindex="-1" title="Vorschau: Hansen Bau (Musterprojekt) / Preview: sample construction website"></iframe>
-          </div>
-          <div class="card-body">
-            <h3><span lang="de">Hansen Bau</span><span lang="en">Hansen Bau</span></h3>
-            <p class="card-text"><span lang="de">Bauarbeiten, Sanierung und Angebotsanfragen für private Kunden.</span><span lang="en">Building work, renovation and quote requests from private clients.</span></p>
-            <div class="card-actions">
-              <a class="btn" href="examples/construction/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
-              <a class="btn-ghost" href="projects/construction.html"><span lang="de">Details</span><span lang="en">Details</span></a>
-            </div>
-          </div>
-        </article>
-        <article class="card" data-category="handwerk">
+        </article><article class="card" data-tier="starter" data-category="handwerk">
           <div class="card-frame">
             <iframe src="examples/paket-starter/" loading="lazy" tabindex="-1" title="Vorschau: Fahrradwerkstatt Musterrad (Musterprojekt) / Preview: sample Fahrradwerkstatt Musterrad website"></iframe>
           </div>
@@ -231,8 +194,7 @@
               <a class="btn-ghost" href="#preise"><span lang="de">Pakete</span><span lang="en">Packages</span></a>
             </div>
           </div>
-        </article>
-        <article class="card" data-category="gastro">
+        </article><article class="card" data-tier="business" data-category="gastro">
           <div class="card-frame">
             <iframe src="examples/paket-business/" loading="lazy" tabindex="-1" title="Vorschau: Café Musterhof (Musterprojekt) / Preview: sample Café Musterhof website"></iframe>
           </div>
@@ -244,8 +206,7 @@
               <a class="btn-ghost" href="#preise"><span lang="de">Pakete</span><span lang="en">Packages</span></a>
             </div>
           </div>
-        </article>
-        <article class="card" data-category="gesundheit">
+        </article><article class="card" data-tier="premium" data-category="gesundheit">
           <div class="card-frame">
             <iframe src="examples/paket-premium/" loading="lazy" tabindex="-1" title="Vorschau: Physiotherapie Musterpraxis (Musterprojekt) / Preview: sample Physiotherapie Musterpraxis website"></iframe>
           </div>
@@ -258,7 +219,84 @@
             </div>
           </div>
         </article>
-
+        <article class="card" data-tier="starter" data-category="handwerk">
+          <div class="card-frame">
+            <iframe src="examples/starter-maler/" loading="lazy" tabindex="-1" title="Vorschau: Malerbetrieb Musterfarbe (Musterprojekt) / Preview: sample Malerbetrieb Musterfarbe website"></iframe>
+          </div>
+          <div class="card-body">
+            <h3><span lang="de">Paket Starter: Maler</span><span lang="en">Starter package: painter</span></h3>
+            <p class="card-text"><span lang="de">Eine Seite für einen Malerbetrieb: Leistungen, Angebot und Kontakt.</span><span lang="en">One page for a painting company: services, quote and contact.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/starter-maler/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="#preise"><span lang="de">Pakete</span><span lang="en">Packages</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tier="starter" data-category="dienstleister">
+          <div class="card-frame">
+            <iframe src="examples/starter-blumen/" loading="lazy" tabindex="-1" title="Vorschau: Blumenhaus Musterblüte (Musterprojekt) / Preview: sample Blumenhaus Musterblüte website"></iframe>
+          </div>
+          <div class="card-body">
+            <h3><span lang="de">Paket Starter: Blumen</span><span lang="en">Starter package: florist</span></h3>
+            <p class="card-text"><span lang="de">Eine Seite für ein Blumengeschäft: Sträuße, Anlässe und Lieferung.</span><span lang="en">One page for a flower shop: bouquets, occasions and delivery.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/starter-blumen/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="#preise"><span lang="de">Pakete</span><span lang="en">Packages</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tier="starter" data-category="dienstleister">
+          <div class="card-frame">
+            <iframe src="examples/starter-hunde/" loading="lazy" tabindex="-1" title="Vorschau: Hundesalon Musterpfote (Musterprojekt) / Preview: sample Hundesalon Musterpfote website"></iframe>
+          </div>
+          <div class="card-body">
+            <h3><span lang="de">Paket Starter: Hunde</span><span lang="en">Starter package: dog grooming</span></h3>
+            <p class="card-text"><span lang="de">Eine Seite für einen Hundesalon: Leistungen, Preise und Termine.</span><span lang="en">One page for a dog salon: services, prices and bookings.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/starter-hunde/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="#preise"><span lang="de">Pakete</span><span lang="en">Packages</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tier="starter" data-category="bildung">
+          <div class="card-frame">
+            <iframe src="examples/starter-nachhilfe/" loading="lazy" tabindex="-1" title="Vorschau: Nachhilfe Musterlern (Musterprojekt) / Preview: sample Nachhilfe Musterlern website"></iframe>
+          </div>
+          <div class="card-body">
+            <h3><span lang="de">Paket Starter: Nachhilfe</span><span lang="en">Starter package: tutoring</span></h3>
+            <p class="card-text"><span lang="de">Eine Seite für Nachhilfe: Fächer, Preise pro Stunde und Kontakt.</span><span lang="en">One page for tutoring: subjects, hourly rates and contact.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/starter-nachhilfe/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="#preise"><span lang="de">Pakete</span><span lang="en">Packages</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tier="premium" data-category="gastro">
+          <div class="card-frame">
+            <iframe src="examples/premium-hotel/" loading="lazy" tabindex="-1" title="Vorschau: Hotel Musterresidenz (Musterprojekt) / Preview: sample Hotel Musterresidenz website"></iframe>
+          </div>
+          <div class="card-body">
+            <h3><span lang="de">Paket Premium: Hotel</span><span lang="en">Premium package: hotel</span></h3>
+            <p class="card-text"><span lang="de">Zehn Seiten für ein Boutique-Hotel: Zimmer, Restaurant, Preise und Buchung.</span><span lang="en">Ten pages for a boutique hotel: rooms, restaurant, prices and booking.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/premium-hotel/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="#preise"><span lang="de">Pakete</span><span lang="en">Packages</span></a>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-tier="premium" data-category="dienstleister">
+          <div class="card-frame">
+            <iframe src="examples/premium-architektur/" loading="lazy" tabindex="-1" title="Vorschau: Architekturbüro Musterraum (Musterprojekt) / Preview: sample architecture office website"></iframe>
+          </div>
+          <div class="card-body">
+            <h3><span lang="de">Paket Premium: Architektur</span><span lang="en">Premium package: architecture</span></h3>
+            <p class="card-text"><span lang="de">Zehn Seiten für ein Architekturbüro: Leistungen, Team, Preise und Anfrage.</span><span lang="en">Ten pages for an architecture office: services, team, prices and enquiry.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/premium-architektur/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="#preise"><span lang="de">Pakete</span><span lang="en">Packages</span></a>
+            </div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
