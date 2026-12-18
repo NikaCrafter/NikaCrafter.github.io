@@ -1,4 +1,4 @@
-/* Physiotherapie Mayer · Musterprojekt — language toggle, mobile menu, sample form */
+/* Physiotherapie Musterpraxis · Musterprojekt — language toggle, mobile menu, sample form */
 (function () {
   var root = document.documentElement;
 
@@ -6,7 +6,7 @@
     var value = lang === 'en' ? 'en' : 'de';
     root.dataset.lang = value;
     root.lang = value;
-    try { localStorage.setItem('mayer-lang', value); } catch (e) {}
+    try { localStorage.setItem('musterpraxis-lang', value); } catch (e) {}
     document.querySelectorAll('[data-lang-toggle]').forEach(function (button) {
       button.textContent = value === 'en' ? 'DE' : 'EN';
       button.setAttribute('aria-label', value === 'en' ? 'Switch to German' : 'Auf Englisch wechseln');
@@ -48,6 +48,6 @@
   });
 
   var saved = 'de';
-  try { saved = localStorage.getItem('mayer-lang') || 'de'; } catch (e) {}
+  try { saved = localStorage.getItem('musterpraxis-lang') || 'de'; } catch (e) {}
   setLang(saved);
 })();

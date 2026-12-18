@@ -1,4 +1,4 @@
-/* Café Lindenhof · Musterprojekt — language toggle, mobile menu, sample form */
+/* Café Musterhof · Musterprojekt — language toggle, mobile menu, sample form */
 (function () {
   var root = document.documentElement;
 
@@ -6,7 +6,7 @@
     var next = lang === 'en' ? 'en' : 'de';
     root.dataset.lang = next;
     root.lang = next;
-    try { localStorage.setItem('lindenhof-lang', next); } catch (e) {}
+    try { localStorage.setItem('musterhof-lang', next); } catch (e) {}
     document.querySelectorAll('[data-lang-toggle]').forEach(function (b) {
       b.textContent = next === 'en' ? 'DE' : 'EN';
       b.setAttribute('aria-label', next === 'en' ? 'Auf Deutsch wechseln' : 'Switch to English');
@@ -48,6 +48,6 @@
   });
 
   var saved = 'de';
-  try { saved = localStorage.getItem('lindenhof-lang') || 'de'; } catch (e) {}
+  try { saved = localStorage.getItem('musterhof-lang') || 'de'; } catch (e) {}
   setLang(saved);
 })();

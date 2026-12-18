@@ -1,4 +1,4 @@
-// Fahrradwerkstatt Pedal · Musterprojekt
+// Fahrradwerkstatt Musterrad · Musterprojekt
 (function () {
   var root = document.documentElement;
   var langBtn = document.querySelector('[data-lang-toggle]');
@@ -18,7 +18,7 @@
       menuBtn.setAttribute('aria-expanded', 'false');
     }
     if (mobileNav) { mobileNav.hidden = true; }
-    try { localStorage.setItem('pedal-lang', lang); } catch (e) {}
+    try { localStorage.setItem('musterrad-lang', lang); } catch (e) {}
   }
 
   if (langBtn) {
@@ -53,7 +53,7 @@
 
   // Keep the chosen language when the page is reloaded
   try {
-    var saved = localStorage.getItem('pedal-lang');
+    var saved = localStorage.getItem('musterrad-lang');
     if (saved === 'en' || saved === 'de') { setLang(saved); }
   } catch (e) {}
 })();
