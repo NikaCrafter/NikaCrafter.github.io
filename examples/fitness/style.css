@@ -270,3 +270,7 @@ html[data-theme="night"] .hero::before{background:repeating-linear-gradient(115d
 
 /* QA fix: trainer names must be dark on the light card */
 html:not([data-theme="night"]) .trainer h3 { color: #141414; }
+
+/* QA fix: mobile menu links stack in one column instead of wrapping side by side */
+.mobile-nav .wrap { display: flex; flex-direction: column; align-items: stretch; }
+.mobile-nav .wrap a { display: block; width: 100%; }

@@ -512,3 +512,7 @@ html[data-theme="night"] .disclaimer { border-color: var(--line); }
 
 /* QA fix: "Anrufen" button text matched the callout background */
 .callout .btn-line, html[data-theme="night"] .callout .btn-line { color: #FFFFFF; border-color: #FFFFFF; }
+
+/* QA fix: mobile menu links stack in one column instead of wrapping side by side */
+.mobile-nav .wrap { display: flex; flex-direction: column; align-items: stretch; }
+.mobile-nav .wrap a { display: block; width: 100%; }

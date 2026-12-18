@@ -509,3 +509,7 @@ html[data-theme="night"] .disclaimer { border-color: var(--line); }
   .site-head .wrap { flex-wrap: wrap; row-gap: 10px; }
   .site-head .head-actions { width: 100%; justify-content: flex-end; flex-wrap: wrap; }
 }
+
+/* QA fix: mobile menu links stack in one column instead of wrapping side by side */
+.mobile-nav .wrap { display: flex; flex-direction: column; align-items: stretch; }
+.mobile-nav .wrap a { display: block; width: 100%; }
