@@ -243,3 +243,9 @@ section{padding:var(--s8) 0}
   .hero-portrait{max-width:460px;margin-top:-6.2rem}
   .hero-text{margin-top:var(--s7)}
 }
+
+/* Phone: keep the heading fully readable; the portrait only touches its foot. */
+@media (max-width:699px){
+  .hero-portrait{margin-top:-1rem}
+  .hero-title{z-index:3}
+}

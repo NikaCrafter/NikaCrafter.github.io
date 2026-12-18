@@ -1,0 +1,40 @@
+/* NikaCrafter project detail pages (projects/*.html).
+   Uses the variables from style.css. Mobile first; 860px and up adds the side-by-side previews. */
+
+.pd-intro{padding:var(--s6) 0 var(--s5)}
+.pd-title{font-size:clamp(2.2rem,8vw,4.4rem);margin-bottom:var(--s3);overflow-wrap:anywhere}
+.pd-intro .eyebrow{margin-bottom:var(--s3)}
+.pd-summary{font-size:1.1rem;color:var(--muted);max-width:36em;margin:0}
+
+.pd-section{padding:var(--s6) 0}
+.pd-section h2{font-size:clamp(1.5rem,5vw,2.2rem);margin-bottom:var(--s5)}
+
+.pd-list{list-style:none;margin:0;padding:0;display:grid;gap:var(--s3)}
+.pd-list li{position:relative;padding-left:26px;color:var(--ink)}
+.pd-list li::before{content:"";position:absolute;left:0;top:.62em;width:12px;height:2px;background:var(--accent)}
+
+.pd-services li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-s);padding:var(--s3) var(--s4) var(--s3) 42px}
+.pd-services li::before{left:var(--s4);top:1.25em}
+
+.pd-previews{display:grid;gap:var(--s5);align-items:start}
+.pd-fig{margin:0;display:grid;gap:var(--s2)}
+.pd-fig figcaption{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+
+.pd-frame{position:relative;width:100%;overflow:hidden;background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r-m);--s:.3}
+.pd-frame-desk{aspect-ratio:3/2}
+.pd-frame-phone{aspect-ratio:390/844;max-width:390px;border:2px solid var(--line-strong);border-radius:30px}
+.pd-frame iframe{position:absolute;left:0;top:0;border:0;background:#fff;transform-origin:0 0;transform:scale(var(--s));pointer-events:none}
+.pd-frame-desk iframe{width:1200px;height:800px}
+.pd-frame-phone iframe{width:390px;height:844px}
+
+.pd-section .btn-row{margin-top:var(--s5)}
+.pd-cta .btn-row{margin-top:0}
+
+@media (min-width:600px){
+  .pd-services{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (min-width:860px){
+  .pd-section{padding:var(--s7) 0}
+  .pd-list{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--s6)}
+  .pd-previews{grid-template-columns:minmax(0,1fr) 390px;gap:var(--s6)}
+}

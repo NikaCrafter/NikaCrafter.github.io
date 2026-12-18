@@ -1,0 +1,43 @@
+/* Packages section: included / not included lists, info toggle, price note.
+   Loads after style.css, so these rules override the older .pkg rules there. */
+
+.pkg-once{font-size:.85rem;font-weight:600;letter-spacing:0;color:var(--muted);margin-left:.35em;white-space:nowrap}
+
+.pkg-save{margin:0;font-size:.9rem;color:var(--ink);border-left:2px solid var(--accent);padding-left:var(--s3)}
+
+.pkg-sub{margin:var(--s2) 0 0;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--line);padding-top:var(--s3)}
+
+.pkg .pkg-list{list-style:none;margin:0 0 var(--s2);padding:0;display:grid;gap:var(--s2)}
+.pkg .pkg-list li{position:relative;padding-left:26px;font-size:.93rem;line-height:1.45;color:var(--ink)}
+
+/* Included: CSS-drawn check mark */
+.pkg .pkg-in li::before{content:"";position:absolute;left:4px;top:5px;width:6px;height:11px;background:none;border:solid var(--accent);border-width:0 2px 2px 0;transform:rotate(45deg)}
+
+/* Not included: muted dash */
+.pkg .pkg-out li{color:var(--muted)}
+.pkg .pkg-out li::before{content:"";position:absolute;left:0;top:10px;width:12px;height:2px;background:var(--muted)}
+
+/* On-Page-SEO row with info toggle (44px tap target) */
+.pkg .pkg-in li.pkg-seo{padding-left:26px}
+.pkg .pkg-in li.pkg-seo::before{top:16px}
+.pkg-seo details{margin:0}
+.pkg-seo summary{display:flex;align-items:center;flex-wrap:wrap;gap:0 8px;min-height:44px;margin-left:-26px;padding-left:26px;cursor:pointer;list-style:none;color:var(--ink);font-size:.93rem;border-radius:6px}
+.pkg-seo summary::-webkit-details-marker{display:none}
+.pkg-seo summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.pkg-i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border:1px solid var(--line-strong);border-radius:50%;font-size:.8rem;line-height:1;color:var(--muted);flex:0 0 auto}
+.pkg-seo details[open] .pkg-i{border-color:var(--accent);color:var(--accent)}
+.pkg-info{margin:var(--s1) 0 0;font-size:.88rem;line-height:1.5;color:var(--muted)}
+
+/* Business: the plan most visitors should pick */
+.pkg .pkg-save{margin-bottom:0}
+@media (min-width:860px){
+  .packages.carousel{padding-top:var(--s5)}
+  .pkg-featured{transform:translateY(-16px) scale(1.04);z-index:1;border:2px solid var(--accent);box-shadow:0 24px 60px rgba(227,32,42,.22)}
+  .pkg-featured .pkg-price{font-size:clamp(2.4rem,4.4vw,3rem)}
+  .pkg-badge{top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:.78rem;padding:6px 14px}
+}
+
+/* Phones: swipe carousel from style.css; keep the info text readable */
+@media (max-width:859px){
+  .pkg-featured{transform:none}
+}

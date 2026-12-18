@@ -3,9 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NikaCrafter baut schnelle, mobil optimierte und SEO-ready Webseiten für lokale Betriebe. / NikaCrafter builds fast, mobile-first and SEO-ready websites for local businesses.">
+<meta name="description" content="NikaCrafter baut schnelle, mobil optimierte und SEO-ready Webseiten für lokale Betriebe. / NikaCrafter builds fast, mobile-first and SEO-ready websites for.">
 <title>NikaCrafter · Webseiten für lokale Betriebe</title>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="css/portfolio.css">
+<link rel="stylesheet" href="css/packages.css">
+<link rel="stylesheet" href="css/projects.css">
 <link rel="canonical" href="https://nikacrafter.github.io/">
 <meta name="robots" content="index,follow">
 <meta name="theme-color" content="#0B0B0B">
@@ -47,7 +50,7 @@
       <div class="hero-text">
         <p class="eyebrow"><span lang="de">Webdesign für lokale Betriebe</span><span lang="en">Web design for local businesses</span></p>
         <p class="role"><span lang="de">Webdesignerin &amp; Webentwicklerin</span><span lang="en">Web designer &amp; web developer</span></p>
-        <p class="hero-lead"><span lang="de">Ich baue Webseiten für Handwerk, Dienstleister, Gastronomie, Gesundheit und Bildung. Schnell, mobil optimiert und mit sauberer On-Page-SEO: Titel, Beschreibungen und Seitenstruktur sind bei mir von Anfang an dabei.</span><span lang="en">I build websites for trades, services, hospitality, health and education. Fast, mobile-first, with clean on-page SEO: titles, descriptions and page structure are included from the start.</span></p>
+        <p class="hero-lead"><span lang="de">Ich baue Webseiten für Handwerk, Dienstleister, Gastronomie, Gesundheit und Bildung. Es läuft in vier Schritten: Gespräch, Entwurf, Umsetzung und Start.</span><span lang="en">I build websites for trades, services, hospitality, health and education. The work runs in four steps: conversation, design, build and launch.</span></p>
         <div class="btn-row">
           <a class="btn" href="#preise"><span lang="de">Pakete &amp; Preise</span><span lang="en">Packages &amp; prices</span></a>
           <a class="btn-ghost" href="#portfolio"><span lang="de">Beispiele ansehen</span><span lang="en">See examples</span></a>
@@ -94,81 +97,126 @@
         <p><span lang="de">Jede Karte zeigt eine funktionierende Beispielseite in verkleinerter Ansicht. Mit den Pfeilen blättern oder einfach wischen.</span><span lang="en">Each card shows a working sample site at reduced size. Use the arrows or swipe to browse.</span></p>
       </div>
 
+      <div class="filter-bar" role="group" aria-label="Kategorien / Categories">
+        <button type="button" class="filter-btn" data-filter="all" aria-pressed="true"><span lang="de">Alle</span><span lang="en">All</span></button>
+        <button type="button" class="filter-btn" data-filter="handwerk" aria-pressed="false"><span lang="de">Handwerk &amp; Bau</span><span lang="en">Trades &amp; construction</span></button>
+        <button type="button" class="filter-btn" data-filter="gastro" aria-pressed="false"><span lang="de">Gastronomie</span><span lang="en">Hospitality</span></button>
+        <button type="button" class="filter-btn" data-filter="gesundheit" aria-pressed="false"><span lang="de">Gesundheit</span><span lang="en">Health</span></button>
+        <button type="button" class="filter-btn" data-filter="dienstleister" aria-pressed="false"><span lang="de">Dienstleister</span><span lang="en">Services</span></button>
+        <button type="button" class="filter-btn" data-filter="sport" aria-pressed="false"><span lang="de">Sport &amp; Wellness</span><span lang="en">Sport &amp; wellness</span></button>
+        <button type="button" class="filter-btn" data-filter="bildung" aria-pressed="false"><span lang="de">Bildung &amp; Kultur</span><span lang="en">Education &amp; culture</span></button>
+      </div>
+
       <div class="carousel" data-carousel>
-        <article class="card">
+        <article class="card" data-category="gastro">
           <div class="card-frame">
             <iframe src="examples/bakery/" loading="lazy" tabindex="-1" title="Vorschau: Bäckerei Morgenbrot (Musterprojekt) / Preview: sample bakery website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Bäckerei</span><span lang="en">Bakery</span></h3>
-            <p><span lang="de">Sauerteigbrot, Croissants, Frühstücksboxen und Catering aus der eigenen Backstube.</span><span lang="en">Sourdough, croissants, breakfast boxes and catering from the bakery's own kitchen.</span></p>
-            <a class="btn" href="examples/bakery/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+            <p class="card-text"><span lang="de">Brot, Croissants und Catering, frisch aus der eigenen Backstube.</span><span lang="en">Bread, croissants and catering, baked fresh in-house.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/bakery/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="projects/bakery.html"><span lang="de">Details</span><span lang="en">Details</span></a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-category="sport">
           <div class="card-frame">
             <iframe src="examples/yoga/" loading="lazy" tabindex="-1" title="Vorschau: Yoga Raum Stille (Musterprojekt) / Preview: sample yoga studio website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Yoga-Studio</span><span lang="en">Yoga studio</span></h3>
-            <p><span lang="de">Kleine Gruppen, ruhige Kurse und eine Probestunde für Einsteigende.</span><span lang="en">Small groups, calm classes and a trial lesson for beginners.</span></p>
-            <a class="btn" href="examples/yoga/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+            <p class="card-text"><span lang="de">Kleine Gruppen, ruhige Kurse und eine Probestunde für Einsteiger.</span><span lang="en">Small groups, calm classes and a trial lesson for beginners.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/yoga/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="projects/yoga.html"><span lang="de">Details</span><span lang="en">Details</span></a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-category="gastro">
           <div class="card-frame">
             <iframe src="examples/restaurant/" loading="lazy" tabindex="-1" title="Vorschau: Osteria Piazza (Musterprojekt) / Preview: sample osteria website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Restaurant</span><span lang="en">Restaurant</span></h3>
-            <p><span lang="de">Speisekarte, Mittagstisch und Tischreservierung für Restaurants und Cafés.</span><span lang="en">Menu, lunch offers and table reservations for restaurants and cafés.</span></p>
-            <a class="btn" href="examples/restaurant/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+            <p class="card-text"><span lang="de">Speisekarte, Mittagstisch und Online-Tischreservierung.</span><span lang="en">Menu, lunch deals and online table booking.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/restaurant/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="projects/restaurant.html"><span lang="de">Details</span><span lang="en">Details</span></a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-category="gesundheit">
           <div class="card-frame">
             <iframe src="examples/dentist/" loading="lazy" tabindex="-1" title="Vorschau: Zahnarztpraxis Sonnenlicht (Musterprojekt) / Preview: sample dental practice website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Zahnarztpraxis</span><span lang="en">Dental practice</span></h3>
-            <p><span lang="de">Leistungen, Akuttermine und Terminanfrage für Praxen und Therapeuten.</span><span lang="en">Services, same-day emergency slots and appointment requests for practices.</span></p>
-            <a class="btn" href="examples/dentist/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+            <p class="card-text"><span lang="de">Behandlungen, Akuttermine und Terminanfragen für Patienten.</span><span lang="en">Treatments, emergency slots and appointment requests for patients.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/dentist/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="projects/dentist.html"><span lang="de">Details</span><span lang="en">Details</span></a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-category="dienstleister">
           <div class="card-frame">
             <iframe src="examples/friseur/" loading="lazy" tabindex="-1" title="Vorschau: Salon Haarfein (Musterprojekt) / Preview: sample salon website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Friseursalon</span><span lang="en">Hair salon</span></h3>
-            <p><span lang="de">Schnitt, Coloration und Online-Terminbuchung für Salons.</span><span lang="en">Cuts, colour and online booking for salons.</span></p>
-            <a class="btn" href="examples/friseur/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+            <p class="card-text"><span lang="de">Schnitt, Farbe und Online-Terminbuchung für Salons.</span><span lang="en">Cuts, colour and online booking for salons.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/friseur/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="projects/friseur.html"><span lang="de">Details</span><span lang="en">Details</span></a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-category="sport">
           <div class="card-frame">
             <iframe src="examples/fitness/" loading="lazy" tabindex="-1" title="Vorschau: Kraftwerk Studio (Musterprojekt) / Preview: sample kraftwerk website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Fitnessstudio</span><span lang="en">Fitness studio</span></h3>
-            <p><span lang="de">Kurse, Mitgliedschaft und Probetraining für Studios.</span><span lang="en">Classes, memberships and trial sessions for studios.</span></p>
-            <a class="btn" href="examples/fitness/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+            <p class="card-text"><span lang="de">Kurse, Mitgliedschaften und Probetraining für Fitnessstudios.</span><span lang="en">Classes, memberships and trial sessions for gyms.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/fitness/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="projects/fitness.html"><span lang="de">Details</span><span lang="en">Details</span></a>
+            </div>
           </div>
         </article>
 
-        <article class="card">
+        <article class="card" data-category="bildung">
           <div class="card-frame">
             <iframe src="examples/musicians/" loading="lazy" tabindex="-1" title="Vorschau: Klangraum Musikschule (Musterprojekt) / Preview: sample music school website"></iframe>
           </div>
           <div class="card-body">
             <h3><span lang="de">Musikschule</span><span lang="en">Music school</span></h3>
-            <p><span lang="de">Unterricht, Termine und Auftritte für Musikschulen und Musiker.</span><span lang="en">Lessons, bookings and performances for music schools and musicians.</span></p>
-            <a class="btn" href="examples/musicians/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+            <p class="card-text"><span lang="de">Unterricht, Termine und Auftritte für Musikschulen.</span><span lang="en">Lessons, bookings and performances for music schools.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/musicians/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="projects/musicians.html"><span lang="de">Details</span><span lang="en">Details</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="handwerk">
+          <div class="card-frame">
+            <iframe src="examples/construction/" loading="lazy" tabindex="-1" title="Vorschau: Hansen Bau (Musterprojekt) / Preview: sample construction website"></iframe>
+          </div>
+          <div class="card-body">
+            <h3><span lang="de">Hansen Bau</span><span lang="en">Hansen Bau</span></h3>
+            <p class="card-text"><span lang="de">Bauarbeiten, Sanierung und Angebotsanfragen für private Kunden.</span><span lang="en">Building work, renovation and quote requests from private clients.</span></p>
+            <div class="card-actions">
+              <a class="btn" href="examples/construction/"><span lang="de">Website ansehen</span><span lang="en">View site</span></a>
+              <a class="btn-ghost" href="projects/construction.html"><span lang="de">Details</span><span lang="en">Details</span></a>
+            </div>
           </div>
         </article>
 
@@ -191,40 +239,80 @@
       <div class="packages carousel">
         <article class="pkg">
           <p class="pkg-name"><span lang="de">Starter</span><span lang="en">Starter</span></p>
-          <p class="pkg-price">399 €</p>
-          <p class="pkg-for"><span lang="de">Für Selbstständige und kleine Betriebe, die sich erst einmal online zeigen wollen.</span><span lang="en">For solo professionals and small businesses that want an online presence first.</span></p>
-          <ul>
+          <p class="pkg-price">290 € <span class="pkg-once"><span lang="de">Einmalpreis</span><span lang="en">One-time price</span></span></p>
+          <p class="pkg-for"><span lang="de">Eine Seite für Selbstständige und kleine Betriebe. Sie zeigt, wer Sie sind, was Sie anbieten und wie man Sie erreicht.</span><span lang="en">One page for solo professionals and small businesses. It shows who you are, what you offer and how to reach you.</span></p>
+          <p class="pkg-sub"><span lang="de">Enthalten</span><span lang="en">Included</span></p>
+          <ul class="pkg-list pkg-in">
             <li><span lang="de">Einseitige Webseite</span><span lang="en">One-page website</span></li>
             <li><span lang="de">Kontaktformular</span><span lang="en">Contact form</span></li>
             <li><span lang="de">Mobil optimiert</span><span lang="en">Mobile-optimised</span></li>
-            <li><span lang="de">On-Page-SEO-Grundlagen</span><span lang="en">Basic on-page SEO</span></li>
+            <li class="pkg-seo">
+              <details>
+                <summary><span lang="de">On-Page-SEO-Grundlagen</span><span lang="en">Basic on-page SEO</span><span class="pkg-i" aria-hidden="true">ⓘ</span></summary>
+                <p class="pkg-info"><span lang="de">On-Page-SEO heißt: Jede Seite ist für Suchmaschinen gut lesbar. Dazu gehören sprechende Seitentitel und Beschreibungen, klare Überschriften, Bilder mit Alt-Text, eine saubere Struktur und eine kurze Ladezeit. Nicht enthalten sind Backlinks, die Einrichtung der Google Search Console, Ranking-Betreuung, laufende Optimierung und Werbung.</span><span lang="en">On-page SEO means each page is easy for search engines to read. It covers page titles and descriptions, clear headings, images with alt text, a tidy structure and fast loading. It does not cover backlinks, setting up Google Search Console, ranking work, ongoing optimisation or advertising.</span></p>
+              </details>
+            </li>
+          </ul>
+          <p class="pkg-sub"><span lang="de">Nicht enthalten</span><span lang="en">Not included</span></p>
+          <ul class="pkg-list pkg-out">
+            <li><span lang="de">Laufende Betreuung</span><span lang="en">Ongoing support</span></li>
+            <li><span lang="de">Suchmaschinenoptimierung über On-Page hinaus</span><span lang="en">Search optimisation beyond on-page</span></li>
+            <li><span lang="de">Google-Ranking-Garantie</span><span lang="en">Google ranking guarantee</span></li>
+            <li><span lang="de">Texte schreiben (außer auf Anfrage)</span><span lang="en">Copywriting (unless requested)</span></li>
           </ul>
           <a class="btn-ghost" href="#kontakt"><span lang="de">Anfragen</span><span lang="en">Enquire</span></a>
         </article>
 
         <article class="pkg pkg-featured">
-          <span class="pkg-badge"><span lang="de">Beliebteste Wahl</span><span lang="en">Most popular</span></span>
+          <span class="pkg-badge"><span lang="de">Unsere Empfehlung</span><span lang="en">Our recommendation</span></span>
           <p class="pkg-name"><span lang="de">Business</span><span lang="en">Business</span></p>
-          <p class="pkg-price">699 €</p>
-          <p class="pkg-for"><span lang="de">Für Betriebe, die Leistungen und Preise klar zeigen und mehr Anfragen wollen.</span><span lang="en">For businesses that want services and prices shown clearly and more enquiries.</span></p>
-          <ul>
+          <p class="pkg-price">490 € <span class="pkg-once"><span lang="de">Einmalpreis</span><span lang="en">One-time price</span></span></p>
+          <p class="pkg-for"><span lang="de">Für Betriebe, die Leistungen und Preise klar zeigen wollen.</span><span lang="en">For businesses that want to show services and prices clearly.</span></p>
+          <p class="pkg-save"><span lang="de">Alles aus Starter, plus mehr Seiten und einen Terminlink. 200 € mehr als Starter, 400 € weniger als Premium.</span><span lang="en">Everything in Starter, plus more pages and a booking link. 200 € more than Starter, 400 € less than Premium.</span></p>
+          <p class="pkg-sub"><span lang="de">Enthalten</span><span lang="en">Included</span></p>
+          <ul class="pkg-list pkg-in">
             <li><span lang="de">Bis zu 5 Unterseiten, z. B. Leistungen, Team, Kontakt</span><span lang="en">Up to 5 subpages, e.g. services, team, contact</span></li>
             <li><span lang="de">Kontaktformular und Terminlink</span><span lang="en">Contact form and booking link</span></li>
             <li><span lang="de">Mobil optimiert</span><span lang="en">Mobile-optimised</span></li>
-            <li><span lang="de">On-Page-SEO für jede Seite</span><span lang="en">On-page SEO on every page</span></li>
+            <li class="pkg-seo">
+              <details>
+                <summary><span lang="de">On-Page-SEO für jede Seite</span><span lang="en">On-page SEO on every page</span><span class="pkg-i" aria-hidden="true">ⓘ</span></summary>
+                <p class="pkg-info"><span lang="de">On-Page-SEO heißt: Jede Seite ist für Suchmaschinen gut lesbar. Dazu gehören sprechende Seitentitel und Beschreibungen, klare Überschriften, Bilder mit Alt-Text, eine saubere Struktur und eine kurze Ladezeit. Nicht enthalten sind Backlinks, die Einrichtung der Google Search Console, Ranking-Betreuung, laufende Optimierung und Werbung.</span><span lang="en">On-page SEO means each page is easy for search engines to read. It covers page titles and descriptions, clear headings, images with alt text, a tidy structure and fast loading. It does not cover backlinks, setting up Google Search Console, ranking work, ongoing optimisation or advertising.</span></p>
+              </details>
+            </li>
+          </ul>
+          <p class="pkg-sub"><span lang="de">Nicht enthalten</span><span lang="en">Not included</span></p>
+          <ul class="pkg-list pkg-out">
+            <li><span lang="de">Laufende Betreuung</span><span lang="en">Ongoing support</span></li>
+            <li><span lang="de">Suchmaschinenoptimierung über On-Page hinaus</span><span lang="en">Search optimisation beyond on-page</span></li>
+            <li><span lang="de">Google-Ranking-Garantie</span><span lang="en">Google ranking guarantee</span></li>
+            <li><span lang="de">Zweite Sprache, z. B. Englisch</span><span lang="en">Second language, e.g. English</span></li>
           </ul>
           <a class="btn" href="#kontakt"><span lang="de">Anfragen</span><span lang="en">Enquire</span></a>
         </article>
 
         <article class="pkg">
           <p class="pkg-name"><span lang="de">Premium</span><span lang="en">Premium</span></p>
-          <p class="pkg-price">1.199 €</p>
-          <p class="pkg-for"><span lang="de">Für Betriebe mit mehreren Angeboten oder mehreren Sprachen.</span><span lang="en">For businesses with several offers or several languages.</span></p>
-          <ul>
+          <p class="pkg-price">890 € <span class="pkg-once"><span lang="de">Einmalpreis</span><span lang="en">One-time price</span></span></p>
+          <p class="pkg-for"><span lang="de">Für Betriebe mit vielen Angeboten oder zwei Sprachen. Eigene Bereiche wie Speisekarte oder Kurse sind möglich.</span><span lang="en">For businesses with many offers or two languages. Custom sections such as a menu or classes are possible.</span></p>
+          <p class="pkg-sub"><span lang="de">Enthalten</span><span lang="en">Included</span></p>
+          <ul class="pkg-list pkg-in">
             <li><span lang="de">Bis zu 10 Unterseiten</span><span lang="en">Up to 10 subpages</span></li>
             <li><span lang="de">Deutsch und Englisch</span><span lang="en">German and English</span></li>
             <li><span lang="de">Individuelle Bereiche, z. B. Speisekarte oder Kurse</span><span lang="en">Custom sections, e.g. menu or classes</span></li>
-            <li><span lang="de">On-Page-SEO und strukturierte Daten</span><span lang="en">On-page SEO and structured data</span></li>
+            <li class="pkg-seo">
+              <details>
+                <summary><span lang="de">On-Page-SEO und strukturierte Daten</span><span lang="en">On-page SEO and structured data</span><span class="pkg-i" aria-hidden="true">ⓘ</span></summary>
+                <p class="pkg-info"><span lang="de">On-Page-SEO heißt: Jede Seite ist für Suchmaschinen gut lesbar. Dazu gehören sprechende Seitentitel und Beschreibungen, klare Überschriften, Bilder mit Alt-Text, eine saubere Struktur und eine kurze Ladezeit. Nicht enthalten sind Backlinks, die Einrichtung der Google Search Console, Ranking-Betreuung, laufende Optimierung und Werbung.</span><span lang="en">On-page SEO means each page is easy for search engines to read. It covers page titles and descriptions, clear headings, images with alt text, a tidy structure and fast loading. It does not cover backlinks, setting up Google Search Console, ranking work, ongoing optimisation or advertising.</span></p>
+              </details>
+            </li>
+          </ul>
+          <p class="pkg-sub"><span lang="de">Nicht enthalten</span><span lang="en">Not included</span></p>
+          <ul class="pkg-list pkg-out">
+            <li><span lang="de">Laufende Betreuung</span><span lang="en">Ongoing support</span></li>
+            <li><span lang="de">Einrichtung der Google Search Console</span><span lang="en">Setting up Google Search Console</span></li>
+            <li><span lang="de">Google-Ranking-Garantie</span><span lang="en">Google ranking guarantee</span></li>
+            <li><span lang="de">Texte schreiben (außer auf Anfrage)</span><span lang="en">Copywriting (unless requested)</span></li>
           </ul>
           <a class="btn-ghost" href="#kontakt"><span lang="de">Anfragen</span><span lang="en">Enquire</span></a>
         </article>
@@ -236,9 +324,9 @@
     <div class="wrap about-grid">
       <div class="about-text">
         <p class="eyebrow"><span lang="de">Über mich</span><span lang="en">About</span></p>
-        <h2 id="ueber-titel"><span lang="de">Klare Webseiten für den Ort, an dem Sie arbeiten</span><span lang="en">Clear websites for the place where you work</span></h2>
-        <p class="lead"><span lang="de">Ich bin Nika. NikaCrafter baut schlanke Webseiten für lokale Betriebe: übersichtlich, schnell und auf dem Handy gut lesbar.</span><span lang="en">I'm Nika. NikaCrafter builds lean websites for local businesses: clear, fast and easy to read on a phone.</span></p>
-        <p><span lang="de">Jede Seite wird für Suchmaschinen vorbereitet, mit sprechenden Titeln, Beschreibungen und strukturierten Daten, und für mobile Geräte entworfen.</span><span lang="en">Every site is prepared for search engines, with clear titles, descriptions and structured data, and designed mobile-first.</span></p>
+        <h2 id="ueber-titel"><span lang="de">Webseiten, die zeigen, was Sie anbieten</span><span lang="en">Websites that show what you offer</span></h2>
+        <p class="lead"><span lang="de">Ich bin Nika. Ich baue Webseiten für lokale Betriebe. Besucher sehen sofort, was Sie anbieten, wo Sie sind und wie man Sie erreicht.</span><span lang="en">I'm Nika. I build websites for local businesses. Visitors see right away what you offer, where you are and how to reach you.</span></p>
+        <p><span lang="de">Ich arbeite in festen Schritten: Erst klären wir Ziele und Kundschaft, dann entwerfe ich die Seite für Handy und Desktop, danach baue und übergebe ich sie. Jede Seite bekommt sprechende Titel, Beschreibungen und klare Überschriften. Suchergebnisse hängen auch von Faktoren ab, die ich nicht beeinflussen kann, etwa vom Alter der Domain und der Konkurrenz. Ich mache diese Arbeit gern, weil eine klare Seite kleinen Betrieben hilft, gefunden zu werden.</span><span lang="en">I work in clear steps: first we agree on your goals and customers, then I design the site for phone and desktop, then I build it and hand it over. Every page gets clear titles, descriptions and headings. Search results also depend on factors I cannot control, such as domain age and competition. I enjoy this work because a clear site helps small businesses get found.</span></p>
       </div>
       <ul class="facts" aria-label="Details">
         <li><span class="fact-k"><span lang="de">Name</span><span lang="en">Name</span></span><span class="fact-v">Nika</span></li>
@@ -260,22 +348,22 @@
         <li class="step">
           <span class="step-num">01</span>
           <h3><span lang="de">Gespräch</span><span lang="en">Conversation</span></h3>
-          <p><span lang="de">Wir klären, wer Ihre Kundschaft ist und was die Seite leisten soll.</span><span lang="en">We clarify who your customers are and what the site needs to do.</span></p>
+          <p><span lang="de">Sie sagen mir, wer Ihre Kundschaft ist und was die Seite leisten soll. Ich schlage einen Seitenaufbau vor, und Sie erhalten eine Liste mit allen Seiten.</span><span lang="en">You tell me who your customers are and what the site should do. I suggest a page structure, and you get a list of all pages.</span></p>
         </li>
         <li class="step">
           <span class="step-num">02</span>
           <h3><span lang="de">Entwurf</span><span lang="en">Design</span></h3>
-          <p><span lang="de">Sie sehen einen Entwurf für Handy und Desktop, bevor etwas gebaut wird.</span><span lang="en">You see a design for phone and desktop before anything is built.</span></p>
+          <p><span lang="de">Ich entwerfe die Seite für Handy und Desktop. Sie sehen den Entwurf und sagen, was geändert werden soll, bevor etwas gebaut wird.</span><span lang="en">I design the site for phone and desktop. You review the draft and say what to change before anything is built.</span></p>
         </li>
         <li class="step">
           <span class="step-num">03</span>
           <h3><span lang="de">Umsetzung</span><span lang="en">Build</span></h3>
-          <p><span lang="de">Schnelle, saubere Seiten mit sprechenden Titeln und strukturierten Daten.</span><span lang="en">Fast, clean pages with clear titles and structured data.</span></p>
+          <p><span lang="de">Ich baue die Seiten mit sprechenden Titeln, Beschreibungen und klaren Überschriften. Sie liefern Texte und Fotos, ich prüfe Darstellung und Ladezeit auf dem Handy.</span><span lang="en">I build the pages with clear titles, descriptions and headings, then check layout and load time on a phone. You supply the text and photos.</span></p>
         </li>
         <li class="step">
           <span class="step-num">04</span>
           <h3><span lang="de">Start</span><span lang="en">Launch</span></h3>
-          <p><span lang="de">Veröffentlichung und Übergabe, damit Sie die Seite selbst weiterführen können.</span><span lang="en">Launch and handover, so you can run the site yourself.</span></p>
+          <p><span lang="de">Ich veröffentliche die Seite. Sie erhalten Zugänge und eine kurze Anleitung, um Texte selbst zu ändern.</span><span lang="en">I publish the site. You receive the access details and a short guide to change the text yourself.</span></p>
         </li>
       </ol>
     </div>
@@ -349,5 +437,6 @@
   }
 })();
 </script>
+<script src="js/portfolio-filter.js"></script>
 </body>
 </html>
