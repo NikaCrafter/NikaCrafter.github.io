@@ -372,3 +372,10 @@ html[data-theme="night"] .wire.img{background:#2C4036}
 html[data-theme="night"] .wire.row i{background:#2A3D32}
 /* Testimonial <footer>s inherit the global footer band; keep them flat in night mode */
 html[data-theme="night"] .voice footer{background:none;padding-left:0;padding-right:0}
+
+/* QA fix: testimonial footers must not inherit the global dark footer band */
+figure footer, .review footer, .voice footer { background: none; box-shadow: none; padding-left: 0; padding-right: 0; color: inherit; }
+figure footer b, .review footer b, .voice footer b { color: inherit; }
+
+/* QA fix: small price text was faint on the featured plan */
+.plan.featured .amount small { color: #CFE0D4; }

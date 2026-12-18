@@ -283,3 +283,6 @@ html[data-theme="night"] .sample{color:#BFAEB7}
 html[data-theme="night"] .foot h3{color:#EDBAC3}
 html[data-theme="night"] .form-ok{background:var(--rose-tint);color:var(--ink)}
 html[data-theme="night"] .sample-strip{background:var(--rose-soft);color:var(--accent-deep)}
+
+/* QA fix: pull quote was dark red on a dark background */
+.story .story-pull { color: #E8CDD3; }

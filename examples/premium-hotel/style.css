@@ -503,3 +503,12 @@ html[data-theme="night"] .callout .btn:hover { background: #D9C3A5; border-color
 html[data-theme="night"] .site-foot a { color: var(--accent-dark); }
 html[data-theme="night"] .hours-table td { border-color: var(--line); }
 html[data-theme="night"] .disclaimer { border-color: var(--line); }
+
+/* QA fix: keep the mobile header inside the screen width */
+@media (max-width: 480px) {
+  .site-head .wrap { flex-wrap: wrap; row-gap: 10px; }
+  .site-head .head-actions { width: 100%; justify-content: flex-end; flex-wrap: wrap; }
+}
+
+/* QA fix: "Anrufen" button text matched the callout background */
+.callout .btn-line, html[data-theme="night"] .callout .btn-line { color: #FFFFFF; border-color: #FFFFFF; }

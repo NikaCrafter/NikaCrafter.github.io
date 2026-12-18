@@ -379,3 +379,10 @@ html[data-theme="night"] .wire.img{background:#4A3A2C}
 html[data-theme="night"] .wire.row i{background:#44352A}
 html[data-theme="night"] .review footer{background:transparent;box-shadow:none;color:var(--muted);padding-bottom:0}
 html[data-theme="night"] .review footer b{color:var(--ink)}
+
+/* QA fix: testimonial footers must not inherit the global dark footer band */
+figure footer, .review footer, .voice footer { background: none; box-shadow: none; padding-left: 0; padding-right: 0; color: inherit; }
+figure footer b, .review footer b, .voice footer b { color: inherit; }
+
+/* QA fix: night-mode button text was white on a light peach background */
+html[data-theme="night"] .btn { color: #1C1511; }

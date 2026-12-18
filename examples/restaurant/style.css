@@ -266,3 +266,7 @@ html[data-theme="night"] .btn-ghost{color:#B9C97A;border-color:#B9C97A}
 html[data-theme="night"] .mobile-nav .nav-cta{background:#B9C97A;color:#14100C}
 html[data-theme="night"] .mobile-nav .nav-cta:hover{background:#D3E08F}
 html[data-theme="night"] .lunch .week b{color:#F2EADB}
+
+/* QA fix: testimonial footers must not inherit the global dark footer band */
+figure footer, .review footer, .voice footer { background: none; box-shadow: none; padding-left: 0; padding-right: 0; color: inherit; }
+figure footer b, .review footer b, .voice footer b { color: inherit; }

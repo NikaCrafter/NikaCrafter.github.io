@@ -325,3 +325,18 @@ html[data-theme="night"] .timeline li::before{background:var(--paper)}
   .night-toggle{min-width:44px;justify-content:center;padding:6px 10px}
   .night-toggle>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
+
+/* QA fix: event meta text matched the dark event background */
+.event .meta { color: inherit; }
+
+/* QA fix: plain tier titles were white on white; booking kicker was unreadable on the gold band */
+.tier:not(.featured) h3 { color: var(--ink); }
+html[data-theme="night"] .tier:not(.featured) h3 { color: #F5F4F2; }
+html[data-theme="night"] .cta-band .kicker { color: var(--navy) !important; }
+
+/* QA fix: quote footers inherited the global dark footer band; plain-tier buttons were white on white */
+figure footer { background: none; box-shadow: none; padding-left: 0; padding-right: 0; color: inherit; }
+figure footer b { color: inherit; }
+.tier:not(.featured) .btn-line { color: var(--navy); border-color: var(--navy); }
+
+html[data-theme="night"] .tier:not(.featured) .btn-line { color: #E9ECF3; border-color: #E9ECF3; }

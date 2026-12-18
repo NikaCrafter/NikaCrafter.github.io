@@ -261,3 +261,6 @@ html[data-theme="night"] textarea:hover{border-color:#7A818C}
 html[data-theme="night"] input::placeholder,
 html[data-theme="night"] textarea::placeholder{color:#8C939E}
 html[data-theme="night"] .foot-note{color:#9AA0A9}
+
+/* QA fix: step numbers were too faint on the light background */
+.service-num { color: #7A7163; }

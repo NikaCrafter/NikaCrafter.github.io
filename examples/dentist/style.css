@@ -317,3 +317,7 @@ html[data-theme="night"] .night-toggle[aria-pressed="true"]{background:var(--tin
   .night-toggle{justify-content:center;padding:8px;min-width:44px;position:relative}
   .night-toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
+
+/* QA fix: testimonial footers must not inherit the global dark footer band */
+figure footer, .review footer, .voice footer { background: none; box-shadow: none; padding-left: 0; padding-right: 0; color: inherit; }
+figure footer b, .review footer b, .voice footer b { color: inherit; }
