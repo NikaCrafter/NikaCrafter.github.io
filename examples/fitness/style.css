@@ -220,3 +220,41 @@ footer{background:var(--dark);color:var(--on-dark);padding:70px 0 40px;clip-path
 /* Sample photo (added) */
 .sample-photo{margin:2.5rem auto;max-width:1100px;padding:0 1rem}
 .sample-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+
+/* Night mode toggle (header, both themes; the header is dark in both) */
+.night-toggle{background:none;border:1px solid #5A5A60;color:var(--on-dark);font:inherit;font-weight:800;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;padding:8px 12px;border-radius:var(--r);cursor:pointer;white-space:nowrap}
+.night-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.night-toggle[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--dark)}
+.night-toggle[aria-pressed="true"]:hover{color:var(--dark)}
+.night-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* Night mode: html[data-theme="night"], set early in <head> from localStorage 'fitness-theme' */
+html[data-theme="night"]{
+  color-scheme:dark;
+  --bg:#121214; --surface:#222226; --ink:#F3F2F0; --dark:#08080A; --dark-2:#19191C;
+  --accent:#FF6A2B; --deep:#FF8E5C; --muted:#B3B0AB; --line:#45454C; --on-dark:#F3F2F0; --on-dark-muted:#B3B0AB;
+}
+/* Hard-coded light backgrounds in the markup (inline #fff, .band-light) */
+html[data-theme="night"] #ergebnisse,
+html[data-theme="night"] .band-light,
+html[data-theme="night"] section[style*="#fff"]{background:#18181C !important}
+/* Buttons: hover uses the lighter accent, so text must be dark */
+html[data-theme="night"] .btn:hover{background:var(--deep);border-color:var(--deep);color:var(--dark)}
+html[data-theme="night"] .btn-light{background:var(--surface);border-color:var(--surface);color:var(--ink)}
+html[data-theme="night"] .btn-light:hover{background:var(--bg)}
+/* Photo placeholders (.ph) are light grey by default */
+html[data-theme="night"] .ph{background:repeating-linear-gradient(135deg,#2A2A2F 0 14px,#222226 14px 28px);color:var(--muted)}
+/* Form fields: dark fill, visible border (3:1 for UI boundaries) */
+html[data-theme="night"] input,
+html[data-theme="night"] select,
+html[data-theme="night"] textarea{background:var(--bg);color:var(--ink);border-color:#6E6E76}
+html[data-theme="night"] input:focus,
+html[data-theme="night"] select:focus,
+html[data-theme="night"] textarea:focus{border-color:var(--accent)}
+/* Carousel arrows (built by script.js with inline styles) */
+html[data-theme="night"] .carousel + div > button{border-color:#6E6E76 !important}
+/* Quote attributions are <footer> elements; the page footer rule (dark block, clipped) must not apply */
+html[data-theme="night"] .quote footer{background:none;clip-path:none;margin:0;padding:0;color:var(--muted);font-size:.85rem}
+/* Light-theme shadows are invisible on dark */
+html[data-theme="night"] .stat{box-shadow:0 10px 30px rgba(0,0,0,.45)}
+html[data-theme="night"] .hero::before{background:repeating-linear-gradient(115deg,rgba(255,106,43,.1) 0 2px,transparent 2px 36px)}

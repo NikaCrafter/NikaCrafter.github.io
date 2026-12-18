@@ -300,3 +300,36 @@
     }
   }
 })();
+
+/* Night mode: stored in localStorage key friseur-theme. Light is the default (no data-theme attribute). */
+(function () {
+  var KEY = 'friseur-theme';
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('[data-night-toggle]');
+
+  function readStored() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function writeStored(value) {
+    try { localStorage.setItem(KEY, value); } catch (e) {}
+  }
+  function applyTheme(night) {
+    if (night) root.dataset.theme = 'night';
+    else delete root.dataset.theme;
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', night ? 'true' : 'false');
+    });
+  }
+
+  /* A saved choice wins; with nothing saved, keep whatever the early head script set. */
+  var stored = readStored();
+  applyTheme(stored === null ? root.dataset.theme === 'night' : stored === 'night');
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var night = root.dataset.theme !== 'night';
+      applyTheme(night);
+      writeStored(night ? 'night' : 'light');
+    });
+  });
+})();

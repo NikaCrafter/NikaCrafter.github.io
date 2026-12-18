@@ -117,6 +117,29 @@ html[data-lang="en"] [lang="de"] { display: none !important; }
 }
 .lang:hover { background: var(--espresso); color: var(--cream); }
 
+/* Night mode toggle: same pill as .lang; filled when night mode is on */
+.night-toggle {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  background: transparent;
+  color: var(--espresso);
+  border: 1.5px solid var(--espresso);
+  border-radius: 999px;
+  padding: 0.3rem 0.8rem;
+  cursor: pointer;
+}
+.night-toggle:hover,
+.night-toggle[aria-pressed="true"] { background: var(--espresso); color: var(--cream); }
+@media (max-width: 479px) {
+  .brand { font-size: 1.02rem; white-space: nowrap; }
+  .head-actions { gap: 0.35rem; }
+  .night-toggle { font-size: 0.72rem; padding: 0.3rem 0.5rem; }
+  .lang { font-size: 0.78rem; padding: 0.3rem 0.6rem; }
+}
+
 .menu-toggle {
   font: inherit;
   font-size: 0.9rem;
@@ -384,3 +407,37 @@ section { padding: 3.2rem 0; }
   .wrap { width: min(100% - 4rem, var(--wrap)); }
   .hero { padding: 3.4rem 0 4rem; }
 }
+
+/* Night mode (html[data-theme="night"], set by script.js).
+   Espresso-black paper, cream ink, terracotta kept as the accent.
+   Most rules read these variables, so remapping them recolours the site.
+   Contrast: body text #F4ECDD on #1C1511 ≈ 15:1; muted #C9B9A6 ≈ 9.5:1;
+   accent #E08A5F as text ≈ 6.8:1; button #F4ECDD on #A8502A ≈ 4.6:1. */
+html[data-theme="night"] {
+  color-scheme: dark;
+  --cream: #1C1511;          /* page background (also used as "ink on light" in filled controls) */
+  --cream-deep: #2A201A;     /* intro band, footer, cards */
+  --espresso: #F4ECDD;       /* text, outlines, icon bars */
+  --espresso-soft: #C9B9A6;  /* muted text */
+  --terracotta: #A8502A;     /* button fill, deepened for cream text */
+  --terracotta-dark: #E08A5F;/* links, kickers, prices: lightened terracotta */
+  --sage: #A9B897;           /* numbers, focus rings, labels */
+  --sage-soft: #2E3328;      /* sample strip, initials, confirmation note */
+  --line: rgba(244, 236, 221, 0.16);
+}
+
+/* Hard-coded light surfaces and text that the variables do not reach */
+html[data-theme="night"] .highlight,
+html[data-theme="night"] .teaser-card,
+html[data-theme="night"] .person,
+html[data-theme="night"] .address-block,
+html[data-theme="night"] .form-card { background: var(--cream-deep); }
+
+html[data-theme="night"] .btn { background: var(--terracotta); color: #F4ECDD; }
+html[data-theme="night"] .btn:hover { background: #8E4220; color: #F4ECDD; }
+
+html[data-theme="night"] .nav a[aria-current="page"] { border-bottom-color: var(--terracotta-dark); }
+
+/* Hours band: a warm dark band instead of the light-theme espresso fill */
+html[data-theme="night"] .hours { background: #3A2B21; color: #F4ECDD; }
+html[data-theme="night"] .hours h2 { color: #F4ECDD; }

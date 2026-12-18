@@ -254,3 +254,66 @@ footer h3{color:#fff;font-size:.9rem;text-transform:uppercase;letter-spacing:.08
 /* Sample photo (added) */
 .sample-photo{margin:2.5rem auto;max-width:1100px;padding:0 1rem}
 .sample-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+
+/* ===== Night mode (dark theme) =====
+   Opt-in via html[data-theme="night"], set by script.js from localStorage "dentist-theme".
+   Colour overrides only (no filter). Photos are not touched. Light is the default. */
+html[data-theme="night"]{
+  color-scheme:dark;
+  --bg:#0E1726; --surface:#152237; --surface-2:#1B2B42;
+  --ink:#E7EFF6; --muted:#B4C3D3;
+  --line:#2A3B54; --line-strong:#3D5673;
+  --tint:#1A2D45; --tint-2:#24405E;
+  --deep:#0B4A4E; --accent:#7ED8D6;
+  --on-dark:#E6F5F5; --on-dark-muted:#B9DCDC;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --cta-bg:#CFEEEE; --cta-ink:#0B3A40;
+}
+html[data-theme="night"] a{color:var(--accent)}
+html[data-theme="night"] .btn,
+html[data-theme="night"] .btn:hover{color:#fff}
+html[data-theme="night"] :focus-visible{outline-color:var(--accent)}
+html[data-theme="night"] .skip{background:#0A1220;color:#fff}
+html[data-theme="night"] .site-head{background:rgba(14,23,38,.96);border-bottom-color:var(--line)}
+html[data-theme="night"] .nav a:hover{color:var(--accent)}
+html[data-theme="night"] .brand,
+html[data-theme="night"] .kicker,
+html[data-theme="night"] .stars,
+html[data-theme="night"] .acc summary .no,
+html[data-theme="night"] .acc summary::after,
+html[data-theme="night"] .faq summary::after,
+html[data-theme="night"] .tile-body span,
+html[data-theme="night"] .check-list li::before,
+html[data-theme="night"] .mobile-nav a::after,
+html[data-theme="night"] .facts strong,
+html[data-theme="night"] .prices td:last-child,
+html[data-theme="night"] .d-price strong,
+html[data-theme="night"] .crumbs a,
+html[data-theme="night"] .btn-line{color:var(--accent)}
+html[data-theme="night"] .btn-line{border-color:var(--accent)}
+html[data-theme="night"] .btn-line:hover{background:var(--surface-2)}
+html[data-theme="night"] .hero-chips li{color:#CFEAEA}
+html[data-theme="night"] .btn-white,
+html[data-theme="night"] .cta .btn-white{background:var(--cta-bg);color:var(--cta-ink)}
+html[data-theme="night"] .btn-white:hover,
+html[data-theme="night"] .cta .btn-white:hover{background:#A9E2E2;color:var(--cta-ink)}
+html[data-theme="night"] input,
+html[data-theme="night"] select,
+html[data-theme="night"] textarea{background:var(--surface-2);color:var(--ink);border-color:var(--line-strong)}
+html[data-theme="night"] option{background:var(--surface-2);color:var(--ink)}
+html[data-theme="night"] .ph{background:repeating-linear-gradient(135deg,var(--tint) 0 14px,#1F3550 14px 28px);border-color:var(--line-strong);color:var(--accent)}
+html[data-theme="night"] footer{background:#08101C;color:#B7C7D6}
+html[data-theme="night"] .quote footer{background:transparent;color:var(--muted)}
+html[data-theme="night"] .night-toggle{background:var(--surface-2);color:var(--ink);border-color:var(--line-strong)}
+html[data-theme="night"] .night-toggle:hover{border-color:var(--accent)}
+html[data-theme="night"] .night-toggle[aria-pressed="true"]{background:var(--tint-2);border-color:var(--accent);color:#fff}
+
+/* Night toggle button (readable in both themes) */
+.night-toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);color:var(--ink);font:inherit;font-size:.84rem;font-weight:700;line-height:1.2;cursor:pointer;white-space:nowrap}
+.night-toggle::before{content:"";width:12px;height:12px;border-radius:50%;flex:none;box-shadow:inset -4px -2px 0 0 currentColor}
+.night-toggle:hover{border-color:var(--primary)}
+.night-toggle[aria-pressed="true"]{background:var(--tint);border-color:var(--primary);color:var(--deep)}
+@media (max-width:699px){
+  .night-toggle{justify-content:center;padding:8px;min-width:44px;position:relative}
+  .night-toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}

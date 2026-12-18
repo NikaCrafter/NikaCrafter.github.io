@@ -57,3 +57,38 @@
     if (saved === 'en' || saved === 'de') { setLang(saved); }
   } catch (e) {}
 })();
+
+// Night mode (dark theme). Light is the default; 'night' is stored when chosen.
+(function () {
+  var KEY = 'paket-starter-theme';
+  var root = document.documentElement;
+  var toggles = document.querySelectorAll('[data-night-toggle]');
+
+  function isNight() { return root.dataset.theme === 'night'; }
+
+  function syncButtons() {
+    var on = isNight();
+    for (var i = 0; i < toggles.length; i++) {
+      toggles[i].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+  }
+
+  function setNight(on) {
+    if (on) { root.dataset.theme = 'night'; } else { delete root.dataset.theme; }
+    syncButtons();
+    try { localStorage.setItem(KEY, on ? 'night' : 'light'); } catch (e) {}
+  }
+
+  // Apply a saved choice; with no saved choice, keep whatever the page already set (light by default).
+  try {
+    var savedTheme = localStorage.getItem(KEY);
+    if (savedTheme === 'night' || savedTheme === 'light') {
+      if (savedTheme === 'night') { root.dataset.theme = 'night'; } else { delete root.dataset.theme; }
+    }
+  } catch (e) {}
+  syncButtons();
+
+  for (var j = 0; j < toggles.length; j++) {
+    toggles[j].addEventListener('click', function () { setNight(!isNight()); });
+  }
+})();

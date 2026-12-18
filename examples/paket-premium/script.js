@@ -51,3 +51,41 @@
   try { saved = localStorage.getItem('musterpraxis-lang') || 'de'; } catch (e) {}
   setLang(saved);
 })();
+
+// Night mode: light is the default; 'night' is stored under paket-premium-theme.
+// An inline script in each page <head> applies the stored theme before first paint.
+(function () {
+  var root = document.documentElement;
+  var KEY = 'paket-premium-theme';
+
+  function applyTheme(theme) {
+    if (theme === 'night') {
+      root.dataset.theme = 'night';
+    } else {
+      delete root.dataset.theme;
+    }
+    var pressed = theme === 'night' ? 'true' : 'false';
+    document.querySelectorAll('[data-night-toggle]').forEach(function (button) {
+      button.setAttribute('aria-pressed', pressed);
+    });
+  }
+
+  function storedTheme() {
+    try {
+      var value = localStorage.getItem(KEY);
+      if (value === 'night' || value === 'light') return value;
+    } catch (e) {}
+    // Nothing stored: keep whatever the page already set (light by default).
+    return root.dataset.theme === 'night' ? 'night' : 'light';
+  }
+
+  document.querySelectorAll('[data-night-toggle]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      var next = root.dataset.theme === 'night' ? 'light' : 'night';
+      try { localStorage.setItem(KEY, next); } catch (e) {}
+      applyTheme(next);
+    });
+  });
+
+  applyTheme(storedTheme());
+})();

@@ -51,3 +51,33 @@
   try { saved = localStorage.getItem('musterhof-lang') || 'de'; } catch (e) {}
   setLang(saved);
 })();
+
+/* Night mode: stored in localStorage; light is the default.
+   The early inline script in <head> applies the saved theme before paint. */
+(function () {
+  var KEY = 'paket-business-theme';
+  var root = document.documentElement;
+
+  function readSaved() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function writeSaved(value) {
+    try { localStorage.setItem(KEY, value); } catch (e) {}
+  }
+  function applyNight(on) {
+    if (on) { root.dataset.theme = 'night'; } else { delete root.dataset.theme; }
+    document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  applyNight(root.dataset.theme === 'night' || readSaved() === 'night');
+
+  document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = root.dataset.theme !== 'night';
+      applyNight(on);
+      writeSaved(on ? 'night' : 'light');
+    });
+  });
+})();

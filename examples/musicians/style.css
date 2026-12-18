@@ -259,3 +259,69 @@ footer p{max-width:24em}
 /* Sample photo (added) */
 .sample-photo{margin:2.5rem auto;max-width:1100px;padding:0 1rem}
 .sample-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+
+/* Night mode: a dark design, not an inversion. Photos are untouched.
+   Set by script.js (localStorage "musicians-theme") and an early inline script in <head>. */
+html[data-theme="night"]{
+  color-scheme:dark;
+  --navy:#0A0F1E; --navy-2:#18223B; --navy-3:#060911;
+  --gold-deep:#E0B264;
+  --paper:#0E1527; --white:#161F36; --ink:#EDF0F6; --muted:#B3BBCC; --rule:#2A3551;
+  --surface:#161F36; --line:#2A3551; --line-strong:#3B4866;
+}
+html[data-theme="night"] .kicker,
+html[data-theme="night"] .timeline .when,
+html[data-theme="night"] .event .date,
+html[data-theme="night"] .teacher .role,
+html[data-theme="night"] .related-card .price{color:var(--gold-deep)}
+html[data-theme="night"] .dark p,
+html[data-theme="night"] .stage-row span,
+html[data-theme="night"] .detail-hero .lead,
+html[data-theme="night"] .hero .lead,
+html[data-theme="night"] .price-xl small{color:#C5CCDA}
+html[data-theme="night"] .intro p,
+html[data-theme="night"] .event p,
+html[data-theme="night"] .teacher p,
+html[data-theme="night"] .tier ul,
+html[data-theme="night"] .quote footer{color:var(--muted);background:transparent;padding:0}
+html[data-theme="night"] .btn-line{color:var(--ink)}
+html[data-theme="night"] .crumbs a{color:var(--gold-soft)}
+html[data-theme="night"] [style*="color:var(--navy)"]{color:var(--gold-soft)!important}
+html[data-theme="night"] .tier.featured{background:var(--navy-2);border-color:var(--gold)}
+html[data-theme="night"] .tier.featured ul,
+html[data-theme="night"] .tier.featured .amount small{color:#C5CCDA}
+html[data-theme="night"] .tier.featured .btn-line{color:#fff}
+html[data-theme="night"] input,
+html[data-theme="night"] select,
+html[data-theme="night"] textarea{background:#0B1224;color:var(--ink);border-color:var(--line-strong)}
+html[data-theme="night"] input::placeholder,
+html[data-theme="night"] textarea::placeholder{color:#8F99AF}
+html[data-theme="night"] .form-ok{background:#2A2415;color:var(--ink);border-left-color:var(--gold)}
+html[data-theme="night"] .ph{
+  background:repeating-linear-gradient(135deg,#1B2643 0 14px,#16203A 14px 28px);
+  color:var(--gold-soft);border-color:#4A5878}
+html[data-theme="night"] .lessons-ph{background:var(--navy-2);border:0}
+html[data-theme="night"] .teacher,
+html[data-theme="night"] .quote,
+html[data-theme="night"] .tier,
+html[data-theme="night"] .related-card,
+html[data-theme="night"] .specs,
+html[data-theme="night"] .form-card{box-shadow:0 14px 30px rgba(0,0,0,.35)}
+html[data-theme="night"] .tier{border-color:var(--line)}
+html[data-theme="night"] .quote p,
+html[data-theme="night"] .related-card h3 a{color:var(--ink)}
+html[data-theme="night"] .checks li{border-bottom-color:var(--line-strong)}
+html[data-theme="night"] .faq{border-top-color:var(--gold-soft)}
+html[data-theme="night"] .events{border-top-color:var(--gold-soft)}
+html[data-theme="night"] .timeline li::before{background:var(--paper)}
+
+/* Night toggle: sits in the header, which stays navy in both themes */
+.night-toggle{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:6px 12px;border:1px solid var(--gold-soft);border-radius:2px;background:transparent;color:#fff;cursor:pointer;font:inherit;font-weight:700;font-size:.85rem;letter-spacing:.02em;white-space:nowrap}
+.night-toggle:hover{border-color:var(--gold)}
+.night-toggle::before{content:"\263E";color:var(--gold-soft);font-size:1rem;line-height:1}
+.night-toggle[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.night-toggle[aria-pressed="true"]::before{color:var(--navy)}
+@media (max-width:599px){
+  .night-toggle{min-width:44px;justify-content:center;padding:6px 10px}
+  .night-toggle>span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}

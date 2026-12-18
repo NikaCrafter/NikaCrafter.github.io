@@ -300,3 +300,33 @@
     }
   }
 })();
+
+/* Night mode: remembers the choice in localStorage 'restaurant-theme'. Light is the default. */
+(function () {
+  var KEY = 'restaurant-theme';
+  var root = document.documentElement;
+  var toggles = document.querySelectorAll('[data-night-toggle]');
+
+  function readSaved() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function writeSaved(value) {
+    try { localStorage.setItem(KEY, value); } catch (e) {}
+  }
+  function applyTheme(night) {
+    if (night) root.dataset.theme = 'night';
+    else delete root.dataset.theme;
+    toggles.forEach(function (b) {
+      b.setAttribute('aria-pressed', night ? 'true' : 'false');
+    });
+  }
+
+  applyTheme(readSaved() === 'night');
+  toggles.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var night = root.dataset.theme !== 'night';
+      writeSaved(night ? 'night' : 'light');
+      applyTheme(night);
+    });
+  });
+})();

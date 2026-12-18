@@ -52,3 +52,42 @@
   try { saved = localStorage.getItem('hansen-lang') || 'de'; } catch (e) {}
   setLang(saved);
 })();
+
+// Night mode: stored in localStorage 'construction-theme' ('night' or 'light'; light is the default).
+(function () {
+  var KEY = 'construction-theme';
+  var root = document.documentElement;
+
+  function readStored() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function writeStored(value) {
+    try { localStorage.setItem(KEY, value); } catch (e) {}
+  }
+  function applyTheme(theme) {
+    if (theme === 'night') {
+      root.dataset.theme = 'night';
+    } else {
+      delete root.dataset.theme;
+    }
+    var on = theme === 'night' ? 'true' : 'false';
+    document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+      b.setAttribute('aria-pressed', on);
+    });
+  }
+
+  var stored = readStored();
+  if (stored === 'night' || stored === 'light') {
+    applyTheme(stored);
+  } else {
+    applyTheme(root.dataset.theme === 'night' ? 'night' : 'light');
+  }
+
+  document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var next = root.dataset.theme === 'night' ? 'light' : 'night';
+      applyTheme(next);
+      writeStored(next);
+    });
+  });
+})();

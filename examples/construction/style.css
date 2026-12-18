@@ -216,3 +216,48 @@ textarea{resize:vertical}
 /* Sample photo (added) */
 .sample-photo{margin:2.5rem auto;max-width:1100px;padding:0 1rem}
 .sample-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+
+/* Night mode toggle (header button, readable on the dark header in both themes) */
+.night-toggle{position:relative;display:inline-flex;align-items:center;gap:6px;background:transparent;color:#fff;border:1px solid #6B7079;border-radius:3px;padding:6px 10px;font:inherit;font-size:.8rem;font-weight:700;line-height:1.2;white-space:nowrap;cursor:pointer}
+.night-toggle::before{content:"\263E";font-size:.95em;line-height:1}
+.night-toggle:hover{border-color:var(--orange);color:var(--orange)}
+.night-toggle[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:#14161A}
+.night-toggle[aria-pressed="true"]:hover{color:#14161A;background:var(--orange-deep)}
+@media (max-width:519px){
+  .night-toggle{padding:6px 8px}
+  .night-toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}
+
+/* Night mode (html[data-theme="night"]): charcoal surfaces, light text, orange accent kept.
+   Variables first, then the hard-coded light colours that need their own overrides. */
+html[data-theme="night"]{
+  color-scheme:dark;
+  --bg:#16181C; --white:#1F2227; --concrete:#262A30;
+  --ink:#ECEAE5; --muted:#B7BCC4; --line:#3A3F47;
+  --charcoal:#0D0E11; --charcoal-2:#1C1F25;
+  --orange-soft:#3A2818; --orange-deep:#F59A55;
+}
+html[data-theme="night"] body{background:var(--bg);color:var(--ink)}
+html[data-theme="night"] .site-head{border-bottom:1px solid #262A30}
+html[data-theme="night"] .skip{background:var(--orange);color:#14161A}
+html[data-theme="night"] .btn{background:var(--orange);border-color:var(--orange);color:#14161A}
+html[data-theme="night"] .btn:hover{background:var(--orange-deep);border-color:var(--orange-deep);color:#14161A}
+html[data-theme="night"] .btn-ghost{color:var(--ink);border-color:#5A606A}
+html[data-theme="night"] .btn-ghost:hover{background:#2C3036;border-color:var(--orange);color:#fff}
+html[data-theme="night"] .sample-note{color:var(--ink);border-color:var(--orange)}
+html[data-theme="night"] .service-num{color:#6B7380}
+html[data-theme="night"] .service-card{border-top-color:#4A505A}
+html[data-theme="night"] .service-card:hover{border-top-color:var(--orange);box-shadow:0 10px 24px rgba(0,0,0,.45)}
+html[data-theme="night"] .card-link{color:var(--ink)}
+html[data-theme="night"] .project-card:hover{box-shadow:0 12px 26px rgba(0,0,0,.5)}
+html[data-theme="night"] .steps li:hover{background:#2A2F37}
+html[data-theme="night"] .av-2{color:#14161A}
+html[data-theme="night"] input,
+html[data-theme="night"] select,
+html[data-theme="night"] textarea{background:#121418;color:var(--ink);border-color:#4F5661}
+html[data-theme="night"] input:hover,
+html[data-theme="night"] select:hover,
+html[data-theme="night"] textarea:hover{border-color:#7A818C}
+html[data-theme="night"] input::placeholder,
+html[data-theme="night"] textarea::placeholder{color:#8C939E}
+html[data-theme="night"] .foot-note{color:#9AA0A9}

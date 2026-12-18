@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>(function () { try { if (localStorage.getItem('paket-starter-theme') === 'night') { document.documentElement.dataset.theme = 'night'; } } catch (e) {} })();</script>
 <meta name="description" content="Fahrradwerkstatt Musterrad – Musterprojekt. Inspektion, Reifenwechsel, Bremsen und E-Bike-Service in München. / Sample project for a bicycle repair shop in Munich.">
 <title>Fahrradwerkstatt Musterrad · Musterprojekt</title>
 <link rel="stylesheet" href="style.css">
@@ -30,6 +31,7 @@
       <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
     </nav>
     <div class="head-actions">
+      <button type="button" class="night-toggle" data-night-toggle aria-pressed="false"><span lang="de">Nachtmodus</span><span lang="en">Night mode</span></button>
       <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
       <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
         <span lang="de">Menü</span><span lang="en">Menu</span>

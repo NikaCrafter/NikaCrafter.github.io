@@ -300,3 +300,36 @@
     }
   }
 })();
+
+/* Night mode: stores 'night' or 'light' under localStorage key bakery-theme.
+   Light is the default; 'night' sets html[data-theme="night"]. */
+(function () {
+  var root = document.documentElement;
+  var KEY = 'bakery-theme';
+
+  function readSaved() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function writeSaved(value) {
+    try { localStorage.setItem(KEY, value); } catch (e) {}
+  }
+  function applyTheme(night) {
+    if (night) root.dataset.theme = 'night';
+    else delete root.dataset.theme;
+    document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+      b.setAttribute('aria-pressed', night ? 'true' : 'false');
+    });
+  }
+
+  // Saved choice wins; with nothing saved, keep whatever the head script set (light by default).
+  var saved = readSaved();
+  applyTheme(saved === 'night' || (saved !== 'light' && root.dataset.theme === 'night'));
+
+  document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var night = root.dataset.theme !== 'night';
+      applyTheme(night);
+      writeSaved(night ? 'night' : 'light');
+    });
+  });
+})();

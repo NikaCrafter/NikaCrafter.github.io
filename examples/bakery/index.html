@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Bäckerei Morgenbrot – Musterprojekt. Sauerteigbrot, Croissants, Frühstücksboxen und Catering aus der eigenen Backstube. / Sample project for a bakery website.">
 <title>Bäckerei Morgenbrot · Musterprojekt</title>
+<script>try{if(localStorage.getItem('bakery-theme')==='night')document.documentElement.dataset.theme='night';}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 <link rel="canonical" href="https://nikacrafter.github.io/examples/bakery/">
 <meta name="robots" content="index,follow">
@@ -32,6 +33,7 @@
       <a href="#kontakt"><span lang="de">Kontakt</span><span lang="en">Contact</span></a>
     </nav>
     <div class="head-actions">
+      <button type="button" class="night-toggle" data-night-toggle aria-pressed="false"><span lang="de">Nachtmodus</span><span lang="en">Night mode</span></button>
       <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
       <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
         <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>

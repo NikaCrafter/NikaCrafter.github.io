@@ -424,3 +424,82 @@ a.card:hover { border-color: var(--aqua); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* ---- Night toggle button (both themes) ---- */
+.night-toggle {
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--teal);
+  background: var(--white);
+  border: 1.5px solid var(--teal);
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+.night-toggle[aria-pressed="true"] { background: var(--teal); color: var(--white); }
+@media (max-width: 799px) {
+  .night-toggle { font-size: 0.82rem; padding: 6px 10px; }
+}
+
+/* ---- Night mode: html[data-theme="night"] ----
+   Variables first, then explicit overrides for hard-coded light surfaces.
+   Photos are left untouched. */
+html[data-theme="night"] {
+  color-scheme: dark;
+  --mist: #0F2226;          /* alternate sections, hero, footer */
+  --aqua-soft: #163A40;     /* tags, insurance box, form note */
+  --ink: #E4EFF1;           /* body text (contrast ~14:1 on page) */
+  --muted: #B3CBD0;         /* secondary text (~9.7:1 on mist) */
+  --line: #2D4F57;
+  --aqua: #6FC7C4;
+  --teal: #7FD1CC;          /* accent, lightened for dark backgrounds (~9:1) */
+  --teal-dark: #A6E3DF;
+}
+html[data-theme="night"] body { background: #0B1A1D; }
+html[data-theme="night"] .site-head,
+html[data-theme="night"] .mobile-nav { background: #0D1F23; }
+html[data-theme="night"] .sample-strip { background: #0A3F44; color: #E4EFF1; }
+html[data-theme="night"] .skip:focus { background: #0D1F23; color: var(--ink); }
+html[data-theme="night"] .lang,
+html[data-theme="night"] .menu-toggle,
+html[data-theme="night"] .night-toggle { background: #0D1F23; color: var(--teal); border-color: var(--teal); }
+html[data-theme="night"] .night-toggle[aria-pressed="true"] { background: #1E7A80; color: #FFFFFF; border-color: #1E7A80; }
+html[data-theme="night"] .menu-icon span { background: var(--teal); }
+html[data-theme="night"] .nav a,
+html[data-theme="night"] .mobile-nav a { color: var(--ink); }
+html[data-theme="night"] .nav a:hover { color: var(--teal); }
+html[data-theme="night"] .mobile-nav a { border-color: var(--line); }
+
+/* Surfaces: cards, list items, tables, form fields */
+html[data-theme="night"] .card,
+html[data-theme="night"] .checks li,
+html[data-theme="night"] .trust li,
+html[data-theme="night"] .steps li,
+html[data-theme="night"] .quote,
+html[data-theme="night"] .table-wrap { background: #142D32; border-color: var(--line); }
+html[data-theme="night"] a.card:hover { border-color: var(--aqua); }
+html[data-theme="night"] .form input,
+html[data-theme="night"] .form select,
+html[data-theme="night"] .form textarea { background: #0B1A1D; color: var(--ink); border-color: #4A7079; }
+
+/* Buttons: filled teal keeps white text at 5:1+ */
+html[data-theme="night"] .btn { background: #1E7A80; border-color: #1E7A80; color: #FFFFFF; }
+html[data-theme="night"] .btn:hover { background: #17656B; border-color: #17656B; }
+html[data-theme="night"] .btn-line { color: var(--teal); border-color: var(--teal); }
+html[data-theme="night"] .steps li::before { background: #1E7A80; color: #FFFFFF; }
+
+/* Callout block */
+html[data-theme="night"] .callout { background: #0D4147; color: #E4EFF1; }
+html[data-theme="night"] .callout h2,
+html[data-theme="night"] .callout h3 { color: #FFFFFF; }
+html[data-theme="night"] .callout p { color: #D2E9EA; }
+html[data-theme="night"] .callout .btn { background: #CDEFEC; border-color: #CDEFEC; color: #0B2A2E; }
+html[data-theme="night"] .callout .btn:hover { background: #A9E2DE; border-color: #A9E2DE; }
+
+/* Footer and small details */
+html[data-theme="night"] .site-foot a { color: var(--teal-dark); }
+html[data-theme="night"] .hours-table td { border-color: var(--line); }
+html[data-theme="night"] .disclaimer { border-color: var(--line); }

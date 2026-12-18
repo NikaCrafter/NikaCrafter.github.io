@@ -300,3 +300,36 @@
     }
   }
 })();
+
+/* Night mode: sets html[data-theme="night"]; light is the default (attribute removed).
+   Remembered in localStorage key "dentist-theme". The head script sets it before paint. */
+(function () {
+  var KEY = 'dentist-theme';
+  var root = document.documentElement;
+
+  function readSaved() {
+    try { return localStorage.getItem(KEY) === 'night'; } catch (e) { return false; }
+  }
+  function save(isNight) {
+    try { localStorage.setItem(KEY, isNight ? 'night' : 'light'); } catch (e) {}
+  }
+  function isNight() {
+    return root.dataset.theme === 'night';
+  }
+  function apply(on) {
+    if (on) root.dataset.theme = 'night';
+    else delete root.dataset.theme;
+    document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  apply(readSaved() || isNight());
+  document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var next = !isNight();
+      apply(next);
+      save(next);
+    });
+  });
+})();

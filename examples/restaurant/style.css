@@ -231,3 +231,38 @@ footer p{color:#C9CFAE}
 
 /* Hero photo (added) */
 .hero-media img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Night toggle button in the header (sits next to the EN button) */
+.night-toggle{min-height:42px;border:1px solid var(--line-strong);border-radius:4px;background:var(--paper);color:var(--ink);font:inherit;font-size:.85rem;font-weight:700;padding:8px 12px;cursor:pointer;white-space:nowrap}
+.night-toggle:hover{border-color:var(--accent)}
+.night-toggle[aria-pressed="true"]{border-color:var(--deep);color:var(--deep)}
+@media (max-width:599px){
+  .brand{font-size:1.15rem;white-space:nowrap}
+  .head-actions{gap:6px}
+  .lang,.menu-toggle,.night-toggle{padding:8px 9px;white-space:nowrap}
+  .night-toggle{font-size:.78rem}
+}
+
+/* Night mode: warm espresso-black theme, set by script.js on <html data-theme="night">.
+   Photos are not changed; no filter hacks. Body text ~7:1 or better on every surface. */
+html[data-theme="night"]{
+  color-scheme:dark;
+  --bg:#1A1510; --paper:#251E18; --sage:#2A231C; --olive:#3A3024; --surface:#251E18;
+  --ink:#F2EADB; --muted:#BDB19C; --line:#3D342A; --line-strong:#5A4C3D;
+  --accent:#A7B867; --deep:#B9C97A; --band:#243018; --band-text:#F2EADB; --band-muted:#CBD3AE;
+}
+html[data-theme="night"] footer{background:#100C09;color:var(--ink)}
+html[data-theme="night"] .review footer{background:transparent;color:var(--muted);padding:14px 0 0}
+html[data-theme="night"] .review footer b{color:var(--ink)}
+html[data-theme="night"] .skip{background:#F2EADB;color:#14100C}
+html[data-theme="night"] input,
+html[data-theme="night"] select,
+html[data-theme="night"] textarea{background:#1E1812;color:var(--ink);border-color:var(--line-strong)}
+html[data-theme="night"] .btn,
+html[data-theme="night"] .btn-light{background:#B9C97A;color:#14100C;border-color:#B9C97A}
+html[data-theme="night"] .btn:hover,
+html[data-theme="night"] .btn-light:hover{background:#D3E08F;border-color:#D3E08F;color:#14100C}
+html[data-theme="night"] .btn-ghost{color:#B9C97A;border-color:#B9C97A}
+html[data-theme="night"] .mobile-nav .nav-cta{background:#B9C97A;color:#14100C}
+html[data-theme="night"] .mobile-nav .nav-cta:hover{background:#D3E08F}
+html[data-theme="night"] .lunch .week b{color:#F2EADB}

@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>try{if(localStorage.getItem('restaurant-theme')==='night'){document.documentElement.dataset.theme='night';}}catch(e){}</script>
 <meta name="description" content="Tiramisu mit Mascarpone, Löffelbiskuit und Espresso. Mustergericht für Osteria Piazza. / Sample dish page: tiramisu with mascarpone and espresso.">
 <title>Tiramisu · Osteria Piazza</title>
 <link rel="stylesheet" href="../style.css">
@@ -24,6 +25,7 @@
     <a class="brand" href="../index.html">Osteria Piazza</a>
     <nav class="nav" aria-label="Hauptnavigation"><a href="../index.html#speisekarte"><span lang="de">Speisekarte</span><span lang="en">Menu</span></a><a href="../index.html#mittag"><span lang="de">Mittagstisch</span><span lang="en">Lunch</span></a><a href="../index.html#events"><span lang="de">Events</span><span lang="en">Events</span></a><a href="../index.html#reservierung"><span lang="de">Reservieren</span><span lang="en">Reserve</span></a><a href="../index.html#besuch"><span lang="de">Kontakt</span><span lang="en">Contact</span></a></nav>
     <div class="head-actions">
+      <button type="button" class="night-toggle" data-night-toggle aria-pressed="false"><span lang="de">Nachtmodus</span><span lang="en">Night mode</span></button>
       <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
       <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-nav">
         <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span lang="de">Menü</span><span lang="en">Menu</span>

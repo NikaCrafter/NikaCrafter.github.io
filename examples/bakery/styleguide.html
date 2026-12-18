@@ -5,6 +5,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bäckerei Morgenbrot · Design-Übersicht</title>
+<script>try{if(localStorage.getItem('bakery-theme')==='night')document.documentElement.dataset.theme='night';}catch(e){}</script>
 <link rel="stylesheet" href="style.css">
 <style>
 /* Figma-style board: grey canvas, labelled frames, auto layout rows */
@@ -63,6 +64,7 @@ body{background:#E9E4DC}
     <a class="brand" href="index.html">Bäckerei Morgenbrot</a>
     <div class="head-actions">
       <a class="btn-ghost" href="index.html"><span lang="de">Zur Website</span><span lang="en">Back to site</span></a>
+      <button type="button" class="night-toggle" data-night-toggle aria-pressed="false"><span lang="de">Nachtmodus</span><span lang="en">Night mode</span></button>
       <button class="lang" type="button" data-lang-toggle aria-label="Sprache wechseln / Switch language">EN</button>
     </div>
   </div>

@@ -155,10 +155,10 @@ textarea{min-height:90px;resize:vertical}
 .band-rose{background:var(--rose-tint)}
 
 /* Footer */
-footer{background:var(--ink);color:#F1E6E9;padding:var(--s7) 0 var(--s5);font-size:.92rem}
-footer a{color:#F1E6E9;text-decoration:none;border-bottom:1px solid rgba(241,230,233,.25)}
-footer a:hover{color:#fff;border-bottom-color:var(--accent)}
-footer p{color:#CDBFC3;max-width:24em}
+body>footer{background:var(--ink);color:#F1E6E9;padding:var(--s7) 0 var(--s5);font-size:.92rem}
+body>footer a{color:#F1E6E9;text-decoration:none;border-bottom:1px solid rgba(241,230,233,.25)}
+body>footer a:hover{color:#fff;border-bottom-color:var(--accent)}
+body>footer p{color:#CDBFC3;max-width:24em}
 .foot{display:grid;gap:var(--s6)}
 .foot ul{list-style:none;padding:0;margin:0;display:grid;gap:10px;justify-items:start}
 .foot h3{font-family:var(--sans);font-size:.72rem;text-transform:uppercase;letter-spacing:.2em;color:#E3C3CA;margin-bottom:var(--s3)}
@@ -236,3 +236,50 @@ footer p{color:#CDBFC3;max-width:24em}
 /* Sample photo (added) */
 .sample-photo{margin:2.5rem auto;max-width:1100px;padding:0 1rem}
 .sample-photo img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:8px}
+
+/* Night mode toggle (header). Light is the default; script.js sets data-theme="night". */
+.night-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;position:relative;width:44px;min-height:44px;padding:0;border:1px solid var(--line-strong);border-radius:999px;background:transparent;color:var(--ink);font:inherit;font-size:.8rem;font-weight:700;letter-spacing:.08em;white-space:nowrap;cursor:pointer}
+.night-toggle:hover{border-color:var(--accent)}
+.night-toggle::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;box-shadow:inset -4px -3px 0 0 currentColor}
+.night-toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.night-toggle[aria-pressed="true"]{background:var(--accent-deep);border-color:var(--accent-deep);color:var(--accent-ink)}
+@media (min-width:600px){
+  .night-toggle{width:auto;padding:8px 14px}
+  .night-toggle span{position:static;width:auto;height:auto;overflow:visible;clip:auto}
+}
+@media (max-width:599px){
+  .site-head .brand{font-size:1.25rem;white-space:nowrap}
+}
+
+/* Night mode: deep plum-black design. Overrides colour tokens, then the few hard-coded colours. */
+html[data-theme="night"]{
+  color-scheme:dark;
+  --bg:#15101B; --surface:#201827; --rose-soft:#2A2032; --rose-mid:#3A2B45; --rose-tint:#1B1523;
+  --ink:#F4ECEF; --muted:#C9B5BE; --line:#3D2F44; --line-strong:#5E4C66;
+  --accent:#D9A0AA; --accent-deep:#EDBAC3; --accent-ink:#1A1119;
+  --charcoal:#241A2B; --charcoal-text:#F4ECEF; --charcoal-muted:#CDBAC3;
+}
+html[data-theme="night"] .site-head{background:rgba(21,16,27,.94);border-bottom-color:var(--line)}
+html[data-theme="night"] .skip{background:#EDBAC3;color:#1A1119}
+html[data-theme="night"] .btn{background:#C78C98;color:#1A1119}
+html[data-theme="night"] .btn:hover{background:#EDBAC3;color:#1A1119}
+html[data-theme="night"] .btn-light{background:#2A2032;color:#EDBAC3}
+html[data-theme="night"] .mobile-nav .nav-cta{background:#C78C98;color:#1A1119}
+html[data-theme="night"] .ph::after{border-color:rgba(237,186,195,.28)}
+html[data-theme="night"] .menu,
+html[data-theme="night"] .faq,
+html[data-theme="night"] .hours,
+html[data-theme="night"] .specs{border-top-color:var(--line-strong)}
+html[data-theme="night"] .review{box-shadow:none}
+html[data-theme="night"] .contact-card h3,
+html[data-theme="night"] .contact-card a{color:#FFFFFF}
+html[data-theme="night"] .band-charcoal h2,
+html[data-theme="night"] .band-charcoal h3{color:#FFFFFF}
+html[data-theme="night"] body>footer{background:#0B0709;color:#EFE3E8}
+html[data-theme="night"] body>footer a{color:#EFE3E8;border-bottom-color:rgba(239,227,232,.22)}
+html[data-theme="night"] body>footer a:hover{color:#FFFFFF;border-bottom-color:var(--accent)}
+html[data-theme="night"] body>footer p,
+html[data-theme="night"] .sample{color:#BFAEB7}
+html[data-theme="night"] .foot h3{color:#EDBAC3}
+html[data-theme="night"] .form-ok{background:var(--rose-tint);color:var(--ink)}
+html[data-theme="night"] .sample-strip{background:var(--rose-soft);color:var(--accent-deep)}

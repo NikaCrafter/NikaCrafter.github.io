@@ -300,3 +300,42 @@
     }
   }
 })();
+
+/* Night mode: localStorage key 'fitness-theme' ('night' or 'light'; light is the default).
+   The early inline script in <head> applies the saved theme before first paint. */
+(function () {
+  var KEY = 'fitness-theme';
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('[data-night-toggle]');
+
+  function readSaved() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function saveChoice(value) {
+    try { localStorage.setItem(KEY, value); } catch (e) {}
+  }
+  function syncPressed(night) {
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', night ? 'true' : 'false');
+    });
+  }
+  function applyTheme(night) {
+    if (night) root.dataset.theme = 'night';
+    else root.removeAttribute('data-theme');
+    syncPressed(night);
+  }
+
+  // On load, keep the theme the head script already set; only sync the buttons.
+  // A saved choice is applied here too, in case the head script could not read storage.
+  var saved = readSaved();
+  if (saved === 'night' || saved === 'light') applyTheme(saved === 'night');
+  else syncPressed(root.getAttribute('data-theme') === 'night');
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var night = root.getAttribute('data-theme') !== 'night';
+      applyTheme(night);
+      saveChoice(night ? 'night' : 'light');
+    });
+  });
+})();

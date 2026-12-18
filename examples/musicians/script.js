@@ -300,3 +300,36 @@
     }
   }
 })();
+
+/* Night mode: light is the default; "night" sets html[data-theme="night"]. */
+(function () {
+  var KEY = 'musicians-theme';
+  var root = document.documentElement;
+  var buttons = document.querySelectorAll('[data-night-toggle]');
+
+  function save(value) {
+    try { localStorage.setItem(KEY, value); } catch (e) {}
+  }
+  function isNight() {
+    return root.dataset.theme === 'night';
+  }
+  function applyTheme(night) {
+    if (night) root.dataset.theme = 'night';
+    else delete root.dataset.theme;
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', night ? 'true' : 'false');
+    });
+  }
+
+  // The early inline script in <head> has already set the theme from storage;
+  // here we only sync the buttons' aria-pressed to the current state.
+  applyTheme(isNight());
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var night = !isNight();
+      applyTheme(night);
+      save(night ? 'night' : 'light');
+    });
+  });
+})();

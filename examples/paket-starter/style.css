@@ -334,3 +334,53 @@ section { padding: 64px 0; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Night toggle + header wrap for narrow screens */
+.head-row { flex-wrap: wrap; }
+.head-actions { margin-left: auto; flex-wrap: wrap; justify-content: flex-end; }
+.night-toggle {
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  line-height: 1.2;
+  color: var(--green);
+  background: transparent;
+  border: 1.5px solid var(--green);
+  border-radius: 999px;
+  padding: 6px 14px;
+  min-height: 40px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.night-toggle:hover,
+.night-toggle[aria-pressed="true"] { background: var(--green); color: var(--paper); }
+
+/* Night mode: deliberate dark design, not an inversion. Photos are untouched. */
+html[data-theme="night"] {
+  color-scheme: dark;
+  --green: #9ED8B7;        /* accent, lightened for contrast on dark */
+  --green-deep: #E9F1EC;   /* headings */
+  --paper: #151A18;        /* page background */
+  --paper-2: #1D2421;      /* cards and form surface */
+  --ink: #ECE6DA;          /* body text, ~14:1 */
+  --muted: #B7C0BA;        /* secondary text, ~8:1 */
+  --line: #3A4540;        /* borders */
+  --orange-deep: #FFB27A;  /* kicker text on dark */
+  --band: #1B2B25;         /* green band surface */
+  --foot: #0E1311;         /* footer surface */
+}
+html[data-theme="night"] .skip { background: #2F6B53; color: #fff; }
+html[data-theme="night"] .lang:hover,
+html[data-theme="night"] .menu-toggle:hover { background: var(--green); color: var(--paper); }
+html[data-theme="night"] .btn,
+html[data-theme="night"] .form-submit { color: #151A18; }
+html[data-theme="night"] .btn-line:hover { background: var(--green); color: var(--paper); }
+html[data-theme="night"] .services li,
+html[data-theme="night"] .contact-form { background: var(--paper-2); }
+html[data-theme="night"] .chip input:checked + span { background: #2F6B53; border-color: #2F6B53; color: #fff; }
+html[data-theme="night"] .band { background: var(--band); }
+html[data-theme="night"] .reasons li::before { color: #151A18; }
+html[data-theme="night"] .site-foot { background: var(--foot); color: #C9D3CD; }
+html[data-theme="night"] .disclaimer { color: #B7C0BA; }
+html[data-theme="night"] .field input::placeholder,
+html[data-theme="night"] .field textarea::placeholder { color: #8A948E; }

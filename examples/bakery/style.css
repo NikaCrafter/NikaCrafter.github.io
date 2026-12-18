@@ -336,3 +336,46 @@ form .btn{justify-self:stretch}
 @media (min-width:600px){form .btn{justify-self:start}}
 .card .row{flex-wrap:wrap}
 .card .price{font-size:1.05rem}
+
+/* Night mode toggle (header). Uses the site's own pill-button tokens, so it reads in both themes. */
+.night-toggle{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:8px 14px;border:1px solid var(--line-strong);border-radius:999px;background:var(--surface);color:var(--ink);font:inherit;font-size:.85rem;font-weight:700;line-height:1.2;white-space:nowrap;cursor:pointer;transition:border-color .2s,color .2s}
+.night-toggle::before{content:"";width:12px;height:12px;border-radius:50%;flex:none;box-shadow:inset -5px -3px 0 0 currentColor}
+.night-toggle:hover{border-color:var(--accent);color:var(--accent-deep)}
+.night-toggle[aria-pressed="true"]{border-color:var(--accent-deep);color:var(--accent-deep)}
+@media (max-width:639px){
+  .night-toggle{padding:8px;width:44px}
+  .night-toggle span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
+}
+
+/* ===== Night mode: dark theme, switched on by html[data-theme="night"]. Light stays the default. ===== */
+html[data-theme="night"]{
+  color-scheme:dark;
+  --bg:#1C1511; --surface:#352A22; --sand:#2B211B; --butter:#3A2C1E; --crust:#4A3626;
+  --ink:#F5EADB; --muted:#C9B29A; --line:#4D3D31; --line-strong:#6E5A4A;
+  --accent:#B5562C; --accent-deep:#F2A67C; --accent-ink:#FFFFFF;
+  --cocoa:#46291A; --cocoa-text:#F7EBDA; --cocoa-muted:#E0C8AE;
+  --shadow:0 14px 34px rgba(0,0,0,.35); --shadow-lift:0 24px 50px rgba(0,0,0,.5);
+}
+html[data-theme="night"] body{background:var(--bg)}
+html[data-theme="night"] :focus-visible{outline-color:var(--accent-deep)}
+html[data-theme="night"] .site-head{background:rgba(28,21,17,.94);border-bottom-color:var(--line)}
+html[data-theme="night"] .skip{background:#F5EADB;color:#1C1511}
+html[data-theme="night"] .hero{background:radial-gradient(900px 480px at 88% -5%,rgba(181,86,44,.22) 0%,rgba(181,86,44,0) 70%)}
+html[data-theme="night"] .btn{box-shadow:0 8px 20px rgba(0,0,0,.35)}
+html[data-theme="night"] .btn:hover{background:#9A4420;box-shadow:0 12px 26px rgba(0,0,0,.45)}
+html[data-theme="night"] .btn-light:hover{background:#F6E3C8}
+html[data-theme="night"] .offer{background:radial-gradient(circle at 100% 0%,rgba(255,255,255,.12) 0%,rgba(255,255,255,0) 48%),#5C2C16}
+html[data-theme="night"] .offer p{color:#F6D9C6}
+html[data-theme="night"] .offer .btn{background:#F5EADB;color:#4A2412}
+html[data-theme="night"] .offer .btn:hover{background:#FFFFFF;color:#4A2412}
+html[data-theme="night"] .stars{color:var(--accent-deep)}
+html[data-theme="night"] .checks li::before{background:var(--accent)}
+html[data-theme="night"] .crumbs>span:not([aria-current]){color:#8C7564}
+html[data-theme="night"] input,html[data-theme="night"] select,html[data-theme="night"] textarea{background-color:#241B15;color:var(--ink);border-color:var(--line-strong)}
+html[data-theme="night"] input::placeholder,html[data-theme="night"] textarea::placeholder{color:#A58C78}
+html[data-theme="night"] footer{background:#120D0A;box-shadow:inset 0 5px 0 var(--accent)}
+html[data-theme="night"] .frame-label{color:var(--muted)}
+html[data-theme="night"] .wire.img{background:#4A3A2C}
+html[data-theme="night"] .wire.row i{background:#44352A}
+html[data-theme="night"] .review footer{background:transparent;box-shadow:none;color:var(--muted);padding-bottom:0}
+html[data-theme="night"] .review footer b{color:var(--ink)}

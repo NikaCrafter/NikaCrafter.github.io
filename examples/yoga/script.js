@@ -300,3 +300,37 @@
     }
   }
 })();
+
+/* Night mode: stored in localStorage key "yoga-theme" ("night" or "light"; light is the default) */
+(function () {
+  var KEY = 'yoga-theme';
+  var root = document.documentElement;
+
+  function readStored() {
+    try { return localStorage.getItem(KEY); } catch (e) { return null; }
+  }
+  function writeStored(value) {
+    try { localStorage.setItem(KEY, value); } catch (e) {}
+  }
+  function applyNight(on) {
+    if (on) root.dataset.theme = 'night';
+    else delete root.dataset.theme;
+    document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  }
+
+  // Apply the stored choice; with nothing stored, keep what the markup or the head script set (light by default).
+  var stored = readStored();
+  if (stored === 'night') root.dataset.theme = 'night';
+  else if (stored === 'light') delete root.dataset.theme;
+  applyNight(root.dataset.theme === 'night');
+
+  document.querySelectorAll('[data-night-toggle]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = root.dataset.theme !== 'night';
+      writeStored(on ? 'night' : 'light');
+      applyNight(on);
+    });
+  });
+})();
