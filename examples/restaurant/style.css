@@ -228,3 +228,6 @@ footer p{color:#C9CFAE}
   .reviews.carousel{grid-template-columns:repeat(3,1fr)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* Hero photo (added) */
+.hero-media img{width:100%;height:100%;object-fit:cover;display:block}
