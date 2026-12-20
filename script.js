@@ -41,9 +41,8 @@
     });
   }
 
-  var saved = 'de';
-  try { saved = localStorage.getItem('lang') || 'de'; } catch (e) {}
-  setLang(saved);
+  /* Always start in German. The visitor can switch to English with the toggle. */
+  setLang('de');
 
   /* Carousels: arrows, dots, keyboard, autoplay.
      Controls are hidden from 900px up, where .carousel becomes a grid. */

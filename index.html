@@ -59,7 +59,7 @@
       </div>
       <div class="hero-portrait">
         <div class="hero-glow" aria-hidden="true"></div>
-        <img class="hero-img" src="photos/nika-cut-hd.webp" width="868" height="1664" alt="Nika Erevantsovi, Webdesignerin / Web designer" decoding="async" fetchpriority="high">
+        <img class="hero-img" src="photos/nika-cut-hd.webp" srcset="photos/nika-cut-full.webp 434w, photos/nika-cut-hd.webp 868w" sizes="(max-width: 900px) 70vw, 420px" width="868" height="1664" alt="Nika Erevantsovi, Webdesignerin / Web designer" decoding="async" fetchpriority="high">
       </div>
     </div>
   </section>
@@ -486,7 +486,7 @@
   <a class="primary" href="#kontakt"><span lang="de">Anfragen</span><span lang="en">Enquire</span></a>
 </nav>
 
-<script src="script.js"></script>
+<script src="script.js" defer></script>
 <script>
 /* Scale each live preview (1200px wide virtual page) to fit its card. */
 (function () {
@@ -507,6 +507,6 @@
   }
 })();
 </script>
-<script src="js/portfolio-filter.js"></script>
+<script src="js/portfolio-filter.js" defer></script>
 </body>
 </html>
